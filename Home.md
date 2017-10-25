@@ -1,6 +1,6 @@
 Welcome to the EliteMobs wiki!
 
-**# Mission statement**
+# Mission statement
 
 This plugin aims to increase some variety and challenge to the end-game of Minecraft without incurring a substantial increase in resource usage.
 
