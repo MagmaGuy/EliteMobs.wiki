@@ -173,7 +173,7 @@ Similar to the other multipliers, this will nerf the creeper explosion radius (e
 Turning this option off will disable the items and particles that float around the Elite Mobs which let players know what powers they have. These visual effects require very little power to run as to not kill TPS by using it, so there should be no reason to disable it unless you don't like the visuals. **Warning!** If you do disable this, I recommend enabling the scoreboards that display the powers Elite Mobs have, or you'll run into issues such as players not realizing that a mob is immune to fire damage or to arrows, making them lose a bunch of time and, quite possibly, their lives.
 
 
-Turn off visual effects for non-natural or non-plugin-spawned EliteMobs: true
+`Turn off visual effects for non-natural or non-plugin-spawned EliteMobs: true`
 
 Turning this off will **enable** visual effects for mobs spawned in mob spawners. I don't recommend this because it tends to be a waste of processing power - most Elite Mobs that come out from mob spawners end up in mob farms or mob grinders, so there is no need for the powers to be displayed. Additionally, those mobs don't drop special loot, which makes hunting them a bit of a waste of time on that end.
 
@@ -183,7 +183,7 @@ Turning this off will **enable** visual effects for mobs spawned in mob spawners
 Certain powers have visual effects that telegraph that something is happening. That is the case with the ZombieNecronomicon power that spawns a rotating rune in the sky that shows that the zombie is in a summoning phase. **Warning!** Turning this off might make some powers unfair to fight against as players will have no idea that something special is happening.
 
 
-Use titles to warn players they are missing a permission: true
+`Use titles to warn players they are missing a permission: true`
 
 Turning this off will make the plugin just use text to display permission missing messages to players. I just have titles by default because it's funnier.
 
