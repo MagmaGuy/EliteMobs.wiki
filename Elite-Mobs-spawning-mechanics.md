@@ -46,7 +46,7 @@ Player XP (the one used to enchant items) was originally taken into account but 
 The level has to be very carefully calculated. It is exceedingly easy to either create mobs that can't damage the players or mobs that instantly kill the player regardless of armor due to the way Minecraft handles damage reduction. I aim to make this system sturdier with the 6.0.0 combat update, but for now I simply can't risk people tweaking these values as they are beyond temperamental.
 I do, however, encourage people to tell me whether or not they think the current scaling is fair. I do allow players to multiply damage and health individually (which in practice is very close to adjusting the raw level).
 
-#FAQ
+# FAQ
 
 ## Can I force Elite Mobs to spawn?
 Yes, there's a command for that: /elitemobs spawnmob [mobType] [mobLevel] [mobPower1] [mobPower2] [keep adding as many powers as you want (or none at all)]
