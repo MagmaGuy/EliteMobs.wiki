@@ -19,30 +19,46 @@ Here's a short list of rules at least most metadata follows:
 
     //plugin name
     public final static String ELITE_MOBS = "EliteMobs";
+
+    //plugin getter
+    public final static Plugin PLUGIN = Bukkit.getPluginManager().getPlugin(MetadataHandler.ELITE_MOBS);
+
     //plugin metadata
-    public final static String ELITE_MOB_MD = "EliteMob"; //tags mob as an elite mob
-    public final static String PASSIVE_ELITE_MOB_MD = "PassiveEliteMob"; //tags mob as a passive elite mob
-    public final static String NATURAL_MOB_MD = "NaturalMob"; //tags mob as having spawned naturally
-    public final static String MAJOR_POWER_AMOUNT_MD = "MajorPowerAmount"; //tags the amount of major powers the mob has
-    public final static String MINOR_POWER_AMOUNT_MD = "MinorPowerAmount"; //tags the amoutn of minor powers the mob has
-    public final static String MAJOR_VISUAL_EFFECT_MD = "MajorVisualEffect"; //tags that the mob is displaying major visual effects
-    public final static String VISUAL_EFFECT_MD = "VisualEffect"; //tags that the mob is displaying minor visual effects
+    public final static String ELITE_MOB_MD = "EliteMob";
+    public final static String PASSIVE_ELITE_MOB_MD = "PassiveEliteMob";
+    public final static String NATURAL_MOB_MD = "NaturalMob";
+    public final static String MAJOR_POWER_AMOUNT_MD = "MajorPowerAmount";
+    public final static String DEFENSIVE_POWER_AMOUNT_MD = "DefensivePowerAmount";
+    public final static String OFFENSIVE_POWER_AMOUNT_MD = "OffensivePowerAmount";
+    public final static String MISCELLANEOUS_POWER_AMOUNT_MD = "MiscellaneousPowerAmount";
+    public final static String MAJOR_VISUAL_EFFECT_MD = "MajorVisualEffect";
+    public final static String VISUAL_EFFECT_MD = "VisualEffect";
     public final static String CUSTOM_NAME = "CustomName";
     public final static String CUSTOM_ARMOR = "CustomArmor";
     public final static String CUSTOM_HEALTH = "CustomHealth";
     public final static String TAUNT_NAME = "Taunt_Name";
-    public final static String FORBIDDEN_MD = "Forbidden";
+    public final static String CUSTOM_STACK = "Forbidden";
     public final static String CUSTOM_POWERS_MD = "Custom";
+    public final static String EVENT_CREATURE = "EventCreature";
+
     //Major powers
     public final static String ZOMBIE_FRIENDS_MD = "ZombieFriends";
     public final static String ZOMBIE_NECRONOMICON_MD = "ZombieNecronomicon";
     public final static String ZOMBIE_TEAM_ROCKET_MD = "ZombieTeamRocket";
-    public final static String ZOMBIE_PARENTS_MD= "ZombieParents";
+    public final static String ZOMBIE_PARENTS_MD = "ZombieParents";
+    public final static String ZOMBIE_BLOAT_MD = "ZombieBloat";
+    public final static String SKELETON_TRACKING_ARROW_MD = "SkeletonTrackingArrow";
+    public final static String SKELETON_PILLAR_MD = "SkeletonPillar";
+
     //Major powers human format
     public final static String ZOMBIE_FRIENDS_H = "ZombieFriends";
     public final static String ZOMBIE_NECRONOMICON_H = "ZombieNecronomicon";
     public final static String ZOMBIE_TEAM_ROCKET_H = "ZombieTeamRocket";
-    public final static String ZOMBIE_PARENTS_H= "ZombieParents";
+    public final static String ZOMBIE_PARENTS_H = "ZombieParents";
+    public final static String ZOMBIE_BLOAT_H = "ZombieBloat";
+    public final static String SKELETON_TRACKING_ARROW_H = "SkeletonTrackingArrow";
+    public final static String SKELETON_PILLAR_H = "SkeletonPillar";
+
     //Minor powers
     public final static String ATTACK_ARROW_MD = "AttackArrow";
     public final static String ATTACK_BLINDING_MD = "AttackBlinding";
@@ -66,6 +82,7 @@ Here's a short list of rules at least most metadata follows:
     public final static String MOVEMENT_SPEED_MD = "MovementSpeed";
     public final static String INVISIBILITY_MD = "Invisibility";
     public final static String TAUNT_MD = "Taunt";
+
     //Minor powers human format
     public final static String ATTACK_ARROW_H = "Archer";
     public final static String ATTACK_BLINDING_H = "Blindness";
@@ -93,14 +110,47 @@ Here's a short list of rules at least most metadata follows:
 
     //powerEffects
     public final static String FROZEN = "Frozen";
-    public final static String FROZEN_COOLDOWN = "FrozenCooldown";
     public final static String ZOMBIE_FRIENDS_ACTIVATED = "ZombieFriendsActivated";
-    public final static String TEAM_ROCKET_MEMBER= "TeamRocketMember";
+    public final static String TEAM_ROCKET_MEMBER = "TeamRocketMember";
     public final static String TEAM_ROCKET_ACTIVATED = "TeamRocketActivated";
     public final static String ZOMBIE_PARENTS_ACTIVATED = "ZombieParentsActivated";
     public final static String ZOMBIE_CHANTING = "ZombieChanting";
     public final static String SHOOTING_ARROWS = "ShootingArrows";
     public final static String SHOOTING_FIREBALLS = "ShootingFireballs";
+    public final static String TRACKING_ARROWS_ACTIVE = "TrackingArrowsActive";
+
+    //powerCooldowns
+    public final static String FROZEN_COOLDOWN = "FrozenCooldown";
+    public final static String ZOMBIE_BLOAT_COOLDOWN = "ZombieBloatCooldown";
+    public final static String ATTACK_CONFUSING_COOLDOWN = "AttackConfusingCooldown";
+    public final static String ATTACK_BLINDING_COOLDOWN = "AttackBlindingCooldown";
+    public final static String ATTACK_FIRE_COOLDOWN = "AttackFireCooldown";
+    public final static String ATTACK_GRAVITY_COOLDOWN = "AttackGravityCooldown";
+    public final static String ATTACK_POISON_COOLDOWN = "AttackPoisonCooldown";
+    public final static String ATTACK_PUSH_COOLDOWN = "AttackPushCooldown";
+    public final static String ATTACK_WITHER_COOLDOWN = "AttackWitherCooldown";
+    public final static String TREASURE_GOBLIN_RADIAL_GOLD_EXPLOSION_COOLDOWN = "TreasureGoblinRadialGoldExplosionCooldown";
+    public final static String TREASURE_GOBLIN_GOLD_SHOTGUN_COOLDOWN = "TreasureGoblinGoldShotgunCooldown";
+    public final static String ZOMBIE_KING_FLAMETHROWER_COOLDOWN = "ZombieKingFlamethrowerCooldown";
+    public final static String ZOMBIE_KING_UNHOLY_SMITE_COOLDOWN = "ZombieKingUnholySmiteCooldown";
+    public final static String ZOMBIE_KING_SUMMON_MINIONS_COOLDOWN = "ZombieKingSummonMinionsCooldown";
+    public final static String TRACKING_ARROWS_COOLDOWN = "TrackingArrowsCooldown";
+    public final static String SKELETON_PILLAR_COOLDOWN = "SkeletonPillarCooldown";
+
+    //displays
+    public final static String ARMOR_STAND_DISPLAY = "ArmorStandDisplay";
 
     //third party compatibility
     public final static String BETTERDROPS_COMPATIBILITY_MD = "betterdrops_ignore";
+    public final static String VANISH_NO_PACKET = "vanished";
+
+    //events
+    public final static String PERSISTENT_ENTITY = "PersistentEntity";
+    public final static String TREASURE_GOBLIN = "TreasureGoblin";
+    public final static String THE_RETURNED = "TheReturned";
+    public final static String ZOMBIE_KING = "ZombieKing";
+    public final static String KRAKEN = "Kraken";
+
+    //player metadata
+    public final static String KILLED_BY_ELITE_MOB = "KilledByEliteMob";
+    public final static String USING_ZOMBIE_KING_AXE = "UsingZombieKingAxe";
