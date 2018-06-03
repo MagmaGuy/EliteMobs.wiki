@@ -1,0 +1,1 @@
+This plugin has a development discord associated to it, which you can join if you follow this [link](https://discord.gg/9f5QSka). You can go there for support, live chat or just general discussion around the topic of EliteMobs or any other plugin I've created.
