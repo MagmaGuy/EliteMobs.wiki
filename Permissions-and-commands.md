@@ -22,6 +22,8 @@
 
 # Admin commands (recommended)
 
+`elitemobs.*` - Gives access to all aspects of the plugin
+
 `/elitemobs getloot` - `elitemobs.getloot`
 
 `/elitemobs giveloot [playerName] [lootName]` - `elitemobs.giveloot`
