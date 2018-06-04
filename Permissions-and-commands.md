@@ -1,49 +1,65 @@
-Command - Permission
+**This wiki page is ordered by `Command` - `Permission`**
 
-/elitemobs stats - elitemobs.stats
+# User commands (recommended)
 
-/elitemobs getloot - elitemobs.getloot
+`/elitemobs stats` - `elitemobs.stats`
 
-/elitemobs giveloot [playerName] [lootName] - elitemobs.giveloot
+## Built-in economy system
 
-/elitemobs spawnmob [entityType] [entityLevel] [entityPower1] [entityPower2] ... - elitemobs.spawnmob
+`elitemobs.currency.user` - groups up all permissions needed for users of the plugin as far as the built-in economy goes (`elitemobs.shop`, `elitemobs.customshop`, `elitemobs.pay`, `elitemobs.wallet`, `elitemobs.cointop`)
 
-/elitemobs killalll aggressiveelites - elitemobs.killall.aggressiveelites
+`/elitemobs shop` - `elitemobs.shop`
 
-/elitemobs killall passiveelites - elitemobs.killall.passiveelites
+`/elitemobs customshop || /elitemobs cshop` - `elitemobs.customshop`
 
-/elitemobs simloot [moblevel] - elitemobs.simloot
+`/elitemobs pay [username] [amount]` - `elitemobs.currency.pay`
 
-/elitemobs reload configs - elitemobs.reload.configs
+`/elitemobs wallet` - `elitemobs.currency.wallet`
 
-/elitemobs reload loot - elitemobs.reload.loot
+`/elitemobs cointop` - `elitemobs.currency.cointop`
 
-elitemobs.scoreboard (no commands, just add or remove to display info scoreboards)
+***
 
-/elitemobs event smalltreasuregoblin - elitemobs.events.smalltreasuregoblin
+# Admin commands (recommended)
 
+`/elitemobs getloot` - `elitemobs.getloot`
 
+`/elitemobs giveloot [playerName] [lootName]` - `elitemobs.giveloot`
 
-All command tied to permissions with "currency" in them use the
+`/elitemobs spawnmob [entityType] [entityLevel] [entityPower1] [entityPower2] ...` - `elitemobs.spawnmob`
 
-built-in economy system
+`/elitemobs spawnbossmob [bossMob]` - `elitemobs.spawnbossmob`
 
-elitemobs.currency.user - groups up all permissions needed for users of the plugin (elitemobs.shop, elitemobs.customshop, elitemobs.pay, elitemobs.wallet, elitemobs.cointop)
+`/elitemobs killall aggressiveelites` - `elitemobs.killall.aggressiveelites`
 
-/elitemobs shop - elitemobs.shop
+`/elitemobs killall passiveelites` - `elitemobs.killall.passiveelites`
 
-/elitemobs customshop || /elitemobs cshop - elitemobs.customshop
+`/elitemobs simloot [moblevel]` - `elitemobs.simloot`
 
-/elitemobs pay [username] [amount] - elitemobs.currency.pay
+`/elitemobs reload configs` - `elitemobs.reload.configs`
 
-/elitemobs add [username] [amount] - elitemobs.currency.add
+`/elitemobs reload loot` - `elitemobs.reload.loot`
 
-/elitemobs subtract [username] [amount] - elitemobs.currency.subtract
+`/elitemobs event [eventName]` - `elitemobs.events`
 
-/elitemobs set [username] [amount] - elitemobs.currency.set
+***
 
-/elitemobs check [username] - elitemobs.currency.check
+## Built-in economy system
 
-/elitemobs wallet - elitemobs.currency.wallet
+`/elitemobs add [username] [amount]` - `elitemobs.currency.add`
 
-/elitemobs cointop - elitemobs.currency.cointop
+`/elitemobs subtract [username] [amount]` - `elitemobs.currency.subtract`
+
+`/elitemobs set [username] [amount]` - `elitemobs.currency.set`
+
+`/elitemobs check [username]` - `elitemobs.currency.check`
+
+***
+
+# Console-only commands
+
+`/elitemobs spawnmob [worldName] [xCoord] [yCoord] [zCoord] [entityType] [entityLevel] [entityPower1] [entityPower2] ...`
+
+# Non-recommended permissions
+
+`elitemobs.scoreboard` (no commands, just add or remove to display info scoreboards)
