@@ -5,7 +5,7 @@
 * `elitemobs.stats`
 * `elitemobs.events.kraken`
 * `elitemobs.events.balrog`
-* `elitemobs.event.fae`
+* `elitemobs.events.fae`
 * `elitemobs.checktier`
 * `elitemobs.adventurersguild`
 * `elitemobs.currency.user`
