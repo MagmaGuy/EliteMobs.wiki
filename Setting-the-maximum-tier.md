@@ -20,3 +20,7 @@ EliteMobs doesn't spawn enchantments with a level over 5. What it does is write 
 ## Does this mean that enchantment levels are meaningless?
 
 **Absolutely not.** EliteMobs has a custom combat system. For EliteMobs, those fake enchantments are as real as real enchantments. It's just that outside of EliteMobs they are always just level 5 at best.
+
+# How do I set the maximum tier level?
+
+This should be done from in-game or on console through the command `/elitemobs setmaxtier [tierLevel]`. **I highly recommend you set it to 100, as low tier levels will not be able to experience a lot of the advanced mechanics EliteMobs has to offer.** Hence, the command should be `/elitemobs setmaxtier 100`.
