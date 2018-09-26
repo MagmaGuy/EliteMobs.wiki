@@ -1,6 +1,6 @@
 # What is an item tier?
 
-Item tiers are levels assigned to most Minecraft items by EliteMobs (currently most relevant for armor and weapons). These tier levels are then used internally by the custom combat system EliteMobs has.
+Item tiers are levels assigned to most Minecraft items by EliteMobs (currently most relevant for armor and weapons). These tier levels are then used internally by the custom combat system EliteMobs has to determine damage dealt, damage received and the level of the Elite Mobs that spawn around a player.
 
 ***
 
