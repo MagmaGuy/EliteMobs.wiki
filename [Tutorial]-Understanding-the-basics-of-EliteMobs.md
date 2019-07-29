@@ -1,7 +1,7 @@
 Here you will find described as briefly as I can the intended gameplay loop for EliteMobs. This guide is aimed at new admins who want to get a grasp of what EliteMobs can do.
 
 # Step 1: Player's first encounter
-A player in your server will eventually acquire armor during normal gameplay. Once they have anything at iron level or better, they will start facing Elite Mobs. These Elite Mobs have a level and can drop three types of loot: procedurally generated loot (the most common kind), custom loot (somewhat rare) and Elite Coins, if the Elite Mob they killed was high level enough, not spawned from a mob spawner and the player did not trigger the antiexploit mechanics during the fight (meaning that they fought it in a fair combat without trapping the Elite Mob).
+A player in your server will eventually acquire armor during normal gameplay. Once they have anything at iron level or better, they will start facing Elite Mobs which spawn naturally around the players with vanilla mobs based on the armor the players are wearing. These Elite Mobs have a level and can drop three types of loot: procedurally generated loot (the most common kind), custom loot (somewhat rare) and Elite Coins, if the Elite Mob they killed was high level enough, not spawned from a mob spawner and the player did not trigger the antiexploit mechanics during the fight (meaning that they fought it in a fair combat without trapping the Elite Mob).
 Upon looting, the player will be informed by the plugin that the coins can be used and the items sold at the store in the Adventurer's Guild.
 
 # Step 2: Discovering the economy
