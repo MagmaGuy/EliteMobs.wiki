@@ -13,7 +13,7 @@ Elite Mobs spawn naturally when the player gear is sufficient. Every time a vali
 
 # What determines the level of the Elite Mob?
 
-Elite Mobs spawn based on the gear that a player or a group of players is wearing in order to provide a somewhat consistent challenge. This level is further influenced by the currently selected guild level, the distance from spawn should admins configure that feature, whether or not a player is near other players (this triggers the party hunting mechanics). You can calculate what level of Elite Mobs you'll be facing if you run the command "/em checktier" and multiply the last number by 50.
+Elite Mobs spawn based on the gear that a player or a group of players is wearing in order to provide a somewhat consistent challenge. This level is further influenced by the currently selected guild level, the distance from spawn should admins configure that feature, whether or not a player is near other players (this triggers the party hunting mechanics). You can calculate what level of Elite Mobs you'll be facing if you run the command "/em checktier" and multiply the last number by 10.
 
 ***
 
