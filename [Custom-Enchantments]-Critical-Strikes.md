@@ -1,0 +1,1 @@
+Critical Strikes give a chance to double the damage dealt to an Elite Mob. Each level of Critical Strike increases the critical strike chance by 10% (10% for level 1, 20% for level 2).
