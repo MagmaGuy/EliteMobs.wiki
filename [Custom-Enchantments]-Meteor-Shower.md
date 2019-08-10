@@ -1,0 +1,1 @@
+The Meteor Shower enchantment summons a meteor shower from the sky above the player. This means that a number of fireballs fall from the sky to hit everything around a player at random. The damage dealt to normal entities is the normal amount for a fireball, or an adjusted amount dealt to Elite Mobs. This can destroy the terrain.
