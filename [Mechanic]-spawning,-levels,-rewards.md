@@ -7,9 +7,31 @@ They spawn based on a percentage chance, which is configurable in the MobCombatS
 
 **If the player gear is not good enough, no Elite Mobs will spawn. If you are just roaming the wilds with no equipment on, you will not find any Elite Mobs.***
 
-# What determines the level of the Elite Mob?
+## What determines the level of the Elite Mob?
 
-Item tier + Guild tier + Party hunting bonus (applied when a player is near other players) * 10.
+* Item tier + Guild tier + Party hunting bonus (applied when a player is near other players) * 10.
+
+## What determines a player's item tier?
+
+* Material tier + main enchantment level + elite main enchantment level
+
+Keep in mind that the item tier for spawning is the average of the item tier for all armor items plus the best weapon in the hotbar. Additionally, secondary enchantments help in dealing more damage but will not increase the item tier.
+
+### Material tiers
+* Diamond material: Tier 10
+* Iron material: Tier 6
+* Stone / Chain material: Tier 3
+* Gold / Wood / Leather material: Tier 0
+
+### Main enchantments:
+* Swords, axes: Sharpness
+* Any armor: Protection
+* Bows: Power
+
+### Item example:
+
+Diamond sword with sharpness 5 and elite sharpness 2:
+* 10 (material tier) + 5 (main enchantment) + 2 (elite main enchantment) = tier 17 item
 
 ***
 
