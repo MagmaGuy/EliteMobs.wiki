@@ -1,11 +1,21 @@
 Here you will find described as briefly as I can the intended gameplay loop for EliteMobs. This guide is aimed at new admins who want to get a grasp of what EliteMobs can do.
 
 # Step 1: Player's first encounter
-A player in your server will eventually acquire armor during normal gameplay. Once they have anything at iron level or better, they will start facing Elite Mobs which spawn naturally around the players with vanilla mobs based on the armor the players are wearing. These Elite Mobs have a level and can drop three types of loot: procedurally generated loot (the most common kind), custom loot (somewhat rare) and Elite Coins if the Elite Mob they killed was high level enough, not spawned from a mob spawner and the player did not trigger the antiexploit mechanics during the fight (meaning that they fought it in a fair combat without trapping the Elite Mob).
+A player in your server will acquire armor during normal gameplay. Once they have anything at iron level or better, they will start facing Elite Mobs which spawn naturally around them on the armor the players are wearing.
+These Elite Mobs (when their level is high enough and the antiexploit system isn't triggered) can drop three types of loot:
+
+* Procedurally generated loot (the most common kind)
+* Custom loot (somewhat rare)
+* Elite Coins
+
+(Note: You can read more about Elite Mob spawning and rewards [here](https://github.com/MagmaGuy/EliteMobs/wiki/%5BMechanic%5D-Spawning,-Tiers,-Loot))
+
 Upon looting, the player will be informed by the plugin that the coins can be used and the items sold at the store in the Adventurer's Guild.
 
 # Step 2: Discovering the economy
-Once the player has gotten the information about selling items, they'll naturally be drawn to sell it. If the world is set up, they will then find the Adventurer's Guild NPCs (details for world download and setup and in the spigot resource post). They will find out that EliteMobs uses its own currency, which is necessary to make sure that the item prices aren't broken and that the progression works correctly. Players will find out that they can unlock guild tiers, and will later discover that this is required if they wish to progress beyond level 100 elite mobs, as they will not get loot beyond tier 10 without unlocking more ranks. They will also find out about the quest system, and start fulfilling quests to get extra currency for their trouble, which will naturally lead them to seek opponents they would otherwise avoid. They may also find the Combat Instructor NPC, which will give them tips about the combat system. Globally, all NPCs give players important advice as they simply chat with them.
+Once the player has gotten the information about selling items, they'll naturally be drawn to sell it. If the world is set up, they will then find the Adventurer's Guild NPCs (details for world download and setup and in the spigot resource post).
+
+They will find out that EliteMobs uses its own currency, which is necessary for balance reasons. They will also find out that they can unlock guild tiers, and will later discover that this is required if they wish to progress beyond level 100 elite mobs, as they won't get loot beyond tier 10 without unlocking more ranks. They will also be able to find out about the quest system, and start fulfilling quests to get extra currency, which will naturally lead them to seek opponents they would otherwise avoid. They may also find the Combat Instructor NPC, which will give them tips about the combat system. Globally, all NPCs give players important advice as they simply chat with them.
 
 # Step 3: Progression
 Now that the players have an idea of what's ahead of them, they will fight against increasingly stronger Elite Mobs as they progress through item tiers. By the time they reach diamond tier, they will find themselves capped by their guild tier, which should encourage them to unlock further tiers. Additionally, they will encounter random events which should increase their interest in the various mechanics that the plugin has to offer, especially when it comes to custom enchantments such as the flamethrower.
