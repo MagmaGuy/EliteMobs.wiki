@@ -1,14 +1,24 @@
 The guild tier loot limiter limits the best loot a player can loot based on their guild tier. By default, players are limited in the following ways (assuming you're using the default settings):
 
+
 Guild tier 1 (default): up to tier 10 items, level 100 mobs
+
 Guild tier 2: up to tier 20 items, level 200 mobs
+
 Guild tier 3: up to tier 30 items, level 300 mobs
+
 Guild tier 4: up to tier 40 items, level 400 mobs
+
 Guild tier 5: up to tier 50 items, level 500 mobs
+
 Guild tier 6: up to tier 60 items, level 600 mobs
+
 Guild tier 7: up to tier 70 items, level 700 mobs
+
 Guild tier 8: up to tier 80 items, level 800 mobs
+
 Guild tier 9: up to tier 90 items, level 900 mobs
+
 Guild tier 100: up to tier 100 items, level 1000 mobs
 
 # How this works & edge cases
