@@ -137,7 +137,7 @@ If the item has a numeric value - henceforth called ***weight*** -, it will drop
 
 `scalability` sets how the item scales. ***Please note that all items with a non-dynamic `dropWeight` automatically get a static `scalability`. The valid options for these are:
 
-* ***`fixed`****
+* ***`fixed`***
 
 * ***`limited`***
 
