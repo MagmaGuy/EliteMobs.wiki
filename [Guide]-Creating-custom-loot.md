@@ -147,7 +147,7 @@ If the item has a numeric value - henceforth called ***weight*** -, it will drop
 
 ***
 
-***A quick note on enchantment nomenclature:*** All weapon and armor items have a `main enchantment` - this is sharpness for swords/axes, power for bows and protection for all armor - and all other enchantments are `secondary enchantments`***
+***A quick note on enchantment nomenclature:*** All weapon and armor items have a `main enchantment` - this is sharpness for swords/axes, power for bows and protection for all armor - and all other enchantments are `secondary enchantments`
 
 ***
 
