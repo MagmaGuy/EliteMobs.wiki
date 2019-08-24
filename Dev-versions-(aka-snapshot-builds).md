@@ -1,1 +1,0 @@
-Every public release is preceded by 5-20 developer versions. If you wish to become a tester and get early access to features, please join the discord channel over at [https://discord.gg/kzBWEJ](https://discord.gg/kzBWEJ)
