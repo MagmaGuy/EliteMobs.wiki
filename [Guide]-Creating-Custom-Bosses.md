@@ -1,0 +1,144 @@
+# Creating custom bosses
+
+As of 7.1.0 it is possible to create your own Elite Mob Bosses. What follows is a guide on how to create these manually. A webapp to create them will be made available soon.
+
+***Please note that Custom Bosses can only spawn when summoned via the `/em spawn [customboss] [level]` command.*** Advanced spawning options will be added for 7.2.0
+
+## Example boss
+
+Firstly, you need to know where to find the custom bosses. All EliteMobs custom bosses are in the ~/EliteMobs/custombosses folder (where ~ is whatever your plugin directory is).
+
+Each custom boss is stored as its own file, meaning that if you want to create bosses you'll need to create a new file and upload it to this directory. I recommend you following the naming format (meaning names_are_lowercase_and_separated_with_underscores.yml).
+
+By default, EliteMobs comes preloaded with a default Custom Boss in the configuration file `test_boss.yml` wilkl exists to help admins learn the capabilities of these bosses. We'll be using this boss as an example throughout this guide. This file has the following settings:
+
+```yml
+isEnabled: true
+entityType: ZOMBIE
+name: '&eTest boss'
+level: dynamic
+timeout: 10
+isPersistent: false
+healthMultiplier: 2.0
+damageMultiplier: 0.5
+helmet: GOLDEN_HELMET
+chestplate: IRON_CHESTPLATE
+leggings: LEATHER_LEGGINGS
+boots: CHAINMAIL_BOOTS
+mainHand: GOLDEN_AXE
+offHand: SHIELD
+isBaby: false
+powers:
+- invulnerability_knockback.yml
+spawnMessage: A test boss has been spawned!
+deathMessage: A test boss has been slain by $players!
+escapeMessage: A test boss entity has escaped!
+locationMessage: 'Test entity: $location'
+uniqueLootList:
+- magmaguys_toothpick.yml:1
+dropsEliteMobsLoot: true
+dropsVanillaLoot: true
+trails:
+- BARRIER
+onDamageMessages:
+- I've hit you!
+onDamagedMessages:
+- I've been hit!
+```
+
+## isEnabled
+
+`isEnabled` sets whether or not the Custom Boss is enabled. ***Important:*** if you disable Elite Mobs associated to events, you will cause errors. You need to disable the events in the events folder instead. This is only meant to prevent Custom Bosses to spawn from commands.
+
+## entityType
+
+`entityType` sets the type of entity the Boss Mob will be. ***This uses the Spigot API values which you can find [here](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/entity/EntityType.html). Only entity types that can be Elite Mobs in the first place can be Custom Bosses (the entities in the mobproperties folder).***
+
+## name
+
+`name` sets the display name of the Custom Boss. ***If you want to use color codes, make sure you surround your name with '' (such as '&2Test')***
+
+## level
+
+`level` sets the level of the Custom Boss. The valid options for these are:
+
+* ***Any positive natural numeric value***
+* ***`dynamic`***
+
+Using a positive natural number (such as a number between `1` and `1500`) will force the Custom Boss to always use that level.
+
+`dynamic` sets the mob level to be challenging for the highest tier player currently online. As such, no one in the server will find it easy to kill, although lower tier players will have a particularly hard time at it. Also note that this is ignored in the spawn command, as you set the level in the command arguments.
+
+## timeout
+
+`timeout` sets the amount of time, ***in minutes***, that passes before the Custom Boss "escapes" or, in other words, automatically despawns. When set to `0`, the Custom Boss will never despawn from a timeout.
+
+## isPersistent
+
+`isPersistent` sets whether the Custom Boss can survive a chunk unload. This is recommended for big bosses, but not for minions / trash mobs. Too many active persistent Custom Bosses may cause some performance issues (when in the hundreds).
+
+## healthMultiplier
+
+`healthMultiplier` modifies the amount of hit necessary to kill a Custom Boss. Values between `0.0001` and `0.9999` lower the amount of hits needed to kill the Custom Boss. Values above `1` increase the amount of hits needed to kill the Custom Boss. This multiplier doesn't actually change the health, just give it damage reduction or damage increase (armor), but it is called `healthMultiplier` for the sake of simplicity.
+
+## damageMultiplier
+
+`damageMultiplier` modifies the damage the Custom Boss deals to players. Values between `0.0001` and `0.9999` lowers the damage. Values above `1` increase it. Does not affect the custom damage of some very specific powers (such as the GoldShotgun).
+
+## helmet/chestplate/boots/mainhand/offhand
+
+`helmet`/`chestplate`/`boots`/`mainHand`/`offHand` set the items in those slots. ***This uses the Spigot API values which you can find [here](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Material.html).*** This only affects entity types that can wear armor.
+
+## isBaby
+
+`isBaby` sets whether that Custom Boss is spawned as a baby entity. This is only applicable for entity types that can have baby entity variants, such as Zombies.
+
+## powers
+
+`powers` lists the powers that the Custom Boss has. These powers are the filenames of the powers that can be found the in `~/EliteMobs/powers` directory. Some entity types can't have certain powers, and though I can not provide a full list of incompatibilities, I'll let you know that the Phantom entity is prone to causing a some issues. These are not fixable, as they are vanilla Minecraft limitations.
+
+## spawnMessage
+
+`spawnMessage` sets the message that gets broadcasted to players upon Custom Boss spawn.
+
+## deathMessage
+
+`deathMessage` sets the message that gets broadcasted to players upon Custom Boss death. This uses the `$players$ placeholder which gets replaced with a list of all the players that participated in killing the Custom Boss using their display name.
+
+## escapeMessage
+
+`escapeMessage` sets the message that gets broadcasted to players upon Custom Boss escape. This only happens if a `timeout` time has been set for the Custom Boss, and when that time has elapsed.
+
+## locationMessage
+
+`locationMessage` sets the message shown in the BossBar. This is used to track both Custom Boss health and its location in the server. It uses the `$location` placeholder which gets automatically replaced with the custom boss' coordinates. The `$location` placeholder can be removed from the message (or the entire configuration option can be removed) for server that do not wish to display the locations near player bases.
+
+## uniqueLootList
+
+`uniqueLootList` sets the loot that drops from the custom boss. This is a list of items which follows the following format:
+
+* ***`item:chanceToDrop`***
+
+The `item` field is filled with the file name of the custom item in the `~/EliteMobs/customitems` directory. In our case, it's `magmaguys_toothpick.yml`. The `chanceToDrop` is a value between `0` and `1` which expresses the odds of the item dropping. `0` expresses a 0% chance to drop, whereas `1` expresses a 100% chance to drop. `0.5` is 50%.
+
+The item dropped does not necessarily have to have the `unique` `itemType` tag.
+
+## dropsEliteMobsLoot
+
+`dropsEliteMobsLoot` sets whether the Custom Boss will drop EliteMobs loot, excluding items in the `uniqueLootList`. This affects the loot that would drop from a normal Elite Mob and the loot shower coins. It is highly recommended that you disable this for trash mobs and reinforcement mobs.
+
+## dropsVanillaLoot
+
+`dropsVanillaLoot` sets whether the Custom Boss will drop the vanilla loot usually associated to its vanilla mob type.
+
+## trails
+
+`trails` sets the type of trail that the Custom Boss have. These are a list, so multiple can be selected (and repeatedly) to craft unique effects. Trails can both be particles or items. Both particles and item names have to be pulled from the Spigot API - [here](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Particle.html) for items and [here](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Material.html) for trails.
+
+## onDamageMessage
+
+`onDamageMessage` sets the message that the Boss Mob displays when they hit a player. This is a list, and the one used is randomized from the list.
+
+## onDamagedMessage
+
+`onDamagedMessage` sets the message that the Boss Mob displays when damaged by a player. This is a list, and the one used is randomized from the list.
