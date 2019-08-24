@@ -1,6 +1,7 @@
 * Guides
   * [Creating custom loot](https://github.com/MagmaGuy/EliteMobs/wiki/%5BGuide%5D-Creating-custom-loot)
   * [Elite Powers](https://github.com/MagmaGuy/EliteMobs/wiki/%5BGuide%5D-Elite-Powers)
+  * [FAQ](https://github.com/MagmaGuy/EliteMobs/wiki/%5BGuide%5D-FAQ)
   * [Permissions and commands](https://github.com/MagmaGuy/EliteMobs/wiki/%5BGuide%5D-Permissions-and-commands)
   * [Understanding the basics of EliteMobs](https://github.com/MagmaGuy/EliteMobs/wiki/%5BGuide%5D-Understanding-the-basics-of-EliteMobs)
 * Custom Enchantments
