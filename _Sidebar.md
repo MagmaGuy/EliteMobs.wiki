@@ -1,3 +1,21 @@
-test1
-test2
-test3
+* Guides
+  * [Creating custom loot](https://github.com/MagmaGuy/EliteMobs/wiki/%5BGuide%5D-Creating-custom-loot)
+  * [Elite Powers](https://github.com/MagmaGuy/EliteMobs/wiki/%5BGuide%5D-Elite-Powers)
+  * [Permissions and commands] https://github.com/MagmaGuy/EliteMobs/wiki/%5BGuide%5D-Permissions-and-commands
+  * [Understanding the basics of EliteMobs](https://github.com/MagmaGuy/EliteMobs/wiki/%5BGuide%5D-Understanding-the-basics-of-EliteMobs)
+* Custom Enchantments
+  * [Critical Strikes](https://github.com/MagmaGuy/EliteMobs/wiki/%5BCustom-Enchantments%5D-Critical-Strikes)
+  * [Elite Protection](https://github.com/MagmaGuy/EliteMobs/wiki/%5BCustom-Enchantments%5D-Elite-Protection)
+  * [Elite Sharpness](https://github.com/MagmaGuy/EliteMobs/wiki/%5BCustom-Enchantments%5D-Elite-Sharpness)
+  * [Flamethrower](https://github.com/MagmaGuy/EliteMobs/wiki/%5BCustom-Enchantments%5D-Flamethrower)
+  * [Hunter](https://github.com/MagmaGuy/EliteMobs/wiki/%5BCustom-Enchantments%5D-Hunter)
+  * [Meteor Shower](https://github.com/MagmaGuy/EliteMobs/wiki/%5BCustom-Enchantments%5D-Meteor-Shower)
+  * [Soulbind](https://github.com/MagmaGuy/EliteMobs/wiki/%5BCustom-Enchantments%5D-Soulbind)
+* Mechanics
+  * [Guild tier loot limiter](https://github.com/MagmaGuy/EliteMobs/wiki/%5BMechanic%5D-Guild-tier-loot-limiter)
+  * [Spawning, Tiers, Loot](https://github.com/MagmaGuy/EliteMobs/wiki/%5BMechanic%5D-Spawning,-Tiers,-Loot)
+* Game Modes
+  * [Nightmare mode](https://github.com/MagmaGuy/EliteMobs/wiki/%5BGame-Mode%5D-Nightmare-mode)
+  * [Region leveling mode](https://github.com/MagmaGuy/EliteMobs/wiki/%5BGame-Mode%5D-Region-leveling-mode)
+* Worldguard
+  * [Worldguard flags](https://github.com/MagmaGuy/EliteMobs/wiki/%5BWorldguard%5D-Worldguard-flags)
