@@ -109,7 +109,7 @@ This will default to applying the effect on hit only.
 
 * ***`dynamic`***
 
-* Any positive number (I recommend keeping them between `1-100`).
+* Any positive number (I recommend keeping them between `1-10`).
 
 
 ***
