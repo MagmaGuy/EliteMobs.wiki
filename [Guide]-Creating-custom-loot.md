@@ -1,67 +1,190 @@
 # Creating custom loot
 
-As of 5.0.0, the custom loot system has been vastly improved through the use of item tags. Another wiki page will detail how these work (from a more technical / dev perspective), while this page will detail the creation process for custom loot.
+As of 7.1.0 the item system has changed to a new and improved format. What follows below is a guide on how to create custom items manually. A webapp will be made available soon to make this process easier.
 
-# Getting started
+# Example item
 
-This guide will focus on the webapp I created for the plugin. You can find the link to that webapp by [clicking here](https://magmaguy.com/EliteMobs_Webapp.html). While it is entirely possible to write custom loot manually, I find this solution to be more reliable for most admins as it does all the strict yml formatting out for the admins.
+Firstly, you need to know where to find the custom items. All EliteMobs custom items are in the ~/EliteMobs/customitems folder (where ~ is whatever your plugin directory is). 
 
-This webapp and other resources are, as always, available on my website [https://magmaguy.com/](https://magmaguy.com/).
+Each item is stored as its own file, meaning that if you want to create new items you'll need to create a new file and upload it to this directory. I recommend you following the naming format (meaning names_are_lowercase_and_separated_with_underscores.yml).
 
-## Item Name (Mandatory)
+For this example, I am calling our theoretical item's configuration file `test_item.yml`.
 
-This is not the name that shows up in-game, but the name that gets used by the item parser. I recommend you make this unique and name it after the custom in-game item name, without using any color codes.
+Here are the contents of our `test_item.yml`:
 
-## Item Type: (Mandatory)
+```yml
+isEnabled: true
+material: WOODEN_AXE
+name: '&4Test item'
+lore:
+- This is a cool item
+- It has cool lore
+enchantments:
+- DAMAGE_ALL,10
+- FLAMETHROWER,1
+potionEffects:
+- FAST_DIGGING,0,self,onHit
+- POISON,0,target,onHit
+- GLOWING,0,self,continuous
+dropWeight: dynamic
+scalability: scalable
+itemType: custom
+```
 
-Determines what item the custom item will be. Make sure you pick a material type from [this list](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Material.html) and write it down exactly in the same format as in that page or else it will not work.
+## isEnabled
 
-## Item Display Name: (Mandatory)
+`isEnabled` enables or disables the item from dropping. This won't affect items already dropped.
 
-Determines the in-game name of the item. Supports the regular Minecraft color and formatting codes like `&a`
+## material
 
-## Item Lore: (mandatory)
+`material` sets the item material. ***All material names are derived from the spigot API***. You can find the list of valid material names [here](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Material.html).
 
-Sets the in-game item lore. Can have multiple lines. Accepts color and formatting codes.
+## name
 
-## Enchantments: (optional)
+`name` sets the in-game name of the item. ***If you want to use color codes, make sure you surround your name with '' (such as `'&2Test'`)***
 
-Sets the in-game enchantments. All Minecraft enchantments should be listed there. Make sure you remember to set the level of the enchantment.
+## lore
 
-## Potion Effects: (optional)
+`lore` sets the lore of the item. ***Please follow the same color coding rules as the ones for `name` if you want to use color codes.*** Lore can have an arbitrary amount of lines, from 0 to whatever Minecraft's limit is.
 
-Sets the potion effects associated to the item. All Minecraft potion effects should be listed there. Make sure you remember to set the level of the potion effect. Can be applied in a variety of ways through the tags.
+## enchantments
 
-### Potion Effects : Apply effect to the player
+`enchantments` sets the enchantments on the item. The correct format for these is:
 
-Makes the potion effect associated to the item apply to the person wearing the item.
+* `enchantmentName:enchantmentLevel`
 
-### Potion Effects : Apply effect to the enemy
+The list of valid enchantment names can be found in the `~/EliteMobs/enchantments` directory. ***This includes both vanilla and custom enchantments, such as the flamethrower, critical strikes, hunter and meteor shower custom enchants***.
 
-Makes the potion effect apply to the living entity hit by the item.
+The minimum enchantment level is ***1***. Just like vanilla, some enchantments stop scaling after a certain level. Additionally, some enchantments may break beyond certain limits due to vanilla restrictions.
 
-### Potion effects: Constantly reapply effect on player
+## potionEffects
 
-Makes the potion effect last forever as long as the player is wearing the item. Does not do anything if the entity that is set to get the potion effect is the enemy.
+`potionEffects` sets which potion effects will be in the item. The correct format for these is:
 
-### Potion effects: Apply when enemy gets hit
+* `potionEffectName:potionEffectLevel:affectedEntity:applicationMethod`
 
-Makes the potion effect only apply when a living entity is hit by the item*. Does not do anything if the entity that is set to get the potion effect is the enemy, as this is the only possible behavior.
+The list of valid potion effects can be found in the `~/EliteMobs/potionEffects` directory. Currently no custom potion effects exist.
 
-## Weight (Optional)
+The minimum potion effect level is ***0***, meaning that 0 is actually 1 (and 1 is actually 2, so on). This is due to how Minecraft does potion effects. Using values beyond vanilla limits is not recommended as Minecraft tends to become extra glitchy when you attempt to do it.
 
-Sets the drop chance of the item. The drop chance can by dynamic or static.
+### affectedEntity
 
-### Dynamic weight:
+`affectedEntity` sets whether the player or the entity hit by the player are affected by the potion effect. The valid options for these are:
 
-The item is added to the dynamic custom loot list. This loot only drops at level-appropriate mobs, preventing things such as level 2 Elite Mobs dropping god armor or level 200 Elite Mobs dropping complete garbage. This is the recommended behavior, and is what the plugin defaults to when no values are present.
+* ***`self`***
 
-### Static weight:
+* ***`target`***
 
-Any numeric value (which have to be over 1) will make the item static and be added to the static custom loot list. The value is counted as a weight under a weighted probability system. The higher the weight, the higher the chance that this item, _from all static items_ and **_not from all items in general_** will drop (for more details, please refer to the page about how the item drop mechanics work).
+All potion effects can be applied either to the player or their target. This means that the following two examples are possible:
 
-This specific setting was created with charms and unique items in mind. These type of utility items do not have an inherent combat worth, and are usually just a handy thing to have, as they can refill food or give players night vision. 
+* Example 1: `POISON,0,target,onHit`
 
-Please try to avoid leaving items useful to combat in this category, as it will break the item progression and potentially flood the server with easy-to-obtain powerful armor and weapons.
+Where the entity hit by the player who has this enchantment on their weapon will be poisoned.
 
-*Still counts if the item is just being held in the right or left hand as long as the living entity gets struck by the player.
+* Example 2: `HEAL,0,target,onHit`
+
+Where the entity hit by the player who has this enchantment on their weapon will be healed.
+
+***Please note that the `target` key will only work for held items.*** This means that a worn helmet with a `target` potion effect will do nothing upon hit, but will do something if the players is holding it when they hit an enemy. ***As such, the `target` keyword should be reserved for weapons or for charms*** (items you want players to hold in offhand during combat).
+
+### applicationMethod
+
+`applicationMethod` sets when the effect is applied. The valid options for these are:
+
+* ***`onHit`***
+
+* ***`continuous`***
+
+Enchantments applied `onHit` will only be activated for a short duration of time upon hitting an entity. Some potion effects may have custom cooldowns to prevent exploits, such as the `HEAL` potion effect. Meanwhile, potion effects applied with the `continuous` key will continuously get reapplied for as long as the player holds or wears the item - but much like the `onHit` key, some potion effects may have custom cooldowns to prevent exploits.
+
+***Please note: The following combinations of keywords are not possible***
+
+* ***`potionEffect:level:target:continuous`***
+
+This will default to applying the effect on hit only.
+
+ ## dropWeight
+
+`dropWeight` sets, in part, the loot table this item belongs to. The valid options for these are:
+
+* ***`dynamic`***
+
+* Any positive number (I recommend keeping them between `1-100`).
+
+
+***
+
+
+***Before going into further detail regarding how these work, a quick note on EliteMobs loot tables:*** EliteMobs has five different loot tables by default - `proceduralItemDropWeight`, `weighedItemDropWeight`, `fixedItemDropWeight`, `limitedItemDropWeight` and `scalableItemDropWeight`. When a player kills an Elite Mob, EliteMobs does picks at random based on a weighed probability which you can configure on `ItemSettings.yml` with the following values:
+
+```yml
+proceduralItemDropWeight: 90.0
+weighedItemDropWeight: 1.0
+fixedItemDropWeight: 10.0
+limitedItemDropWeight: 3.0
+scalableItemDropWeight: 6.0
+```
+
+Weighed probability means items with a larger weight have a proportionately larger chance of being the one picked. This essentially means that by default the procedural items get dropped 90% of the time, whereas the scalable items only get dropped 6% of the time (as the sum of all the weights adds up to 100).
+
+***
+
+If the item is dynamic, the plugin will judge how good the item is and only drop it when the mob killed is of an appropriate level. ***This is the ideal keyword for items meant for combat, such as weapons or armor!***
+
+If the item has a numeric value - henceforth called ***weight*** -, it will drop when the `weighedItemDropWeight` is randomly selected, and when the item gets picked from among all of the weighed item. If the item is "heavier", meaning that it has a larger numeric value, it will drop more often among the weighed items, but will not increase the overall drop rate of weighed items. If it is too heavy, it may make other weighed items nearly impossible to obtain. As such, make sure you look at the weights of other items before picking a weight for your item. Most default weighed items have a weight of ***1***. ***Most important of all, these items will drop at any time! Do not use the weight system for combat items.*** You may accidentally give players a sword that is excessively good or excessively bad, as these items are as likely to drop from a level 1 zombie as from a level 1,500 wither skeleton. If you are making a combat item, use the `dynamic` keyword. If you want a passive bonus held in the offhand, following the charm system, use the weighed system.
+
+## scalability
+
+`scalability` sets how the item scales. ***Please note that all items with a non-dynamic `dropWeight` automatically get a static `scalability`. The valid options for these are:
+
+* ***`fixed`****
+
+* ***`limited`***
+
+* ***`scalable`***
+
+`fixed` scalability items only ever drop exactly as they are in the configuration file. As such, they will very rarely ever drop, as very few elite mobs will be judged by EliteMobs to have the exact right level range to drop an item of this tier.
+
+***
+
+***A quick note on enchantment nomenclature:*** All weapon and armor items have a `main enchantment` - this is sharpness for swords/axes, power for bows and protection for all armor - and all other enchantments are `secondary enchantments`***
+
+***
+
+`limited` scalability items have the options set in the configuration file as their maximum values. This means that their `main enchantment will go up to whatever is set in the configuration file. This means that the maximum tier of the item is variable, which in turn means that these items will show up far more frequently than `fixed` scalability items - ***but won't show up after a tier***, as the mobs will be too high level to warrant dropping a low tier weapon or piece of armor. The `secondary enchantments` will be randomized on drop, and only scale up to what is set in the configuration file (though they may limited by the max tier of the item, meaning that if the item is low tier they may never have all of the `secondary enchantments` simultaneously).
+
+`scalable` scalability ***is the recommended option for custom items***. The `main enchantment`, when present in the custom item, will scale to the globally defined enchantment limit, meaning that the item can drop at nearly any time, only having lower tier limit in the material's tier. These items will always drop with the appropriate `main enchantment`, meaning that level 100 elite mobs may drop it with the `main enchantment` at level 5, whereas by level 1000 they will drop it at level 95. `Secondary enchantments` are also only limited by global settings.
+
+In the case of our `test_item.yml` example, a level 1 Elite Zombie would drop it with no enchantments on it, only having the potion effects, name and lore in it. However, a level 1,500 Elite Zombie would drop it with Sharpness 5, Elite Sharpness 95 and Flamethrower 1 - as these are the limits of these enchantments.
+
+## itemType
+
+`itemType` is used to limit where an item may appear. The valid options for these are:
+
+* ***`custom`***
+
+* ***`unique`***
+
+`custom` itemType means that the item is simply a custom item, and may drop from any Elite Mob and be purchased at the custom item shop.
+
+`unique` itemType means that the item can not be looted from Elite Mobs, and can not be purchased from the custom item shop. This is recommended for items that are meant to be obtained exclusively from Custom Bosses (as is the case with the Meteor Shower Scroll and Zombie King's Axe).
+
+# Simplified item creation
+
+All fields are not mandatory when creating items. If an item has no `dropWeight` defined, it defaults to `dynamic`. If an item has no `scalability` defined, it defaults to `scalable`. If an item has no `itemType` defined, it defaults to `custom`. This means that, by default, if these fields are not present, EliteMobs uses the recommended settings for combat items. This also means that our `test_item.yml` item can be simplified to be the following:
+
+```yml
+isEnabled: true
+material: WOODEN_AXE
+name: '&4Test item'
+lore:
+- This is a cool item
+- It has cool lore
+enchantments:
+- DAMAGE_ALL,10
+- FLAMETHROWER,1
+potionEffects:
+- FAST_DIGGING,0,self,onHit
+- POISON,0,target,onHit
+- GLOWING,0,self,continuous
+````
