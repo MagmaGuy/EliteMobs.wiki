@@ -19,3 +19,4 @@
   * [Region leveling mode](https://github.com/MagmaGuy/EliteMobs/wiki/%5BGame-Mode%5D-Region-leveling-mode)
 * Third party support
   * [Worldguard flags](https://github.com/MagmaGuy/EliteMobs/wiki/%5BThird-party-support%5D-Worldguard-flags)
+  * [Vault](https://github.com/MagmaGuy/EliteMobs/wiki/%5BThird-party-support%5D-Vault)
