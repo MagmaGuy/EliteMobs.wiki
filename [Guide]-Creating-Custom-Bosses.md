@@ -10,7 +10,7 @@ Firstly, you need to know where to find the custom bosses. All EliteMobs custom 
 
 Each custom boss is stored as its own file, meaning that if you want to create bosses you'll need to create a new file and upload it to this directory. I recommend you following the naming format (meaning names_are_lowercase_and_separated_with_underscores.yml).
 
-By default, EliteMobs comes preloaded with a default Custom Boss in the configuration file `test_boss.yml` wilkl exists to help admins learn the capabilities of these bosses. We'll be using this boss as an example throughout this guide. This file has the following settings:
+By default, EliteMobs comes preloaded with a default Custom Boss in the configuration file `test_boss.yml` which exists to help admins learn the capabilities of these bosses. We'll be using this boss as an example throughout this guide. This file has the following settings:
 
 ```yml
 isEnabled: true
