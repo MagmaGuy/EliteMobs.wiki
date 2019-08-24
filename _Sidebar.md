@@ -17,5 +17,5 @@
 * Game Modes
   * [Nightmare mode](https://github.com/MagmaGuy/EliteMobs/wiki/%5BGame-Mode%5D-Nightmare-mode)
   * [Region leveling mode](https://github.com/MagmaGuy/EliteMobs/wiki/%5BGame-Mode%5D-Region-leveling-mode)
-* Worldguard
-  * [Worldguard flags](https://github.com/MagmaGuy/EliteMobs/wiki/%5BWorldguard%5D-Worldguard-flags)
+* Third party support
+  * [Worldguard flags](https://github.com/MagmaGuy/EliteMobs/wiki/%5BThird-party-support%5D-Worldguard-flags)
