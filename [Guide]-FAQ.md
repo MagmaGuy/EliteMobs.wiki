@@ -1,3 +1,6 @@
+If you have a question that isn't listed here, ***take a look at the sidebar*** to see if it has a page dedicated to it in the wiki!
+
+
 # Can I use Vault? / Can I tie the Elite Coins economy to my server's economy?
 
 [Information available here.](https://github.com/MagmaGuy/EliteMobs/wiki/%5BThird-party-support%5D-Vault)
