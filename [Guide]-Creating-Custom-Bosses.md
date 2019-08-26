@@ -2,7 +2,7 @@
 
 As of 7.1.0 it is possible to create your own Elite Mob Bosses. What follows is a guide on how to create these manually. A webapp to create them will be made available soon.
 
-***Please note that Custom Bosses can only spawn when summoned via the `/em spawn [customboss] [level]` command.*** Advanced spawning options will be added for 7.2.0
+***Please note that Custom Bosses can only spawned when summoned via the `/em spawn [customboss] [level]` command or using the spawnChance config option.*** Advanced spawning options will be added for 7.2.0
 
 ## Example boss
 
@@ -44,6 +44,7 @@ onDamageMessages:
 - I've hit you!
 onDamagedMessages:
 - I've been hit!
+spawnChance: 0
 ```
 
 ## isEnabled
@@ -142,3 +143,7 @@ The item dropped does not necessarily have to have the `unique` `itemType` tag.
 ## onDamagedMessage
 
 `onDamagedMessage` sets the message that the Boss Mob displays when damaged by a player. This is a list, and the one used is randomized from the list.
+
+## spawnChance
+
+`spawnChance` sets the chance of the custom boss spawning naturally. The odds are contained between `0` and `1`, where `0` is a 0% chance and `1` is a 100% chance (`0.5` is a 50% chance). Only Elite Mobs of the same type are eligible for becoming Custom Bosses. This means that if you set your `spawnChance` to `0.5` and your custom boss is a Blaze entity type, every time an Elite Blaze spawns there's a 50% chance that it will become your Custom Boss. I recommend you keep the odds of conversion between 1/100 and 1/1000 (`0.01` and `0.001`) depending on how many players you have and how rare you want your Custom Boss to be.
