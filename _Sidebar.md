@@ -12,7 +12,7 @@
   * [Elite Sharpness](https://github.com/MagmaGuy/EliteMobs/wiki/%5BCustom-Enchantments%5D-Elite-Sharpness)
   * [Flamethrower](https://github.com/MagmaGuy/EliteMobs/wiki/%5BCustom-Enchantments%5D-Flamethrower)
   * [Hunter](https://github.com/MagmaGuy/EliteMobs/wiki/%5BCustom-Enchantments%5D-Hunter)
-  * [Ice Breaker] (https://github.com/MagmaGuy/EliteMobs/wiki/%5BCustom-Enchantments%5D-Ice-Breaker)
+  * [Ice Breaker](https://github.com/MagmaGuy/EliteMobs/wiki/%5BCustom-Enchantments%5D-Ice-Breaker)
   * [Meteor Shower](https://github.com/MagmaGuy/EliteMobs/wiki/%5BCustom-Enchantments%5D-Meteor-Shower)
   * [Soulbind](https://github.com/MagmaGuy/EliteMobs/wiki/%5BCustom-Enchantments%5D-Soulbind)
 * Mechanics
