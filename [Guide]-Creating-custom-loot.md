@@ -57,12 +57,12 @@ The list of valid enchantment names can be found in the `~/EliteMobs/enchantment
 
 Currently, the following are valid custom enchantments:
 ```
-critical_strikes
-drilling
-flamethrower
-hunter
-ice_breaker
-meteor_shower
+CRITICAL_STRIKES
+DRILLING
+FLAMETHROWER
+HUNTER
+ICE_BREAKER
+METEOR_SHOWER
 ```
 
 Please note that Elite Protection, Elite Sharpness and Soulbind have their own assignment logic and should never be assigned in a custom item. Read the wiki entries for those custom enchantments to understand why.
