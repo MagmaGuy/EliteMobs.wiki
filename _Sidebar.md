@@ -1,6 +1,7 @@
 * Guides
   * [Creating custom bosses](https://github.com/MagmaGuy/EliteMobs/wiki/%5BGuide%5D-Creating-Custom-Bosses)
   * [Creating custom loot](https://github.com/MagmaGuy/EliteMobs/wiki/%5BGuide%5D-Creating-custom-loot)
+  * [Creating custom NPCs](https://github.com/MagmaGuy/EliteMobs/wiki/Creating-Custom-NPCs)
   * [Elite Powers](https://github.com/MagmaGuy/EliteMobs/wiki/%5BGuide%5D-Elite-Powers)
   * [FAQ](https://github.com/MagmaGuy/EliteMobs/wiki/%5BGuide%5D-FAQ)
   * [Permissions and commands](https://github.com/MagmaGuy/EliteMobs/wiki/%5BGuide%5D-Permissions-and-commands)
