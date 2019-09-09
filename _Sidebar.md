@@ -7,7 +7,7 @@
   * [Understanding the basics of EliteMobs](https://github.com/MagmaGuy/EliteMobs/wiki/%5BGuide%5D-Understanding-the-basics-of-EliteMobs)
 * Custom Enchantments
   * [Critical Strikes](https://github.com/MagmaGuy/EliteMobs/wiki/%5BCustom-Enchantments%5D-Critical-Strikes)
-  * [Drilling] (https://github.com/MagmaGuy/EliteMobs/wiki/%5BCustom-Enchantments%5D-Drilling)
+  * [Drilling](https://github.com/MagmaGuy/EliteMobs/wiki/%5BCustom-Enchantments%5D-Drilling)
   * [Elite Protection](https://github.com/MagmaGuy/EliteMobs/wiki/%5BCustom-Enchantments%5D-Elite-Protection)
   * [Elite Sharpness](https://github.com/MagmaGuy/EliteMobs/wiki/%5BCustom-Enchantments%5D-Elite-Sharpness)
   * [Flamethrower](https://github.com/MagmaGuy/EliteMobs/wiki/%5BCustom-Enchantments%5D-Flamethrower)
