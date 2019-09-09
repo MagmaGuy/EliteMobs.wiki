@@ -55,6 +55,18 @@ itemType: custom
 
 The list of valid enchantment names can be found in the `~/EliteMobs/enchantments` directory. ***This includes both vanilla and custom enchantments, such as the flamethrower, critical strikes, hunter and meteor shower custom enchants***.
 
+Currently, the following are valid custom enchantments:
+```
+critical_strikes
+drilling
+flamethrower
+hunter
+ice_breaker
+meteor_shower
+```
+
+Please note that Elite Protection, Elite Sharpness and Soulbind have their own assignment logic and should never be assigned in a custom item. Read the wiki entries for those custom enchantments to understand why.
+
 The minimum enchantment level is ***1***. Just like vanilla, some enchantments stop scaling after a certain level. Additionally, some enchantments may break beyond certain limits due to vanilla restrictions.
 
 ## potionEffects
