@@ -1,10 +1,10 @@
 Elitemobs' powers are split into different categories:
 
-* Offensive powers: powers that add to the attacking potential of the mob
-* Defensive powers: powers that add to the defensive potential of the mob
-* Miscellaneous powers: powers that add mechanics that fit neither of the above categories
-* Major powers: powers specific to a mob type
-* Boss powers: powers that don't get applied automatically and that only custom bosses can have
+* **Offensive powers**: powers that add to the attacking potential of the mob
+* **Defensive powers**: powers that add to the defensive potential of the mob
+* **Miscellaneous powers**: powers that add mechanics that fit neither of the above categories
+* **Major powers**: powers specific to a mob type
+* **Boss powers**: powers that don't get applied automatically and that only custom bosses can have
 
 A new power is added to a mob every **10 tiers**, following this logic:
 
