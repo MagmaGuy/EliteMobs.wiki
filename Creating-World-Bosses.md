@@ -1,5 +1,3 @@
-# Quick intro:
-
 ## What are they?
 World Bosses are Custom Bosses set to spawn in a specific location on a specific delay.
 
