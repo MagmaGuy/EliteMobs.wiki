@@ -33,7 +33,7 @@ Sets the spawn location for your World Boss. The world name is case-sensitive, p
 
 Sets how long it takes for the boss to respawn, in **minutes**. Shouldn't be under 30 minutes.
 
-###leashRadius
+### leashRadius
 
 `leashradius: 15`
 
