@@ -17,15 +17,15 @@ World Bosses allow players to face a fixed challenge while knowing what the loot
 ## Custom Boss configuration options for World Bosses:
 These settings go into the Custom Bosses. An extensive wiki page on those can be found on the wiki page.
 
-###isRegionalBoss
+### isRegionalBoss
 `isRegionalBoss: true`
 Sets whether the boss is a regional boss. Regional bosses are another name for World Bosses, so you want to set that to `true`.
 
-###spawnLocation
+### spawnLocation
 `spawnLocation:worldName,x,y,z,pitch,yaw`
 Sets the spawn location for your World Boss. The world name is case-sensitive, pitch and yaw can be set to `0` if you don't care about those.
 
-###spawnCooldown
+### spawnCooldown
 `spawnCooldown: 60`
 Sets how long it takes for the boss to respawn, in **minutes**. Shouldn't be under 30 minutes.
 
