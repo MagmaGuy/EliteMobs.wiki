@@ -14,6 +14,25 @@ World Bosses allow players to face a fixed challenge while knowing what the loot
 5. **Interesting loot**. The big draw for the World Bosses, challenge aside, is the loot. Make sure that players can get something from it that they simply can't get from elsewhere.
 6. **A theme**. A good World Boss should have a theme, with a thematic location and thematic loot.
 
+## Custom Boss configuration options for World Bosses:
+These settings go into the Custom Bosses. An extensive wiki page on those can be found on the wiki page.
+
+###isRegionalBoss
+`isRegionalBoss: true`
+Sets whether the boss is a regional boss. Regional bosses are another name for World Bosses, so you want to set that to `true`.
+
+###spawnLocation
+`spawnLocation:worldName,x,y,z,pitch,yaw`
+Sets the spawn location for your World Boss. The world name is case-sensitive, pitch and yaw can be set to `0` if you don't care about those.
+
+###spawnCooldown
+`spawnCooldown: 60`
+Sets how long it takes for the boss to respawn, in **minutes**. Shouldn't be under 30 minutes.
+
+###leashRadius
+`leashradius: 15`
+Sets the radius from the `spawnLocation` that the World Boss go to before getting teleported back to its spawn point. This prevent players from dragging the boss to a location where it could be easier to fight it.
+
 ## Pro tips to make your World Boss not suck
 1. **Actually think about how the powers on your Custom Boss compliment each other**. You don't want your boss to spend most of its time stopped because he's casting something, as that can actually make the fight really easy. You also don't want the boss to have all ranged attacks and no melee powers or the opposite unless you're designing something very specific. Playtesting is important.
 2. **Health - lots of it**. That health multiplier should probably be at a solid 10 if you want people to actually group up to fight the boss.
