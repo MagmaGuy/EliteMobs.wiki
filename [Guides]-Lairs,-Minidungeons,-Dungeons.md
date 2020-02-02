@@ -4,27 +4,27 @@ Lairs, Minidungeons and Dungeons use a physical in-game location mixed with the 
 
 ## What's a Lair?
 
--Structure size: Single-room boss room
+- Structure size: Single-room boss room
 
--Boss count: 1
+- Boss count: 1
 
--Miniboss count: 0
+- Miniboss count: 0
 
--Elite count: 0
+- Elite count: 0
 
--Recommended party size: 5+
+- Recommended party size: 5+
 
--Time to clear: 30-40 minutes
+- Time to clear: 30-40 minutes
 
--Time to reset: 1-2 hours
+- Time to reset: 1-2 hours
 
--Where to download: You can download Lairs from Discord (free) and from Patreon (not as free). You can also create them yourself.
+- Where to download: You can download Lairs from Discord (free) and from Patreon (not as free). You can also create them yourself.
 
 ## What's a Minidungeon?
 
--Structure size: Multi-room, multi-floor structure
+- Structure size: Multi-room, multi-floor structure
 
-Boss count: 1
+- Boss count: 1
 
 - Miniboss count: 4+
 
