@@ -18,7 +18,7 @@ Lairs, Minidungeons and Dungeons use a physical in-game location mixed with the 
 
 - Time to reset: 1-2 hours
 
-- Where to download: You can download Lairs from Discord (free) and from Patreon (not as free). You can also create them yourself.
+- Where to download: Discord (free) and Patreon. You can also create them yourself.
 
 ## What's a Minidungeon?
 
@@ -36,7 +36,7 @@ Lairs, Minidungeons and Dungeons use a physical in-game location mixed with the 
 
 - Time to reset: 1-2 hours (boss)
 
-- Where to download You can download them from Patreon. You can also create them yourself.
+- Where to download: Patreon. You can also create them yourself.
 
 
 
