@@ -4,9 +4,8 @@ Lairs, Minidungeons and Dungeons use a physical in-game location mixed with the 
 
 ## What's a Lair?
 
-Structure size: Single-room boss room
-
-Boss count: 1
+-Structure size: Single-room boss room
+-Boss count: 1
 
 Miniboss count: 0
 
