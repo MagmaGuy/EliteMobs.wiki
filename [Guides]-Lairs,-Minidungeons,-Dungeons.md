@@ -2,6 +2,19 @@
 
 Lairs, Minidungeons and Dungeons use a physical in-game location mixed with the [World Boss](https://github.com/MagmaGuy/EliteMobs/wiki/%5BGuide%5D-Creating-Custom-Bosses) system to create a fixed challenge for players.
 
+
+## Current Lair, Minidungeon and Dungeon directory:
+- [Discord Exclusive] [Lair] [Dark Cathedral](https://discord.gg/Sw3ZSbJ)
+- [Patreon Exclusive] [Minidungeon] [Pirate Ship](https://www.patreon.com/posts/first-release-33189761)
+- [Patreon Exlusisve - Coming in February] [Lair] The Catacombs
+- [Patreon Exlusisve - Coming in March] [Minidungeon]Air Ship
+- [Free - Coming in EliteMobs 7.4] EliteMobs Unnamed Dungeon #1
+- [Free - Coming in EliteMobs 7.4] EliteMobs Unnamed Dungeon #2
+- [Free - Coming in EliteMobs 7.4] EliteMobs Unnamed Dungeon #3
+- [Free - Coming in EliteMobs 7.4] EliteMobs Unnamed Dungeon #4
+- [Free - Coming in EliteMobs 7.4] EliteMobs Unnamed Dungeon #5
+- [Patreon Exclusive - Coming in to be announced milestone] EliteMobs Unnamed Raid #1
+
 ## What's a Lair?
 - Structure size: Single-room boss room
 - Boss count: 1
@@ -40,15 +53,3 @@ Lairs, Minidungeons and Dungeons use a physical in-game location mixed with the 
 - Elite count: 200+
 - Recommended party size: 10-15+
 - Where to download: Highest patreon tier
-
-## Current Lair, Minidungeon and Dungeon directory:
-- [Discord Exclusive] [Lair] [Dark Cathedral](https://discord.gg/Sw3ZSbJ)
-- [Patreon Exclusive] [Minidungeon] [Pirate Ship](https://www.patreon.com/posts/first-release-33189761)
-- [Patreon Exlusisve - Coming in February] [Lair] The Catacombs
-- [Patreon Exlusisve - Coming in March] [Minidungeon]Air Ship
-- [Free - Coming in EliteMobs 7.4] EliteMobs Unnamed Dungeon #1
-- [Free - Coming in EliteMobs 7.4] EliteMobs Unnamed Dungeon #2
-- [Free - Coming in EliteMobs 7.4] EliteMobs Unnamed Dungeon #3
-- [Free - Coming in EliteMobs 7.4] EliteMobs Unnamed Dungeon #4
-- [Free - Coming in EliteMobs 7.4] EliteMobs Unnamed Dungeon #5
-- [Patreon Exclusive - Coming in to be announced milestone] EliteMobs Unnamed Raid #1
