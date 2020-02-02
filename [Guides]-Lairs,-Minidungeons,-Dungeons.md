@@ -11,7 +11,7 @@ Minidungeons are the medium size category of dungeons. They are a physical locat
 ## What's a Dungeon?
 Dungeons are the largest category of dungeons, and have their own matchmaking and world. These contain several bosses, minibosses and easier elite mobs, and are the longest and hardest challenge in EliteMobs. They are as of yet unreleased, though 2 maps are already nearly completed for them. The system for it will be released in EliteMobs 7.4.
 
-Current Lair, Minidungeon and Dungeon directory:
+## Current Lair, Minidungeon and Dungeon directory:
 - [Discord Exclusive] Dark Cathedral
 - [Patreon Exclusive] Pirate Ship
 - [Patreon Exlusisve - Coming in February] Air Ship
