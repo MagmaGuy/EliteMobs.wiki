@@ -12,9 +12,10 @@ Minidungeons are the medium size category of dungeons. They are a physical locat
 Dungeons are the largest category of dungeons, and have their own matchmaking and world. These contain several bosses, minibosses and easier elite mobs, and are the longest and hardest challenge in EliteMobs. They are as of yet unreleased, though 2 maps are already nearly completed for them. The system for it will be released in EliteMobs 7.4.
 
 ## Current Lair, Minidungeon and Dungeon directory:
-- [Discord Exclusive] Dark Cathedral
-- [Patreon Exclusive] Pirate Ship
-- [Patreon Exlusisve - Coming in February] Air Ship
+- [Discord Exclusive] [Lair] [Dark Cathedral](https://discord.gg/Sw3ZSbJ)
+- [Patreon Exclusive] [Minidungeon] [Pirate Ship](https://www.patreon.com/posts/first-release-33189761)
+- [Patreon Exlusisve - Coming in February] [Lair] The Catacombs
+- [Patreon Exlusisve - Coming in March] [Minidungeon]Air Ship
 - [Free - Coming in EliteMobs 7.4] EliteMobs Unnamed Dungeon #1
 - [Free - Coming in EliteMobs 7.4] EliteMobs Unnamed Dungeon #2
 - [Free - Coming in EliteMobs 7.4] EliteMobs Unnamed Dungeon #3
