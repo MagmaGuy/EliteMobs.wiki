@@ -86,9 +86,9 @@ Using a positive natural number (such as a number between `1` and `1500`) will f
 
 `damageMultiplier` modifies the damage the Custom Boss deals to players. Values between `0.0001` and `0.9999` lowers the damage. Values above `1` increase it. Does not affect the custom damage of some very specific powers (such as the GoldShotgun).
 
-## helmet/chestplate/boots/mainhand/offhand
+## helmet/chestplate/leggings/boots/mainhand/offhand
 
-`helmet`/`chestplate`/`boots`/`mainHand`/`offHand` set the items in those slots. ***This uses the Spigot API values which you can find [here](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Material.html).*** This only affects entity types that can wear armor.
+`helmet`/`chestplate`/`leggings`/`boots`/`mainHand`/`offHand` set the items in those slots. ***This uses the Spigot API values which you can find [here](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Material.html).*** This only affects entity types that can wear armor.
 
 ## isBaby
 
