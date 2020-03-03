@@ -62,9 +62,7 @@ Please note that recommended user nodes are already listed above.
 
 `/elitemobs giveloot [playerName] [lootName]` - `elitemobs.giveloot`
 
-`/elitemobs spawnmob [entityType] [entityLevel] [entityPower1] [entityPower2] ...` - `elitemobs.spawnmob`
-
-`/elitemobs spawnbossmob [bossMob]` - `elitemobs.spawnbossmob`
+`/elitemobs spawn [entityType/bossFileName] [level]`- `elitemobs.spawnmob`
 
 `/elitemobs killall aggressiveelites` - `elitemobs.killall.aggressiveelites`
 
