@@ -3,7 +3,7 @@
   * [Creating custom bosses](https://github.com/MagmaGuy/EliteMobs/wiki/%5BGuide%5D-Creating-Custom-Bosses)
   * [Creating custom loot](https://github.com/MagmaGuy/EliteMobs/wiki/%5BGuide%5D-Creating-custom-loot)
   * [Creating world bosses](https://github.com/MagmaGuy/EliteMobs/wiki/%5BGuide%5D-Creating-World-Bosses)
-  * [Creating custom NPCs](https://github.com/MagmaGuy/EliteMobs/wiki/Creating-Custom-NPCs)
+  * [Creating custom NPCs](https://github.com/MagmaGuy/EliteMobs/wiki/%5BGuide%5D-Creating-Custom-NPCs)
   * [FAQ](https://github.com/MagmaGuy/EliteMobs/wiki/%5BGuide%5D-FAQ)
   * [Permissions and commands](https://github.com/MagmaGuy/EliteMobs/wiki/%5BGuide%5D-Permissions-and-commands)
   * [Lairs, Minidungeons, Dungeons](https://github.com/MagmaGuy/EliteMobs/wiki/%5BGuides%5D-Lairs,-Minidungeons,-Dungeons)
