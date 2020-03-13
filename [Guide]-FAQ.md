@@ -14,7 +14,7 @@ If you have a question that isn't listed here, ***take a look at the sidebar*** 
 
 # PlaceholderAPI placeholders?
 
-[Information available here.]()
+[Information available here.](https://github.com/MagmaGuy/EliteMobs/wiki/%5BPlaceholderAPI%5D-EliteMobs-placeholders)
 
 ***
 
