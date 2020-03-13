@@ -147,3 +147,23 @@ The item dropped does not necessarily have to have the `unique` `itemType` tag.
 ## spawnChance
 
 `spawnChance` sets the chance of the custom boss spawning naturally. The odds are contained between `0` and `1`, where `0` is a 0% chance and `1` is a 100% chance (`0.5` is a 50% chance). Only Elite Mobs of the same type are eligible for becoming Custom Bosses. This means that if you set your `spawnChance` to `0.5` and your custom boss is a Blaze entity type, every time an Elite Blaze spawns there's a 50% chance that it will become your Custom Boss. I recommend you keep the odds of conversion between 1/100 and 1/1000 (`0.01` and `0.001`) depending on how many players you have and how rare you want your Custom Boss to be.
+
+## onDeathCommands
+`onDeathCommands`sets the list of commands to run on custom boss death. The list supports the following placeholders: `$level` for the level of the Elite Mob, `$name` for the name of the Elite Mob and `$players` for the players that killed the elite mob. 
+
+***Please note that this probably doesn't work the way you assume it does!*** The `$players` placeholder will make the command run multiple times and each time it will replace the placeholder with the name of a player who damaged the Elite Mob. As an example:
+
+```
+onDeathCommands:
+- broadcast $players has killed $name! That was level $level!
+```
+
+If Player1, Player2 and Player3 all damaged the boss before killing it, this is what the command output will be from console:
+
+```
+broadcast Player1 has killed CustomBossName! That was level X!
+broadcast Player2 has killed CustomBossName! That was level X!
+broadcast Player3 has killed CustomBossName! That was level X!
+```
+
+The main goal of this command is not to broadcast messages, but to allow admins to give specific non-elitemobs rewards to players for killing Elite Mobs.
