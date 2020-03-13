@@ -28,3 +28,4 @@
 * Third party support
   * [Worldguard flags](https://github.com/MagmaGuy/EliteMobs/wiki/%5BThird-party-support%5D-Worldguard-flags)
   * [Vault](https://github.com/MagmaGuy/EliteMobs/wiki/%5BThird-party-support%5D-Vault)
+  * [PlaceholderAPI PAPI](https://github.com/MagmaGuy/EliteMobs/wiki/%5BPlaceholderAPI%5D-EliteMobs-placeholders)
