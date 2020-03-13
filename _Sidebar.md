@@ -7,6 +7,7 @@
   * [FAQ](https://github.com/MagmaGuy/EliteMobs/wiki/%5BGuide%5D-FAQ)
   * [Permissions and commands](https://github.com/MagmaGuy/EliteMobs/wiki/%5BGuide%5D-Permissions-and-commands)
   * [Lairs, Minidungeons, Dungeons](https://github.com/MagmaGuy/EliteMobs/wiki/%5BGuides%5D-Lairs,-Minidungeons,-Dungeons)
+  * [Run command on Elite Mob death](https://github.com/MagmaGuy/EliteMobs/wiki/%5BGuide%5D-Run-command-on-Elite-Mob-death)
 * Custom Enchantments
   * [Critical Strikes](https://github.com/MagmaGuy/EliteMobs/wiki/%5BCustom-Enchantments%5D-Critical-Strikes)
   * [Drilling](https://github.com/MagmaGuy/EliteMobs/wiki/%5BCustom-Enchantments%5D-Drilling)
