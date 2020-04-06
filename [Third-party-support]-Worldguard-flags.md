@@ -15,4 +15,9 @@ Sets whether only Elite Mobs can spawn in a region. This does not increase the a
 
 ***
 
+# elitemobs-antiexploit (allow/deny)
+Sets whether the antiexploit can trigger in a region. Allow will let the Antiexploit run, deny will prevent it from running. Deny is recommended for premade arenas and dungeons where you've already tested the terrain for exploits.
+
+***
+
 Also please note: NPCs override the mob-spawning deny flag as a form of third party compatibility with WorldGuard. If you do not wish to have NPCs in an area, I recommend removing them manually.
