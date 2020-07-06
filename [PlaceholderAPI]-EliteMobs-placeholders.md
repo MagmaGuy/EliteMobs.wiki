@@ -16,4 +16,4 @@ The following is the full list of PAPI placeholders for EliteMobs.
 
 `%elitemobs_player_top_guild_rank%` Displays the name of the online player with the highest guild rank.
 
-`%elitemobs_player_shortened_guild_rank% Displays the shortened version of the prestige and active guild ranks, specifically for chat or other locations where rank names can't take up too much space (scoreboards). By default, uses a fleur de lis and a star unicode to represent the prestige level and active guild rank respectively, and uses roman numerals for the numbers. This is 100% configurable in the AdventurersGuild.yml configuration file.
+`%elitemobs_player_shortened_guild_rank%` Displays the shortened version of the prestige and active guild ranks, specifically for chat or other locations where rank names can't take up too much space (scoreboards). By default, uses a fleur de lis and a star unicode to represent the prestige level and active guild rank respectively, and uses roman numerals for the numbers. This is 100% configurable in the AdventurersGuild.yml configuration file.
