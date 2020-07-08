@@ -148,6 +148,15 @@ The item dropped does not necessarily have to have the `unique` `itemType` tag.
 
 `spawnChance` sets the chance of the custom boss spawning naturally. The odds are contained between `0` and `1`, where `0` is a 0% chance and `1` is a 100% chance (`0.5` is a 50% chance). Only Elite Mobs of the same type are eligible for becoming Custom Bosses. This means that if you set your `spawnChance` to `0.5` and your custom boss is a Blaze entity type, every time an Elite Blaze spawns there's a 50% chance that it will become your Custom Boss. I recommend you keep the odds of conversion between 1/100 and 1/1000 (`0.01` and `0.001`) depending on how many players you have and how rare you want your Custom Boss to be.
 
+## mountEntity
+
+`mountEntity` allows the Custom Boss to mount an entity. Two types of values are allowed here:
+* Entity types from the [spigot api](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/entity/EntityType.html) if you want your boss to mount a normal mob (example: `mountEntity: BAT`)
+* File names of custom bosses if you want your custom boss to mount another custom boss (example: `mountEntity: balrog.yml`)
+
+Regional bosses will share their leash with the entity they're mounting, meaning they'll both be dragged back to the spawn location if they exceed the distance allowed by their leash.
+
+
 ## onDeathCommands
 `onDeathCommands`sets the list of commands to run on custom boss death. The list supports the following placeholders: `$level` for the level of the Elite Mob, `$name` for the name of the Elite Mob and `$players` for the players that killed the elite mob. 
 
