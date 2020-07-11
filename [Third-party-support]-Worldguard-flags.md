@@ -21,3 +21,15 @@ Sets whether the antiexploit can trigger in a region. Allow will let the Antiexp
 ***
 
 Also please note: NPCs override the mob-spawning deny flag as a form of third party compatibility with WorldGuard. If you do not wish to have NPCs in an area, I recommend removing them manually.
+
+***
+
+# elitemobs-maximum-level
+
+Sets the maximum level of elite mobs that can spawn in a region. Only affects naturally spawned elites (Custom Bosses ignore this). The level must be an integer value (no values like `1.5`, you have to use whole numbers like `1` or `2`).
+
+***
+
+# elitemobs-minimum-level
+
+Sets the minimum level of elite mobs that can spawn in a region. Only affects naturally spawned elites (Custom Bosses ignore this). The level must be an integer value (no values like `1.5`, you have to use whole numbers like `1` or `2`).
