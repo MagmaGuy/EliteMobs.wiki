@@ -23,6 +23,7 @@
   * [Spawning, Tiers, Loot](https://github.com/MagmaGuy/EliteMobs/wiki/%5BMechanic%5D-Spawning,-Tiers,-Loot)
   * [All Elite Powers](https://github.com/MagmaGuy/EliteMobs/wiki/%5BMechanic%5D-All-Elite-Powers)
   * [Announcement Priority System](https://github.com/MagmaGuy/EliteMobs/wiki/Announcement-Priority-System)
+  * [Advanced Aggro System](https://github.com/MagmaGuy/EliteMobs/wiki/The-Advanced-Aggro-System)
 * Game Modes
   * [Nightmare mode](https://github.com/MagmaGuy/EliteMobs/wiki/%5BGame-Mode%5D-Nightmare-mode)
   * [Region leveling mode](https://github.com/MagmaGuy/EliteMobs/wiki/%5BGame-Mode%5D-Region-leveling-mode)
