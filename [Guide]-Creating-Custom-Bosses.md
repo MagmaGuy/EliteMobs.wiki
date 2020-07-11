@@ -106,9 +106,25 @@ Using a positive natural number (such as a number between `1` and `1500`) will f
 
 `deathMessage` sets the message that gets broadcasted to players upon Custom Boss death. This uses the `$players$ placeholder which gets replaced with a list of all the players that participated in killing the Custom Boss using their display name.
 
+## deathMessages
+`deathMessages` sets a list of messages that get broadcasted to players upon Custom Boss Death. This is far more extensive than the deathMessage option, and follows this format:
+
 ## escapeMessage
 
 `escapeMessage` sets the message that gets broadcasted to players upon Custom Boss escape. This only happens if a `timeout` time has been set for the Custom Boss, and when that time has elapsed.
+
+```
+deathMessages:
+- '&e&l---------------------------------------------'
+- '&4The Test Boss has been killed!'
+- '&c&l    1st Damager: $damager1name &cwith $damager1damage damage!'
+- '&6&l    2nd Damager: $damager2name &6with $damager2damage damage!'
+- '&e&l    3rd Damager: $damager3name &ewith $damager3damage damage!'
+- '&4Slayers: $players'
+- '&e&l---------------------------------------------'
+```
+
+As you can see, it uses the following placeholders: `$damager1name`, `$damager2name`, `$damager3name`, `$damager1damage`, `$damager2damage`, `$damager3damage` and `$players`. `$damager1name` etc. display the display name of the player. `$damager1damage`etc. display the damage the player has dealt to the boss throughout the fight. `$players` displays a list of all damagers. Numbers 1-3 go through players from the highest damage dealt to the lower damage dealt.
 
 ## locationMessage
 
@@ -156,6 +172,25 @@ The item dropped does not necessarily have to have the `unique` `itemType` tag.
 
 Regional bosses will share their leash with the entity they're mounting, meaning they'll both be dragged back to the spawn location if they exceed the distance allowed by their leash.
 
+## announcementPriority
+
+`announcementPriority` sets the priority level for the spawn/kill/escape announcements and allows or prevents the Custom Boss from being tracked by players. The accepted values are `0`, `1`, `2` and `3`, with the default being 1. You can click here for more details on how the Announcement Priority System works.
+
+Here's an example of a boss that is trackable, is able to send spawn/death/escape messages on chat and on Discord:
+
+```announcementPriority: 3```
+
+**Note**: You will have to configure the spawnMessage, deathMessage/deathMessages, escapeMessage for chat and discord announcements and the locationMessage for the tracking feature if you wish to use the corresponding Announcement Priority level.
+
+## followDistance
+
+`followDistance`set the Minecraft follow distance attribute. This is used to set custom aggro distances. Note that this sometimes does not work properly for certain mob types due to inconsistencies with Minecraft AI.
+
+Example use:
+
+`followDistance: 30` sets a range of 30 blocks where if a player gets within that distance near the boss it will start chasing/attacking the player.
+
+``Note:** The higher the followDistance, the more intensive the boss. Try to keep these reasonable and make sure you only use them when it matters.
 
 ## onDeathCommands
 `onDeathCommands`sets the list of commands to run on custom boss death. The list supports the following placeholders: `$level` for the level of the Elite Mob, `$name` for the name of the Elite Mob and `$players` for the players that killed the elite mob. 
