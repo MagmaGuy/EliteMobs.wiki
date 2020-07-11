@@ -10,6 +10,8 @@ The Announcement Priority System manages how important EliteMobs messages are. T
 
 # How it works:
 
+Note: You need to set your Custom Boss up with this priority system if you want to use a non-default value. Click here to learn how to do that.
+
 ## Level 0
 
 Forces the Custom Boss to be silent. This means that no messages will be sent about it, even if it is configured to have them.
