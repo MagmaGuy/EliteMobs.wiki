@@ -22,9 +22,11 @@ There are three values you can use for this message. I recommend #1.
 
 1. [Recommended] The name of the room as you configured it on the DiscordSRV configuration file. It does not matter what you called the room, only that you use the correct name. Here's an example of the room I configured to be dedicated to EliteMobs events:
 ![using name example](https://i.imgur.com/a2kMWXv.png)
-2. [Not great] The ID of the room as you configured it on the DiscordSRV configuration file. Here's an example of the room. *Please note that each room is unique. I am only showing pictures as an example, do not try to copy the ID numbers. It will not work. Your setup should have a unique set of numbers based on your discord room id.*
+In my case, the option should read `announcementRoomName: ""`;
+
+2. The ID of the room as you configured it on the DiscordSRV configuration file. Here's an example of the room. *Please note that each room is unique. I am only showing pictures as an example, do not try to copy the ID numbers. It will not work. Your setup should have a unique set of numbers based on your discord room id.*
 ![using id example](https://i.imgur.com/CGElkdh.png)
 3. [Bad] The name of your room as it appears on discord. This is not guaranteed to work correctly due to a number of factors. Keep in mind that your discord room must be set up on DiscordSRV's config files - just because you can put the name of the room in this configuration file does not mean you can skip configuring it on DiscordSRV.
 
 ## Testing
-You can use the command `/em discord [message]` to see if your configuration is working. If your message shows up, you're done! well, maybe you should go set up your [announcement priorities](https://github.com/MagmaGuy/EliteMobs/wiki/Announcement-Priority-System).
+You can use the command `/em discord [message]` to see if your configuration is working. If your message shows up, you're done!
