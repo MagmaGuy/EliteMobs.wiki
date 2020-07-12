@@ -23,7 +23,7 @@ Sets whether the boss is a regional boss. Regional bosses are another name for W
 
 ### spawnLocation
 
-`spawnLocation:worldName,x,y,z,pitch,yaw`
+`spawnLocation: worldName,x,y,z,pitch,yaw`
 
 Sets the spawn location for your World Boss. The world name is case-sensitive, pitch and yaw can be set to `0` if you don't care about those.
 
