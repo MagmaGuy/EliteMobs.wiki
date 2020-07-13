@@ -51,7 +51,7 @@ itemType: custom
 
 `enchantments` sets the enchantments on the item. The correct format for these is:
 
-* `enchantmentName:enchantmentLevel`
+* `enchantmentName,enchantmentLevel`
 
 The list of valid enchantment names can be found in the `~/EliteMobs/enchantments` directory. ***This includes both vanilla and custom enchantments, such as the flamethrower, critical strikes, hunter and meteor shower custom enchants***.
 
@@ -73,7 +73,7 @@ The minimum enchantment level is ***1***. Just like vanilla, some enchantments s
 
 `potionEffects` sets which potion effects will be in the item. The correct format for these is:
 
-* `potionEffectName:potionEffectLevel:affectedEntity:applicationMethod`
+* `potionEffectName,potionEffectLevel,affectedEntity,applicationMethod`
 
 The list of valid potion effects can be found in the `~/EliteMobs/potionEffects` directory. Currently no custom potion effects exist.
 
