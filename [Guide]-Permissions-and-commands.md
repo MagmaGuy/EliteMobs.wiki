@@ -35,6 +35,12 @@ I highly recommend just adding `elitemobs.user` to your players.
 
 `/em pay [user] [amount]` - Used to allow players to pay each other using EliteMobs currency
 
+Note: The permissions `elitemobs.shop`and `elitemobs.customshop` are broken down into:
+`elitemobs.shop.npc`, `elitemobs.shop.command`, `elitemobs.customshop.npc`, `elitemobs.customshop.command` which can be set up if you want to prevent players from using menus or from using npcs. By default, if the adventurer's guild world is installed, players will automatically be prevented from using menus and will be forced to go to the NPCs.
+
+Similarly, the permission `elitemobs.guild.command` can be given to allow players to open their guild menu from anywhere, bypassing the /ag teleportation 
+(if configured) by using `/em guild`.
+
 ***
 
 # Admin commands (recommended)
@@ -43,7 +49,7 @@ I highly recommend just adding `elitemobs.user` to your players.
 
 Format: `/em command`- `permission` - description
 
-`/em autosetup` - `elitemobs.*` - Imports the AG guild if it is in the correct directory
+`/em autosetup` - `elitemobs.autosetup` - Imports the AG guild if it is in the correct directory
 
 `/elitemobs spawn [entityType/bossFileName] [level]`- `elitemobs.spawnmob` - Spawns a dynamic or custom boss
 
@@ -57,9 +63,9 @@ Format: `/em command`- `permission` - description
 
 `/em event [eventName]`- `elitemobs.*` - Queues an event for the next time an event might happen. Valid events: smalltreasuregoblin, deadmoon, meteor
 
-`/em npc set [npcfilename]` - `elitemobs.*` - Sets the location on an EliteMobs NPC to be on that location
+`/em npc set [npcfilename]` - `elitemobs.npc` - Sets the location on an EliteMobs NPC to be on that location
 
-`/em npc remove [npcfilename]`- `elitemobs.*`- Removes the NPC from the world
+`/em npc remove [npcfilename]`- `elitemobs.npc`- Removes the NPC from the world
 
 `/em stats` - `elitemobs.stats`- Provides stats for the server
 
