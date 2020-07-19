@@ -43,7 +43,7 @@ Similarly, the permission `elitemobs.guild.command` can be given to allow player
 
 ***
 
-# Admin commands (recommended)
+# Admin commands
 
 \> \> \> `elitemobs.*` - Gives access to all aspects of the plugin < < <
 
