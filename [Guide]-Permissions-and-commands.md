@@ -109,6 +109,9 @@ Format: `/em command`- `permission` - description
 
 `/elitemobs discord [message]` - Sends a discord message to the discord room configured to broadcast EliteMobs messages. Should be used for testing the discord link.
 
+`/elitemobs usepermissions`- OP players only - sets EliteMobs to use permissions plugins to manage access to commands and features.
+
+`/elitemobs dontusepermissions`- OP players only - sets EliteMobs to use the recommended settings for players commands and features.
 
 ***
 
