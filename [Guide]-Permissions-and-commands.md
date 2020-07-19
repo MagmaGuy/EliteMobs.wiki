@@ -1,82 +1,106 @@
 **This wiki page is ordered by `Command` - `Permission`**
 
 # Recommended user permissions
-`elitemobs.user` - Encapsulates the following permissions:
-* `elitemobs.stats`
-* `elitemobs.events.kraken`
-* `elitemobs.events.balrog`
-* `elitemobs.events.fae`
-* `elitemobs.checktier`
-* `elitemobs.adventurersguild`
-* `elitemobs.currency.user`
 
-all of which I recommend. Add this to all players to complete the quick setup.
+\> \> \> `elitemobs.user` < < <
+
+
+<details> 
+  <summary>Inherited permissions for elitemobs.user</summary>
+
+* `elitemobs.events.kraken`
+
+* `elitemobs.events.balrog`
+
+* `elitemobs.events.fae`
+
+* `elitemobs.checktier`
+
+* `elitemobs.adventurersguild`
+
+* `elitemobs.currency.user`
+</details>
+
+I highly recommend just adding `elitemobs.user` to your players.
+
+***
 
 # User commands (recommended)
 
-Please note that recommended user nodes are already listed above.
+`/em`- Main command, condenses all player info in the plugin in an easy to access menu. *Note:* all other user commands are in this main command.
 
-`/elitemobs stats` - `elitemobs.stats`
+`/ag`- In a recommended setup, teleports the player to the adventurer's guild world where they interact with the various EliteMobs NPCS.
 
-`/elitemobs checktier` - `elitemobs.checktier`
+`/shareitem`- Links an item in chat so other players may see its stats.
 
-`/ag` `/adventurersguild` - `elitemobs.adventurersguild`
-
-## User permissions (recommended)
-
-Please note that recommended user nodes are already listed above.
-
-`elitemobs.events.kraken` - Allows players to naturally trigger the kraken event
-
-`elitemobs.events.balrog` - Allows players to naturally trigger the balrog event
-
-`elitemobs.events.fae` - Allows players to naturally trigger the fae event
-
-## Built-in economy system
-
-`elitemobs.currency.user` - groups up all permissions needed for users of the plugin as far as the built-in economy goes (`elitemobs.shop`, `elitemobs.customshop`, `elitemobs.pay`, `elitemobs.wallet`, `elitemobs.cointop`)
-
-`/elitemobs shop` - `elitemobs.shop`
-
-`/elitemobs customshop || /elitemobs cshop` - `elitemobs.customshop`
-
-`/elitemobs pay [username] [amount]` - `elitemobs.currency.pay`
-
-`/elitemobs wallet` - `elitemobs.currency.wallet`
-
-`/elitemobs cointop` - `elitemobs.currency.cointop`
+`/em pay [user] [amount]` - Used to allow players to pay each other using EliteMobs currency
 
 ***
 
 # Admin commands (recommended)
 
-`elitemobs.*` - Gives access to all aspects of the plugin
+\> \> \> `elitemobs.*` - Gives access to all aspects of the plugin < < <
 
-`/elitemobs setmaxtier [tierLevel]` - `elitemobs.setmaxtier` - extremely important permission, recommend setting it to 100. More info will be posted elsewhere in the wiki soon.
+Format: `/em command`- `permission` - description
+
+`/em autosetup` - `elitemobs.*` - Imports the AG guild if it is in the correct directory
+
+`/elitemobs spawn [entityType/bossFileName] [level]`- `elitemobs.spawnmob` - Spawns a dynamic or custom boss
+
+`/em customboss [filename.yml] addSpawnLocation` - `elitemobs.*` - Sets the spawn location of a regional boss
+
+`/em customboss [filename.yml] setLeashradius [radius]` - `elitemobs.*` - Sets the leash radius of the regional boss
+
+`/em debug [custombossfilename.yml] - `elitemobs.*` - Opens a debug book with info about a custom boss. Also accepts partial file names and partial boss names.
+
+`/em debug [playername]` - `elitemobs.*` - Opens the /em status menu of the target player
+
+`/em event [eventName]`- `elitemobs.*` - Queues an event for the next time an event might happen. Valid events: smalltreasuregoblin, deadmoon, meteor
+
+`/em npc set [npcfilename]` - `elitemobs.*` - Sets the location on an EliteMobs NPC to be on that location
+
+`/em npc remove [npcfilename]`- `elitemobs.*`- Removes the NPC from the world
+
+`/em stats` - `elitemobs.stats`- Provides stats for the server
+
+`/elitemobs getloot` - `elitemobs.getloot` - Opens GUI for getting loot
+
+`/elitemobs getloot [filename]` - `elitemobs.getloot` - Gives specific item from configs to command sender
+
+`/elitemobs checkmaxtier` - `elitemobs.checkmaxtier` - Displays info about the maximum settings for items and bosses
 
 `/elitemobs gettier [tierLevel]` - `elitemobs.gettier` - Allows admins to obtain an item of a specific tier for testing purposes
 
-`/elitemobs checkmaxtier` - `elitemobs.checkmaxtier`
+`/elitemobs giveloot [playerName] [filename]` - `elitemobs.giveloot` - Gives the item from the filename to the player
 
-`/elitemobs getloot` - `elitemobs.getloot`
+`/elitemobs simloot [level]`- `elitemobs.simloot` - Simulates a random loot drop for that level
 
-`/elitemobs giveloot [playerName] [lootName]` - `elitemobs.giveloot`
+`/elitemobs version` - `elitemobs.*`- Displays the installed EliteMobs version
 
-`/elitemobs spawn [entityType/bossFileName] [level]`- `elitemobs.spawnmob`
+`/elitemobs reload` - `elitemobs.*` - Reloads some aspects of EliteMobs (not all)
 
-`/elitemobs killall aggressiveelites` - `elitemobs.killall.aggressiveelites`
+`/elitemobs killall aggressiveelites` - `elitemobs.killall.aggressiveelites` - Kills all aggressive elites (not super mobs)
 
 `/elitemobs killall [entitytype] [radius]`- `elitemobs.killall.specificentity`
 
 `/elitemobs killall passiveelites` - `elitemobs.killall.passiveelites`
 
-`/elitemobs simloot [moblevel]` - `elitemobs.simloot`
+`/elitemobs gettier [tier]`- `elitemobs.*` - Spawns debug armor and weapons of that tier
 
-`/elitemobs reload` - `elitemobs.reload`
+`/elitemobs add [player] [amount]` - `elitemobs.currency.add` - Adds that amount of EliteMobs currency to that player
 
-`/elitemobs event [eventName]` - `elitemobs.events`
+`/elitemobs addall [amount]` - `elitemobs.currency.add` - Adds that amount of EliteMobs currency to all online players
 
-`/elitemobs version` - `elitemobs.version`
+`/elitemobs subtract [player] [amount]` - `elitemobs.currency.subtract` - Removes that amount of EliteMobs currency from that player
+
+`/elitemobs set [player] [amount] - `elitemobs.currency.set` - Sets that player's EliteMobs currency to that amount
+
+`/elitemmobs setrank [player] [prestigeTier] [guildTier]`- `elitemobs.*` - Sets that player's prestige and guild tiers
+
+`/elitemobs discord`- `elitemobs.*` - Displays the discord server link for EliteMobs support & discussion
+
+`/elitemobs discord [message]` - Sends a discord message to the discord room configured to broadcast EliteMobs messages. Should be used for testing the discord link.
+
 
 ***
 
@@ -84,24 +108,7 @@ Please note that recommended user nodes are already listed above.
 
 `elitemobs.versionnotification` - True for OPs by default, add it as `-elitemobs.versionnotification` to remove notifications
 
-***
-
-## Built-in economy system
-
-`/elitemobs add [username] [amount]` - `elitemobs.currency.add`
-
-`/elitemobs subtract [username] [amount]` - `elitemobs.currency.subtract`
-
-`/elitemobs set [username] [amount]` - `elitemobs.currency.set`
-
-`/elitemobs check [username]` - `elitemobs.currency.check`
-
-***
 
 # Console-only commands
 
-`/elitemobs spawnmob [worldName] [xCoord] [yCoord] [zCoord] [entityType] [entityLevel] [entityPower1] [entityPower2] ...`
-
-# Non-recommended permissions
-
-`elitemobs.scoreboard` (no commands, just add or remove to display info scoreboards)
+`/elitemobs spawn[worldName] [xCoord] [yCoord] [zCoord] [entityType/custombossfilename.yml] [entityLevel] [entityPower1] [entityPower2] ...`
