@@ -22,7 +22,7 @@ There are three values you can use for this message. I recommend #1.
 
 1. [Recommended] The name of the room as you configured it on the DiscordSRV configuration file. It does not matter what you called the room, only that you use the correct name. Here's an example of the room I configured to be dedicated to EliteMobs events:
 ![using name example](https://i.imgur.com/a2kMWXv.png)
-In my case, the option should read `announcementRoomName: "EMEvents"`.
+In my case, the option should read `announcementRoomName: EMEvents`.
 
 2. The ID of the room as you configured it on the DiscordSRV configuration file. Here's an example of the room. *Please note that each room is unique. I am only showing pictures as an example, do not try to copy the ID numbers. It will not work. Your setup should have a unique set of numbers based on your discord room id.*
 ![using id example](https://i.imgur.com/CGElkdh.png)
