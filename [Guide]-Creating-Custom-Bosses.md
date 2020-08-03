@@ -211,6 +211,6 @@ broadcast Player3 has killed CustomBossName! That was level X!
 ```
 
 ## disguise
-`disguise` Allows you to use the Lib's Disguises plugin to disguise your custom boss as another type of entity or as a player. For more details, (click here)[https://github.com/MagmaGuy/EliteMobs/wiki/LibsDisguises-&-Disguising-Custom-Bosses].
+`disguise` Allows you to use the Lib's Disguises plugin to disguise your custom boss as another type of entity or as a player. For more details, [click here](https://github.com/MagmaGuy/EliteMobs/wiki/LibsDisguises-&-Disguising-Custom-Bosses).
 
 The main goal of this command is not to broadcast messages, but to allow admins to give specific non-elitemobs rewards to players for killing Elite Mobs.
