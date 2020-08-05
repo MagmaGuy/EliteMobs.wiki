@@ -1,3 +1,4 @@
+[Feature list](https://github.com/MagmaGuy/EliteMobs/wiki/Feature-List)
 * Guides
   * [Understanding the basics of EliteMobs](https://github.com/MagmaGuy/EliteMobs/wiki/%5BGuide%5D-Understanding-the-basics-of-EliteMobs)
   * [Adventurer's Guild World](https://github.com/MagmaGuy/EliteMobs/wiki/%5BGuide%5D-Adventurer's-Guild-World)
