@@ -125,7 +125,7 @@ Using a positive natural number (such as a number between `1` and `1500`) will f
 
 `escapeMessage` sets the message that gets broadcasted to players upon Custom Boss escape. This only happens if a `timeout` time has been set for the Custom Boss, and when that time has elapsed.
 
-```
+```yml
 deathMessages:
 - '&e&l---------------------------------------------'
 - '&4The Test Boss has been killed!'
