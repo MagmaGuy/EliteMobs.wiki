@@ -4,6 +4,16 @@ As of 7.1.0 it is possible to create your own Elite Mob Bosses. What follows is 
 
 ***Please note that Custom Bosses can only spawned when summoned via the `/em spawn [customboss] [level]` command or using the spawnChance config option.*** Advanced spawning options will be added for 7.2.0
 
+
+# Before you begin
+
+**Please note that the smallest possible configuration file for a Custom Boss is:**
+```yml
+entityType: TYPE
+```
+
+**All other fields are optional.**
+
 ## Example boss
 
 Firstly, you need to know where to find the custom bosses. All EliteMobs custom bosses are in the ~/EliteMobs/custombosses folder (where ~ is whatever your plugin directory is).
@@ -89,6 +99,8 @@ Using a positive natural number (such as a number between `1` and `1500`) will f
 ## helmet/chestplate/leggings/boots/mainhand/offhand
 
 `helmet`/`chestplate`/`leggings`/`boots`/`mainHand`/`offHand` set the items in those slots. ***This uses the Spigot API values which you can find [here](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Material.html).*** This only affects entity types that can wear armor.
+
+**Note:** This field also lets you set custom models for items. To set the custom model ID, add the ID after the material type following this format: `ITEM_MATERIAL:ID`. Example: `DIAMOND_SWORD:1` sets the boss to wear a diamond sword with the custom model #1 in your texture pack.
 
 ## isBaby
 
@@ -197,20 +209,53 @@ Example use:
 
 ***Please note that this probably doesn't work the way you assume it does!*** The `$players` placeholder will make the command run multiple times and each time it will replace the placeholder with the name of a player who damaged the Elite Mob. As an example:
 
-```
+```yml
 onDeathCommands:
 - broadcast $players has killed $name! That was level $level!
 ```
 
 If Player1, Player2 and Player3 all damaged the boss before killing it, this is what the command output will be from console:
 
-```
+```yml
 broadcast Player1 has killed CustomBossName! That was level X!
 broadcast Player2 has killed CustomBossName! That was level X!
 broadcast Player3 has killed CustomBossName! That was level X!
+```
+
+## onSpawnCommands
+`onSpawnCommands` sets the list of commands to run on custom boss spawn. This feature has no placeholders.
+
+Example:
+
+```yml
+onSpawnCommands:
+- broadcast Boss has spawned!
+```
+
+## onCombatEnterCommands:
+`onCombatEnterCommands` sets the list of commands to run when a custom boss enters combat. This feature has no placeholders.
+
+```yml
+onCombatEnterCommands:
+- broadcast Boss has entered combat!
+```
+
+## onCombatLeaveCommands:
+`onCombatLeaveCommands` sets the list of commands to run when a custom boss leaves combat. This feature has no placeholders.
+
+```yml
+onCombatLeaveCommands:
+- broadcast Boss has left combat!
 ```
 
 ## disguise
 `disguise` Allows you to use the Lib's Disguises plugin to disguise your custom boss as another type of entity or as a player. For more details, [click here](https://github.com/MagmaGuy/EliteMobs/wiki/LibsDisguises-&-Disguising-Custom-Bosses).
 
 The main goal of this command is not to broadcast messages, but to allow admins to give specific non-elitemobs rewards to players for killing Elite Mobs.
+
+## frozen
+`frozen`Lets you set whether the boss can move or not. Frozen bosses can still attack players, just not move. 
+Example: 
+```yml
+frozen: true
+```
