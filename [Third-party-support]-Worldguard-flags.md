@@ -33,3 +33,9 @@ Sets the maximum level of elite mobs that can spawn in a region. Only affects na
 # elitemobs-minimum-level
 
 Sets the minimum level of elite mobs that can spawn in a region. Only affects naturally spawned elites (Custom Bosses ignore this). The level must be an integer value (no values like `1.5`, you have to use whole numbers like `1` or `2`).
+
+***
+
+# elitemobs-dungeon
+
+Sets the area to only allow normal mobs spawned with the CUSTOM spawn reason, as well as Regional Bosses and Custom Bosses. This is for use in minidungeons.
