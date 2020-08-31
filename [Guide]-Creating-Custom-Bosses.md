@@ -4,6 +4,9 @@ As of 7.1.0 it is possible to create your own Elite Mob Bosses. What follows is 
 
 ***Please note that Custom Bosses can only spawned when summoned via the `/em spawn [customboss] [level]` command or using the spawnChance config option.*** Advanced spawning options will be added for 7.2.0
 
+# Webapp
+
+[ You can quickly create custom bosses in this link!](https://magmaguy.com/EliteMobs_webapp/webapp.html)
 
 # Before you begin
 
