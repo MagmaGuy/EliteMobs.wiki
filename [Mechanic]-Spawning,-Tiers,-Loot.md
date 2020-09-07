@@ -26,7 +26,7 @@ Keep in mind that the item tier for spawning is the average of the item tier for
 * Gold / Wood / Leather material: Tier 3
 
 ### Main enchantments:
-* Swords, axes, tridents: Sharpness
+* Swords, axes, tridents, hoes (if enabled): Sharpness
 * Any armor: Protection
 * Bows: Power
 
