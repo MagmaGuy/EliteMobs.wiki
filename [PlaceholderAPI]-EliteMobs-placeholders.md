@@ -10,6 +10,8 @@ The following is the full list of PAPI placeholders for EliteMobs.
 
 `%elitemobs_player_maximum_guild_rank_name%` Displays the name of the maximum guild rank. This is the option you probably want to use if you want to display a player's maximum guild rank.
 
+`%elitemobs_player_prestige_guild_rank_numerical%` Displays a player's prestige level, numerically.
+
 `%elitemobs_player_money%` Displays how much EliteMobs currency a player currently has.
 
 `%elitemobs_player_top_tier%` Displays the highest threat tier out of any online players.
