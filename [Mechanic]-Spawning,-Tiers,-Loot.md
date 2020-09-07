@@ -18,10 +18,12 @@ They spawn based on a percentage chance, which is configurable in the MobCombatS
 Keep in mind that the item tier for spawning is the average of the item tier for all armor items plus the best weapon in the hotbar. Additionally, secondary enchantments help in dealing more damage but will not increase the item tier.
 
 ### Material tiers
-* Diamond material: Tier 10
+* Trident material: Tier 9
+* Netherite material: Tier 8
+* Diamond material: Tier 7
 * Iron material: Tier 6
-* Stone / Chain material: Tier 3
-* Gold / Wood / Leather material: Tier 0
+* Stone / Chain material: Tier 5
+* Gold / Wood / Leather material: Tier 3
 
 ### Main enchantments:
 * Swords, axes: Sharpness
