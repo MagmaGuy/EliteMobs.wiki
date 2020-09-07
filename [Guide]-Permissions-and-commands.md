@@ -122,7 +122,7 @@ Format: `/em command`- `permission` - description
 
 # Console-only commands
 
-`/elitemobs spawn[worldName] [xCoord] [yCoord] [zCoord] [entityType/custombossfilename.yml] [entityLevel] [entityPower1] [entityPower2] ...`
+`/elitemobs spawn [worldName] [xCoord] [yCoord] [zCoord] [entityType/custombossfilename.yml] [entityLevel] [entityPower1] [entityPower2] ...`
 
 # Raw permissions:
 ```
