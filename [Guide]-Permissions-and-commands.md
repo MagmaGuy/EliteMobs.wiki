@@ -51,7 +51,7 @@ Similarly, the permission `elitemobs.guild.command` can be given to allow player
 
 Format: `/em command`- `permission` - description
 
-`/em autosetup` - `elitemobs.autosetup` - Imports the AG guild if it is in the correct directory
+`/em setup area [areaName]` - `elitemobs.setup` - Sets up an area to be used for EliteMobs lairs / minidungeons / dungeons / the adventurer's guild
 
 `/elitemobs spawn [entityType/bossFileName] [level]`- `elitemobs.spawnmob` - Spawns a dynamic or custom boss
 
