@@ -1,3 +1,12 @@
+> **Before you even start, if you haven't seen it before, watch the setup video!**
+
+
+[![video thumbnail](https://i.imgur.com/2hp0Dy1.png)](https://youtu.be/2u71JCyGj-E)
+
+
+***
+
+
 Here you will find described as briefly as I can the intended gameplay loop for EliteMobs. This guide is aimed at new admins who want to get a grasp of what EliteMobs can do.
 
 # Step 1: Player's first encounter
