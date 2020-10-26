@@ -31,6 +31,15 @@ As an example, if you want your custom boss to be disguised as a sheep, you'd do
 disguise: SHEEP
 ```
 
+# How can I disguise a custom boss with a custom disguise?
+
+To disguise a custom boss (or a regional boss) as a custom LibsDisguises entity, you need to create the LibsDisguises disguise first.
+
+Once that's done, the correct syntax is:
+```yml
+disguise: custom:you_custom_disguise_name
+```
+
 There is no official list of valid entity types, but here's an unofficial list that should work at the time of writing this (August 3rd 2020)
 
 ```
