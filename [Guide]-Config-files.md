@@ -3,6 +3,28 @@
 ***EliteMobs is provided to all users with the recommended default settings. If you change things at random and then request support, there is a very strong chance that you will be told to reset your configuration files. Modifications to the plugin should be borne of playtesting and not of just guesswork.***
 
 
+- [Getting started](#getting-started)
+  * [`Boolean`](#-boolean-)
+  * [`String`](#-string-)
+  * [`Serialized Location`](#-serialized-location-)
+  * [`Multiplier`](#-multiplier-)
+  * [`Integer`](#-integer-)
+  * [`Double`](#-double-)
+  * [`String List`](#-string-list-)
+- [config.yml](#configyml)
+- [AdventurersGuild.yml](#adventurersguildyml)
+- [AntiExploit.yml](#antiexploityml)
+- [CombatTag.yml](#combattagyml)
+- [DiscordSRV.yml](#discordsrvyml)
+- [EconomySettings.yml](#economysettingsyml)
+- [events.yml](#eventsyml)
+- [ItemSettings.yml](#itemsettingsyml)
+- [MobCombatSettings.yml](#mobcombatsettingsyml)
+- [ProceduralItemGenerationSettings.yml](#proceduralitemgenerationsettingsyml)
+- [translation.yml](#translationyml)
+- [ValidWorlds.yml](#validworldsyml)
+
+
 ***
 
 ## Getting started
