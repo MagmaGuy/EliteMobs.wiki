@@ -1,6 +1,7 @@
 [Feature list](https://github.com/MagmaGuy/EliteMobs/wiki/Feature-List)
 * Guides
   * [Understanding the basics of EliteMobs](https://github.com/MagmaGuy/EliteMobs/wiki/%5BGuide%5D-Understanding-the-basics-of-EliteMobs)
+  * [Config files](https://github.com/MagmaGuy/EliteMobs/wiki/%5BGuide%5D-Config-files)
   * [Adventurer's Guild World](https://github.com/MagmaGuy/EliteMobs/wiki/%5BGuide%5D-Adventurer's-Guild-World)
   * [Creating custom bosses](https://github.com/MagmaGuy/EliteMobs/wiki/%5BGuide%5D-Creating-Custom-Bosses)
   * [Creating custom loot](https://github.com/MagmaGuy/EliteMobs/wiki/%5BGuide%5D-Creating-custom-loot)
