@@ -175,15 +175,21 @@ Sets the multiplier for the spawn bonus in nightmare worlds. Nightmare worlds ar
 
 `AdventurersGuild.yml` contains config settings relevant to both the Adventurer's Guild Hub (the world), as well as settings relevant to the Adventurer's Guild rankup system.
 
-`Add max health when unlocking higher guild ranks: BOOLEAN`
+```yml
+Add max health when unlocking higher guild ranks: BOOLEAN
+```
 
 Sets whether the Prestige system health boost will be applied when ranking up in the Adventurer's Guild. Note: Requires at least Prestige 1 to start taking effect.
 
-`Add critical chance when unlocking higher guild ranks: BOOLEAN`
+```yml
+Add critical chance when unlocking higher guild ranks: BOOLEAN
+```
 
 Sets whether the Prestige system critical strike chance bonus will be applied when ranking up in the Adventurer's Guild. Note: Requires at least Prestige 2 to start taking effect.
 
-`Add dodge chance when unlocking higher guild ranks: BOOLEAN`
+```yml
+Add dodge chance when unlocking higher guild ranks: BOOLEAN
+```
 
 Sets whether the Prestige system dodge chance bonus will be applied when ranking up in the Adventurer's Guild. Note: Requires at least Prestige 3 to start taking effect.
 
@@ -231,10 +237,11 @@ limitLootBasedOnGuildTier: BOOLEAN
 ```
 
 Sets whether the loot that players can obtain is limited by their guild rank. The formula is 10 tiers of loot by guild rank, meaning that rank 1 is limited to tiers 0-10, rank 2 is limited to tiers 0-20, tier 3 0-30, 4 0-40... ***Note: This is key feature of EliteMobs for progression, and setting it to `false`will cause a lot of issues with gear progression in your server. Make sure you think it through before changing it from `true`. ***This feature won't work as intended if you turn Soulbind off!***
+
 <details>
 <summary>Why?</summary>
 Players are able to powerlevel (level up incredibly quickly) by simply sticking around with other high tier players and killing super high tier mobs with their help, then bypassing potentially hundreds of ranks worth of gear, and immediately completing all of the plugin's gear progression in quite possibly a single kill.
-</detail>
+</details>
 
 ```yml
 lootLimiterMessage: STRING
@@ -303,3 +310,390 @@ Sets the amount of mobs, on average, that is added to the base amount to unlock 
 
 ***
 
+## AntiExploit.yml
+
+`AntiExploit.yml` allows admins to customize different aspects of the AntiExploit system. The AntiExploit system exists to prevent players from using things such as mob grinders to easily farm for coins and loot, and pushes them to do real fights and minidungeons instead of afk clicking their way to the top of the plugin. 
+
+This is a critical system to keep on if you don't want people to just afk grind the entire plugin and want to actually have them interact with minidungeons.
+
+```yml
+AntiExploit message: STRING
+```
+
+Sets the message that shows up on nearby player Action Bars when a mob has exceeded the threshold of the AntiExploit system and will no longer drop EliteMobs loot.
+
+```yml
+Enable darkroom antiexploit 1: BOOLEAN
+Enable darkroom antiexploit 2: BOOLEAN
+Enable darkroom antiexploit 3: BOOLEAN
+Enable large darkroom antiexploit 1: BOOLEAN
+Enable large darkroom antiexploit 2: BOOLEAN
+Enable large darkroom antiexploit 3: BOOLEAN
+Enable large darkroom antiexploit 4: BOOLEAN
+Enable enderman height antiexploit: BOOLEAN
+Enable mount antiexploit: BOOLEAN
+Enable tower antiexploit: BOOLEAN
+Enable density antiexploit: BOOLEAN
+Enable ambient damage antiexploit: BOOLEAN
+Enable honey block antiexploit: BOOLEAN
+```
+
+Sets whether a certain type of antiexploit is on. You can tell which AntiExploit feature triggered if you are OP on a server and are nearby when the antiexploit is triggered, as it will give a different message with a code saying which AntiExploit feature was triggered. No documentation is provided for what exactly each antiexploit feature does to prevent having people read documentation and then create exploits that they know will work based on what the documentation says.
+
+```yml
+preventItemPickupByMobs: BOOLEAN
+```
+
+Sets whether Elites can pick up dropped items. Elites will never drop items they picked up, so this will result in permanent item loss the moment items get picked up.
+
+```yml
+antiExploitThreshold: INTEGER
+```
+
+Sets the threshold after which EliteMobs will stop dropping items for the AntiExploit.
+
+<details>
+<summary>What does this actually do?</summary>
+The AntiExploit works on a point-based system, where each different exploit results in a different score being applied. Additionally, certain interactions result in scores getting lowered. If the score goes over the number set by `antiExploitThreshold`, the Elite will no longer drop Elite loot, regardless of what happens after that point.
+This system is tweaked around the assumption that the total score to beat is 10, and it is highly recommended that that value does not change, or at least doesn't change much from 10. Thoroughly playtest any modifications to this value.
+</details>
+
+
+***
+
+## CombatTag.yml
+
+`CombatTag.yml` contains the config settings for the Combat Tag system. This system is still very far from being complete, but it attempts to manage player behavior once they enter combat.
+
+```yml
+Enable combat tag: BOOLEAN
+```
+
+Sets whether the combat tag system is enabled.
+
+```yml
+Combat tag message: STRING
+```
+
+Sets the message that is sent to a player's Action Bar if they trigger the Combat Tag. Note. Accepts color codes.
+
+```yml
+Enable adventurers guild teleport timer: BOOLEAN
+```
+
+Sets whether teleportation to the Adventurer's Guild will take a certain amount of time or if it will be instant. Note: This now also sets the time for all teleports in the Teleports page of the `/em` menu. Additionally, if players move during the teleport, it will be cancelled. If enabled, it will take 3 seconds before a teleportation is completed.
+
+<details>
+<summary>Why?</summary>
+This feature is used to avoid having people instantly teleport out of danger during combat.
+</details>
+
+
+***
+
+## DiscordSRV.yml
+
+`DiscordSRV.yml` contains the configuration settings for DiscordSRV. If you want to see how to configure this feature, [click here!](https://github.com/MagmaGuy/EliteMobs/wiki/DiscordSRV---Discord-broadcasts)
+
+
+***
+
+## EconomySettings.yml
+
+`EconomySettings.yml` contains the configuration settings for the EliteMobs economy.
+
+```yml
+enableEconomy: BOOLEAN
+```
+
+Sets whether the economy will be used. ***Note: at this point disabling this would cause so many issues that there is no support for users who choose to disable this.*** Just don't disable it. It breaks the entire progression system.
+
+```yml
+itemResaleValue: DOUBLE
+```
+
+Sets the % of the original value items will resell for. As an example, a value of `5` would mean that all items resell for 5% of their original worth.
+
+```yml
+currencyName: STRING
+```
+
+Sets the name of the currency that players see wherever the currency shows up.
+
+```yml
+useVault - not recommended: BOOLEAN
+```
+
+Sets whether EliteMobs will use Vault to link its currency to the server's Vault currency. This is not recommended, [read here as to why.](https://github.com/MagmaGuy/EliteMobs/wiki/%5BThird-party-support%5D-Vault)
+
+```yml
+enableCurrencyShower: BOOLEAN
+```
+
+Sets whether Elites / Custom Bosses will drop a bunch of Elite Coins when they die. ***Note: This will be deactivated by default if you turn the Soulbind feature is off.***
+
+```yml
+currencyShowerTierMultiplier: MULTIPLIER
+```
+
+Sets the multiplier for the coins dropped in the currency shower.
+
+```yml
+chatCurrencyShowerMessage: STRING
+```
+
+Sets the message that shows up on chat once players are done picking coins up. Note: can use color codes.
+
+```yml
+actionbarCurrencyShowerMessage: String
+```
+
+Sets the message that shows up on action bar as players pick coins up. Note: can use color codes.
+
+```yml
+adventurersGuildNotificationMessages: STRING
+```
+
+Sets the message that shows up on action bar after players are done picking up coins. Note: can use color codes. This is used to teach players how to spend currency.
+
+```yml
+lootShowerMaterial:
+  '1': STRING
+  '5': STRING
+  '10': STRING
+  '20': STRING
+  '50': STRING
+  '100': STRING
+  '500': STRING
+  '1000': STRING
+```
+
+Sets the material to be used for the different coin values. [These MUST use values as they are written in this list or it will NOT work.](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Material.html) Note: you can't add values that don't already exist.
+
+```yml
+materialWorth: STRING LIST
+```
+
+Sets the base worth of different material types. This will directly affect items sold by and to elite shops. NOTE: You can add your own values here, assuming you use the [correct API names.](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Material.html) Additionally, the `defaultMaterialWorth` sets the default worth of materials, which will be used for materials that are not explicitly listed in this `String List`.
+
+## events.yml
+
+`events.yml` contains the configuration options for events. ***Note: these are just the very basic global settings.*** You can further modify specific events in the `events` folder.
+
+```yml
+Enable events: BOOLEAN
+```
+
+Sets whether all events are enabled.
+
+```yml
+Minimum amount of online players for event to trigger: INTEGER
+```
+
+Sets the minimum amount of online players for events to have a chance to trigger.
+
+```yml
+Maximum amount of online players after which the event frequency won't increase: INTEGER
+```
+
+Sets the amount after which event frequency won't increase.
+
+<details>
+<summary>Why?</summary>
+More players online = more events. This is because a lot of events, like the Treasure Goblin, can realistically only be done by a few players. This means that the more players are online, the fewer players get to do events. To compensate for this issue, if there are more players online, the server will have more events so everyone has a chance to participate.
+</details>
+
+```yml
+Minimum event frequency (minutes): INTEGER
+```
+
+Sets the minimum delay between events, in minutes. Note: every event has a trigger. This is the delay between events getting queued and not triggered. There might be a further delay between the moment an event gets queued and the moment when an event is actually triggered. As an example, the Dead Moon event requires night time, a new moon phase (AKA dark moon) and for a zombie to spawn somewhere valid. This is the most complex set of requirements, but it explains why there can be a delay between when an event should've fired and when it actually does fire pretty well.
+
+```yml
+Maximum event frequency (minutes): INTEGER
+```
+
+Sets the maximum delay between events, in minutes.
+
+```yml
+Only broadcast event message in event world: BOOLEAN
+```
+
+Sets whether the message about the event triggered will only be broadcasted to the world where it was triggered.
+
+
+***
+
+## ItemSettings.yml
+
+`ItemSettings.yml` contains the global settings for Elite items.
+
+```yml
+doEliteMobsLoot: BOOLEAN
+```
+
+Sets whether EliteMobs will drop Elite loot. ***NOTE: Disabling this would break or disable so many systems that it is not officially supported.***
+
+```yml
+doMMORPGColorsForItems: BOOLEAN
+```
+
+Sets whether Elite items will be colored following an adapted World of Warcraft item quality system. The quality system goes like this: light blue (above max config enchant level) > gold > purple > blue > green > white > gray .
+
+```yml
+preventCustomItemPlacement: BOOLEAN
+```
+
+Sets whether players are unable to place Elite items. This is recommended for things like charms that are actually anvil items, as players can missclick and accidentally place them down. Placing charms down will break them.
+
+```yml
+itemLoreStructures:
+- §7§m§l---------§7<§lEquip Info§7>§m§l---------
+- '§7Item level: §f$itemLevel §7Prestige §6$prestigeLevel'
+- $soulbindInfo
+- $itemSource
+- $ifLore§7§m§l-----------§7< §f§lLore§7 >§m§l-----------
+- $customLore
+- $ifEnchantments§7§m§l--------§7<§9§lEnchantments§7>§m§l--------
+- $enchantments
+- $eliteEnchantments
+- $ifCustomEnchantments§7§m§l------§7< §3§lCustom Enchants§7 >§m§l------
+- $customEnchantments
+- $ifPotionEffects§7§m§l----------§7< §5§lEffects§7 >§m§l----------
+- $potionEffect
+- §7§l§m-----------------------------
+- $loreResaleValue
+```
+
+Sets the structure of the lore of Elite items. This affects both custom and procedurally generated items. It takes the following placeholders:
+
+- `$itemLevel` shows the item level
+- `$prestigeLevel` shows the prestige level (based on the prestige level of the player that looted the item)
+- `$soulbindInfo` posts a line containing the Soulbind info
+- `$itemSource` posts a line about the item source, i.e. if it came from a specific mob or from a shop
+- `$ifEnchantments` - conditional config line - everything on this line will only appear if the item has enchantments
+- `$enchantments`- posts all lines with info about enchantments
+- `$eliteEnchantments` - posts all lines with info about Elite enchantments
+- `$ifCustomEnchantments` - conditional config line - everything on this line will only appear if the item has custom Elite enchantments
+- `$customEnchantments` - posts all lines with info about custom Elite enchantments
+- `$ifPotionEffects` - conditional config line - everything on this line will only appear if the item has potion effects
+- `$potionEffect` - posts all lines with info about potion effects
+- `$loreResaleValue`  - posts a line with info about the worth of this item. This line is situational - when buying it shows the buying price, when selling it shows the selling price.
+
+```yml
+shopSourceItemLores: STRING
+```
+
+Sets the message for the item source when it is purchased from a store.
+
+```yml
+mobSourceItemLores: STRING
+```
+
+Sets the message for the item source when it was looted from a mob.
+
+```yml
+loreWorths: STRING
+```
+
+Sets the message for the item price when a player is looking to buy it.
+
+```yml
+loreResaleValues: STRING
+```
+
+Sets the message for the item price when a player has it in their posession.
+
+```yml
+flatDropRate: DOUBLE
+```
+
+Sets the flat drop rate for items. This is a % where the `1` is 100%. Every other modifier to the drop chance is added to this base chance.
+
+```yml
+tierIncreaseDropRate: DOUBLE
+```
+
+Sets the bonus to a chance to drop an item based on an Elite Mob tier. By default, with a value of `0.05`, this is 5% more per Elite Mob level. This means that at level 10 it'd be 50% chance to drop an item, on top of the base `0.25` or 25%, meaning a total of 75% chance to drop.
+
+```yml
+proceduralItemDropWeight: DOUBLE
+weighedItemDropWeight: DOUBLE
+fixedItemDropWeight: DOUBLE
+limitedItemDropWeight: DOUBLE
+scalableItemDropWeight: DOUBLE
+```
+
+This is a complicated feature which uses the concept of weighed probability in order to decide which type of item will be dropped by an Elite assuming that they are going to drop an Elite item. `Weighed items`, `fixed items`, `limited items`and `scalable items` are all different types of Custom Items which can be read about [here](https://github.com/MagmaGuy/EliteMobs/wiki/%5BGuide%5D-Creating-custom-loot#scalability). `Procedural items` are the items that EliteMobs randomizes.
+
+It would take too long to explain how weighed probability works, so I will keep it very simple: the higher the number, the higher the chance that that item will drop. Be careful about setting any custom items high, as this means that unless you have hundreds or thousands of custom items you will probably be seeing the same custom item getting dropped constantly.
+
+```yml
+defaultLootMultiplier: MULTIPLIER
+```
+
+Sets the multiplier for default loot, based on the tier of the Elite mob. NOTE: be careful if you want to use this setting, as levels can go as high as 250+. If you set it to `1.0`, this would mean that at level 250 an Elite Mob of any kind would drop 250x the default loot of that entity type. This can cause quite a bit of lag very quickly.
+
+```yml
+levelCapForDefaultLootMultiplier: INTEGER
+```
+
+Sets the level cap after which the `defaultLootMultiplier` will no longer be multiplied. This is used as a safeguard for servers that spawn level `100,000,000` Elites and then try to drop 500,000,000 items at the same time.
+
+
+```yml
+defaultExperienceMultiplier: MULTIPLIER
+```
+
+Sets the multiplier for vanilla Minecraft experience dropped by Elite Mobs based on their level. This is based on the amount dropped by a default Minecraft mob.
+
+```yml
+maximumLootTiers: INTEGER
+```
+
+Sets the maximum tier of loot dropped by Elite Mobs. Note: certain loot systems, such as Custom Items with a fixed drop system can go over this limit.
+
+```yml
+useEliteEnchantments: BOOLEAN
+```
+
+Sets whether the Elite enchantments system will be used. This is a key feature of EliteMobs. By default, if enchantments go beyond vanilla Minecraft defaults, they turn into Elite enchantments. Elite enchantments only modify damage dealt to Elite Mobs and Bosses. This is done to prevent harming the PvP scene, as well not destroying the Vanilla difficulty with sharpness 200 swords. Using Elite enchantments, you are able to still have a challenging vanilla experience without losing the EliteMobs progression. ***Note: disabling this can cause a lot of issues, and it is not supported.*** 
+
+```yml
+useHoesAsWeapons: BOOLEAN
+```
+
+Sets whether EliteMobs will consider Minecraft hoes as weapons for the combat system.
+
+
+```yml
+enableRareItemParticleEffects: BOOLEAN
+```
+
+Sets whether EliteMobs will do special particle effects when an item of a high quality/rarity is dropped.
+
+```yml
+potionEffectOnHitTargetLore: STRING
+potionEffectOnHitSelfLore: STRING
+potionEffectContinuousLore: STRING
+eliteEnchantmentLoreColor: STRING
+vanillaEnchantmentLoreColor: STRING
+customEnchantmentColor: STRING
+potionEffectLoreColor: STRING
+```
+
+Sets the messages and colors in the item lore of Elite items for the following features:
+- `potionEffectOnHitTargetLore` potion effects that occur on hit and apply to the target
+- `potionEffectOnHitSelfLore` potion effects that occur on hit and apply to the wielder
+- `potionEffectContinuousLore` potion effects that occur continuously and apply to the wielder
+- `eliteEnchantmentLoreColor` color and prefix of the lore of Elite enchantments
+- `vanillaEnchantmentLoreColor` color and prefix of the lore of vanilla enchantments
+- `customEnchantmentColor` color and prefix of the lore of custom enchantments
+- `potionEffectLoreColor` color and prefix of the lore of potion effects
+
+
+```yml
+noSoulbindLore: STRING
+```
+
+Sets the item lore of Elite items that are not Soulbound.
