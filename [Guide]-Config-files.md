@@ -697,3 +697,253 @@ noSoulbindLore: STRING
 ```
 
 Sets the item lore of Elite items that are not Soulbound.
+
+
+***
+
+## MobCombatSettings.yml
+
+`MobCombatSettings.yml` contains all config options related to the custom combat system and most config options generally related to how Elite Mobs work.
+
+```yml
+defaultOtherWorldBossLocationMessage: STRING
+```
+
+Sets the message that players will see if they attempt to track a boss and it is in a different world
+
+```yml
+regenerateCustomBossHealthOnCombatEnd: BOOLEAN
+```
+
+Sets whether Custom bosses regenerate health when they leave combat. This is an important feature that I seriously recommend you leave on to avoid issues such as zerging - having players do dozens of suicide runs to kill a boss because it is worth trying to punch it to death for hours for the loot it drops.
+
+```yml
+doNaturalEliteMobSpawning: BOOLEAN
+```
+
+Sets whether procedurally generated Elites will spawn.
+
+```yml
+doSpawnersSpawnEliteMobs: BOOLEAN
+```
+Sets whether spawners will be able to spawn procedurally generated Elites. Note: Requires procedurally generated Elites to be on. Spawner-spawned Elites will not drop Elite loot.
+
+```yml
+eliteMobsSpawnPercentage: DOUBLE
+```
+
+Sets the percentage of naturally spawned mobs which will be converted into Elite mobs. `1.0` is 100%, `0.5` is 50%, `0.0` is 0%.
+
+```yml
+mobTierLevelIncrease: INTEGER
+```
+
+Sets the amount of levels between tiers. This is a complicated feature and I just recommend you leave it on 1, there is no reason to go higher.
+
+```yml
+superMobStackRange: INTEGER
+```
+
+Sets the range, in blocks, at which Super Mobs will stack.
+
+```yml
+naturalEliteMobsLevelCap: INTEGER
+```
+
+Sets the maximum level of naturally spawned Elite Mobs.
+
+```yml
+eliteCreeperExplosionsMultiplier: MULTIPLIER
+```
+
+Sets the multiplier for Elite Creeper explosions.
+
+```yml
+doElitesWearArmor: BOOLEAN
+```
+
+Sets whether naturally spawned Elites can wear armor.
+
+```yml
+doElitesWearHelmets: BOOLEAN
+```
+
+Sets whether naturally spawned Elites wear helmets.
+
+```yml
+doNaturalEliteMobVisualEffects: BOOLEAN
+```
+
+Sets whether naturally spawned Elites do particle effects. This is recommended as the visual effects indicate which powers they have, which is important to learn for combat.
+
+```yml
+doSpawnerEliteMobVisualEffects: BOOLEAN
+```
+
+Sets whether Elites spawned from spawners do visual effects, if they are enabled.
+
+```yml
+doPowerBuildupVisualEffects: BOOLEAN
+```
+
+Sets whether Elites do particle effects that warn players that a power is about to be triggered. ***You really shouldn't disable this option!***
+
+```yml
+doCustomEliteMobsDeathMessages: BOLEAN
+```
+
+Sets whether players killed by Elites will display custom death messages on chat.
+
+```yml
+doDisplayMobHealthOnHit: BOOLEAN
+```
+
+Sets whether health displays will show up when damaging an Elite Mob.
+
+```yml
+doDisplayMobDamageOnHit: BOOLEAN
+```
+
+Sets whether damage displays will show up when damaging an Elite Mob.
+
+```yml
+doEliteMobHealthDisplayOnly: BOOLEAN
+doEliteMobDamageDisplayOnly: BOOLEAN
+```
+
+Currently deprecated.
+
+```yml
+doIncreaseEliteMobLevelBasedOnSpawnDistance: BOOLEAN
+```
+
+Sets if there will be a distance-based bonus to Elite levels. This does not set fixed levels based on distance from spawn, that's the region leveling mode in ValidWorlds.yml. This sets a bonus on top of the level that the boss would have based on the gear that the player is wearing. This option isn't really recommended.
+
+```yml
+distanceBetweenIncrements: DOUBLE
+```
+
+Sets the distance, in blocks, between level increments if the `doIncreaseEliteMobLevelBasedOnSpawnDistance` option is enabled.
+
+```yml
+levelIncreaseAtIncrements: DOUBLE
+```
+
+Sets how many levels will increment at the set `distanceBetweenIncrements`.
+
+```yml
+hideEliteMobPowersUntilAggro: BOOLEAN
+```
+
+Sets whether Elites will display their powers before entering combat. The recommended option is false for general optimization purposes.
+
+```yml
+damageToEliteMobMultiplier: MULTIPLIER
+```
+
+Sets the multiplier for the damage dealt to Elite Mobs by players.
+
+```yml
+damageToPlayerMultiplier: MULTIPLIER
+```
+
+Sets the multiplier for the damage dealt to player by Elite Mobs.
+
+```yml
+showCustomBossLocation: BOOLEAN
+```
+
+Sets whether Custom Bosses can show their location and be tracked if those Custom Bosses have been configured to do so.
+
+```yml
+bossLocationMessage: STRING
+```
+
+Sets the message that shows up on chat when a trackable Custom Boss spawns. When clicked, players will be able to track the Custom Boss' location in real time.
+
+```yml
+commandsOnEliteMobDeath: STRING LIST
+```
+
+Sets the list of commands to run once an Elite Mob dies. Example:
+
+```yml
+commandsOnEliteMobDeath:
+- "broadcast $players have killed level $level $name in world $locationWorldName!"
+- "broadcast The boss was killed at coordinates $locationx $locationY $locationZ !"
+```
+
+***Note:*** the $players placeholder will not only be replaced with the name of a player, but it will also make the command run as many times as there are players in the kill list. This means that if there were 3 players killing the boss, the first broadcast would run 3 times.
+
+```yml
+bossKillParticipationMessage: STRING
+```
+
+Sets the message that is sent to a player when they kill a Custom Boss configured to send this message. Tells the player how much damage they dealt throughout the battle. Uses the placeholder `$playerDamage` which is replaced with the damage dealt to the Elite.
+
+
+## ProceduralItemGenerationSettings.yml
+
+`ProceduralItemGenerationSettings.yml` contains all the configuration options for configuring procedurally generated items.
+
+```yml
+dropProcedurallyGeneratedItems: BOOLEAN
+```
+
+Sets whether procedurally generated items will be dropped. It is highly recommended to leave this on, as most items dropped will be procedurally generated.
+
+```yml
+customEnchantmentsChance: DOUBLE
+```
+
+Sets the chance that a procedurally generated item will contain a custom enchantment, if applicable, where `1.0` is 100%, `0.5` is 50% and `0.0` is 0%.
+
+```yml
+nameFormats:
+- $verb $itemType of the $adjective $noun
+- $itemType of the $adjective $noun
+- $noun's $adjective $verb $itemType
+- $verb $itemType
+- $adjective $verb $itemType
+- The $verb-er
+- The $adjective $verb-er
+nouns: STRING LIST
+adjectives: STRING LIST
+verbs: STRING LIST
+verb-ers (noun): STRING LIST
+validMaterials: STRING LIST
+materialNames: STRING LIST
+```
+
+Sets the formatting for the names of procedurally generated items. The placeholders `$verb`, `$verb-er`, `$adjective` and `$noun` are randomized from the `String Lists` that correspond to them. `$itemType` is obtained from the `materialNames` list. `validMaterials` sets the list of materials that procedurally generated items can be.
+
+
+***
+
+## translation.yml
+
+`translation.yml` contains a collection of values which can be modified to customize and translate the plugin. These are self-explanatory.
+
+***
+
+## ValidWorlds.yml
+
+`ValidWorlds.yml` contains the list of worlds that EliteMobs has detected, as well as options to customize EliteMobs features on them.
+
+```yml
+Valid worlds: STRING LIST
+```
+
+Sets whether Elites will spawn in these worlds.
+
+```yml
+Zone-based elitemob spawning worlds: STRING LIST
+```
+
+Sets whether these worlds will use the [Region Leveling mode](https://github.com/MagmaGuy/EliteMobs/wiki/%5BGame-Mode%5D-Region-leveling-mode).
+
+```yml
+Nightmare mode worlds: STRING LIST
+```
+
+Sets whether these worlds will use the [Nightmare Mode](https://github.com/MagmaGuy/EliteMobs/wiki/%5BGame-Mode%5D-Nightmare-mode).
