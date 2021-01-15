@@ -23,9 +23,36 @@ Sets whether the boss is a regional boss. Regional bosses are another name for W
 
 ### spawnLocation
 
-`spawnLocation: worldName,x,y,z,pitch,yaw`
+Spawn locations should be set from in-game using the command `/em customboss [filename.yml] addSpawnLocation`.
 
-Sets the spawn location for your World Boss. The world name is case-sensitive, pitch and yaw can be set to `0` if you don't care about those.
+While it is possible to manually add locations from config, I don't recommend trying to do that as it is just too easy to mess up.
+
+<details>
+<summary>Locations in configuration files (for advanced users)</summary>
+The Regional Boss' config files stores all the instances of that Regional Boss in a single file by storing multiple spawn locations as well as respawn timers. In practical terms, that means that this entry:
+
+```yml
+spawnLocations:
+- elitemobs_sewer_maze,-70.17178578884845,168.2,-173.17112099568718,-271.24023,64.19999:1610710903931
+- elitemobs_sewer_maze,-135.02262355317436,168.2,-153.28849346821508,-98.53906,60.750263:1609026066482
+- elitemobs_sewer_maze,-70.43846307626053,168.2,-174.13499832314378,-271.24023,64.19999:1610710886530
+- elitemobs_sewer_maze,-130.39762674971664,168.2,-171.67396911490718,-47.532227,51.900173:1609026066482
+- elitemobs_sewer_maze,-117.12782160766056,162.2,-166.40989416757444,-71.37402,-1.4997427:1610710974882
+- elitemobs_sewer_maze,-105.13138759611667,168.2,-169.85898023126538,-124.34766,41.24988:1610710945331
+- elitemobs_sewer_maze,-106.21847515732084,169.2,-152.3609257554766,-170.86523,21.450315:1610537606222
+```
+
+contains 7 different Regional Bosses, in different locations, and with different respawn timers. Let's break the details down, taking a look at the first Regional Boss:
+
+```yml
+- elitemobs_sewer_maze,-70.17178578884845,168.2,-173.17112099568718,-271.24023,64.19999:1610710903931
+```
+
+Since this follows the format `world,x,y,z,pitch,yaw:unixTimeStamp`, the boss is spawning in a world called `elitemobs_sewer_maze`at x = `-70.17178578884845`, y = `168.2`, z = `-173.17112099568718`, pitch = `-271.24023`, yaw = `64.19999`.
+
+The unix timestamp stores the time, in unix time, at which the boss will respawn. This is used to store respawn times through restarts. If you wish to know what time that corresponds to, there are countless unix time to real time conversion tools you can find online. If you wish to have a specific boss respawn after a reload or restart, all you need to do it clear the `:unixTimeStamp` entry.
+</details>
+
 
 ### spawnCooldown
 
