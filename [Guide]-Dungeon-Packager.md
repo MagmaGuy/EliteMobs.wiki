@@ -98,16 +98,11 @@ customInfo:
 - '&fThe first ever high level content!'
 - '&fMade for those who want a real challenge!'
 - '&6Credits: 69OzCanOfBepis'
-relativeBossLocations:
-- ''
-relativeTreasureLocations:
-- ''
 downloadLink: patreon.com/magmaguy
 dungeonSizeCategory: MINIDUNGEON
 worldName: elitemobs_hell_tower
 environment: NETHER
 protect: true
-rotation: 0
 ```
 
 Here's a quick breakdown of what the options do:
