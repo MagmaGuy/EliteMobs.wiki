@@ -1,3 +1,16 @@
+# Index
+
+- [What is the Dungeon Packager?](#what-is-the-dungeon-packager-)
+- [Required plugins](#required-plugins)
+- [How do you use the Dungeon Packager?](#how-do-you-use-the-dungeon-packager-)
+  * [Setup before using the Dungeon Packager](#setup-before-using-the-dungeon-packager)
+  * [Using the Dungeon Packager](#using-the-dungeon-packager)
+- [How do you create a Dungeon Package?](#how-do-you-create-a-dungeon-package-)
+  * [Why would you want to create a Dungeon Package?](#why-would-you-want-to-create-a-dungeon-package-)
+  * [Creating a Dungeon Package, step-by-step](#creating-a-dungeon-package--step-by-step)
+    + [World-based Minidungeons](#world-based-minidungeons)
+
+
 # What is the Dungeon Packager?
 
 The Dungeon Packager is a system which allows admins to follow a 1-step installation process to install and uninstall Lairs and Minidungeons.
