@@ -76,6 +76,10 @@ Here's a short explanation of what the powers do:
 * **ZombieNecronomicon**: Makes the elite stop and start summoning the zombienecronomicon mobs. The elite will continue spawning them until there are 10 concurrently alive. Once the summoner is killed, all summoned mobs die.
 * **ZombieParents**: Spawns reinforcements with special dialog
 
+## Blaze
+
+* **Tracking fireball**: fires a slow fireball at nearby players that will follow them. If hit, the fireball will track and hit the boss instead.
+
 # Boss Powers
 
 * **BulletHell**: Teleports the boss to the air and makes it shoot tracking arrows to all nearby players. Use of shields is recommended to beat it.
