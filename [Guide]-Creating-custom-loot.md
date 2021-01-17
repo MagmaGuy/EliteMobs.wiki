@@ -181,6 +181,14 @@ In the case of our `test_item.yml` example, a level 1 Elite Zombie would drop it
 
 `unique` itemType means that the item can not be looted from Elite Mobs, and can not be purchased from the custom item shop. This is recommended for items that are meant to be obtained exclusively from Custom Bosses (as is the case with the Meteor Shower Scroll and Zombie King's Axe).
 
+## customModelID
+
+`customModelID` allows you to set a custom model from any custom pack for your item. The correct syntax is as follows:
+
+`customModelID: 1` (the number depends on what you want it to be based on your custom data pack)
+
+Instruction are not provided here on how to create data packs. There are hundreds of guides on how to do that online. Please don't ask support rooms about it, we're not good at making data packs.
+
 # Simplified item creation
 
 All fields are not mandatory when creating items. If an item has no `dropWeight` defined, it defaults to `dynamic`. If an item has no `scalability` defined, it defaults to `scalable`. If an item has no `itemType` defined, it defaults to `custom`. This means that, by default, if these fields are not present, EliteMobs uses the recommended settings for combat items. This also means that our `test_item.yml` item can be simplified to be the following:
