@@ -17,7 +17,7 @@ You are able to see everything you can and should install in the `/em setup` men
 
 ## Adventurer's Guild Hub world
 
-You can download the EliteMobs Guild Hub world [here](https://magmaguy.com/downloads/EliteMobs_adventurers_guild.zip). This is a world that should be put in with the rest of your worlds.
+You can download the EliteMobs Guild Hub world [here](https://magmaguy.com/downloads/EliteMobs_adventurers_guild.zip). This is a world that should be put in with the rest of your worlds. This world contains all the NPCs for getting EliteMobs quests, ranks, buying and selling items & more.
 
 ## Minidungeons
 
