@@ -11,11 +11,15 @@ This change requires a restart to actually work.</details>
 
 As of EliteMobs 7.2.23, all recommended permissions are already setup by default. You can see more about permissions [here](https://github.com/MagmaGuy/EliteMobs/wiki/%5BGuide%5D-Permissions-and-commands).
 
-# Adventurer's Guild Hub world
+# /em setup
+
+You are able to see everything you can and should install in the `/em setup` menu. If you don't have access to it, OP yourself or give yourself the `elitemobs.*` permission. If you don't know how to give permissions, do `/op YourNameHere` from console.
+
+## Adventurer's Guild Hub world
 
 You can download the EliteMobs Guild Hub world [here](https://magmaguy.com/downloads/EliteMobs_adventurers_guild.zip). This is a world that should be put in with the rest of your worlds.
 
-# Minidungeons
+## Minidungeons
 
 ***Note: you need WorldEdit and WorldGuard for minidungeons to work!*** Additionally, disguises require LibsDisguises!
 
