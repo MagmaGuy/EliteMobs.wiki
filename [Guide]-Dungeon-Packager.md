@@ -58,6 +58,39 @@ If is a schematic-based Minidungeon, then there will be an additional step.
 
 Once done, players will be able this location by doing `/em` and going to the Teleports page.
 
+## Common issues with the Dungeon Packages
+
+### The world is clearly wrong - just a normal world
+
+You inserted the wrong folder into the server. ***This is the most common issue.*** The folder that you put into the server should have a bunch of files and folders (like `region`, `world.id`...). A lot of people end up inserting the folder above that into the server which generates a new world.
+
+Here's roughly what a world folder ***should*** look like:
+
+- world
+  + DIM-1
+  + poi
+  + region
+  + level.dat
+  + level.dat-old
+  + session.lock
+  + uid.dat
+  + world.id
+
+If you have 
+
+- world
+  + world
+    + DIM-1
+    + poi
+    + region
+    + level.dat
+    + level.dat-old
+    + session.lock
+    + uid.dat
+    + world.id
+
+Then you need to put the SECOND world folder into your server.
+
 # How do you create a Dungeon Package?
 
 ## Why would you want to create a Dungeon Package?
