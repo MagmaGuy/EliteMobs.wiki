@@ -1,5 +1,12 @@
 *This guide assumes you are using EliteMobs ***7.2.23*** or later.*
 
+# First boot
+
+Restart once. 
+<details><summary>Why?</summary>EliteMobs sets increases maximum health of your spigot.yml config file the first time the server starts up. This is so Elite mobs can have more than 2000 health. It does not alter the health of any other mob - so it doesn't change vanilla or plugin mobs.
+
+This change requires a restart to actually work.</details>
+
 # Permissions
 
 As of EliteMobs 7.2.23, all recommended permissions are already setup by default. You can see more about permissions [here](https://github.com/MagmaGuy/EliteMobs/wiki/%5BGuide%5D-Permissions-and-commands).
