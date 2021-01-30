@@ -189,7 +189,7 @@ Regional bosses will share their leash with the entity they're mounting, meaning
 
 ## announcementPriority
 
-`announcementPriority` sets the priority level for the spawn/kill/escape announcements and allows or prevents the Custom Boss from being tracked by players. The accepted values are `0`, `1`, `2` and `3`, with the default being 1. You can click here for more details on how the Announcement Priority System works.
+`announcementPriority` sets the priority level for the spawn/kill/escape announcements and allows or prevents the Custom Boss from being tracked by players. The accepted values are `0`, `1`, `2` and `3`, with the default being 1. You can [click here](https://github.com/MagmaGuy/EliteMobs/wiki/Announcement-Priority-System) for more details on how the Announcement Priority System works.
 
 Here's an example of a boss that is trackable, is able to send spawn/death/escape messages on chat and on Discord:
 
