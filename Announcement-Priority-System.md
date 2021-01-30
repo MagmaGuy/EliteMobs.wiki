@@ -10,7 +10,7 @@ The Announcement Priority System manages how important EliteMobs messages are. T
 
 # How it works:
 
-Note: You need to set your Custom Boss up with this priority system if you want to use a non-default value. Click here to learn how to do that.
+Note: You need to set your Custom Boss up with this priority system if you want to use a non-default value. Click [here](https://github.com/MagmaGuy/EliteMobs/wiki/%5BGuide%5D-Creating-Custom-Bosses#announcementpriority) to learn how to do that.
 
 ## Level 0
 
