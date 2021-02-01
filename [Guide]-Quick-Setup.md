@@ -17,7 +17,27 @@ You are able to see everything you can and should install in the `/em setup` men
 
 ## Adventurer's Guild Hub world
 
-You can download the EliteMobs Guild Hub world [here](https://magmaguy.com/downloads/EliteMobs_adventurers_guild.zip). This is a world that should be put in with the rest of your worlds. This world contains all the NPCs for getting EliteMobs quests, ranks, buying and selling items & more.
+The Adventurer's GUild Hub contains all the NPCs for getting EliteMobs quests, ranks, buying and selling items & more. It does not replace your existing world, it just adds a small hub.
+
+1) [Download the world](https://magmaguy.com/downloads/em_adventurers_guild.zip) and unzip it
+
+2) Put the folder in the same folder your other worlds are in
+
+3) Restart or do `/em reload`
+
+4) Do `/em setup` and click on the Adventurer's Guild installation if the icon is orange. If it is red, you did one of the previous steps incorrectly.
+
+<details><summary>Common issues</summary>
+
+World is clearly wrong - NPCs floating, no buildings like in the video: 
+
+You uploaded the wrong level of directory. Redownload the file. When you extract it, look inside of the extracted folder. You want to upload the folder called `em_adventurers_guild` which should only contain the folders `data`, `DIM1`, `DIM-1`, `region`, `level.dat`, `level.dat_old`, `session.lock` and `uid.dat`. The folder you put with your other worlds should not contain a folder called `em_adventurers_guild` *inside* of it.
+
+Button is always red:
+
+If you renamed the folder name, it will not work. The folder name must match the name in the AdventurersGuild.yml configuration file, which by default should be `em_adventurers_guild`.
+
+</details>
 
 ## Minidungeons
 
@@ -33,6 +53,7 @@ Not clear enough? Did something go wrong? [Check this page!](https://github.com/
 
 # Recommended plugins
 
+- [WorldEdit](https://dev.bukkit.org/projects/worldedit): Used to install schematic-based minidungeons.
 - [WorldGuard](https://dev.bukkit.org/projects/worldguard): Used to setup and protect areas. [EliteMobs flags list](https://github.com/MagmaGuy/EliteMobs/wiki/%5BThird-party-support%5D-Worldguard-flags).
 - [WorldGuardExtraFlags](https://www.spigotmc.org/resources/worldguard-extra-flags.4823/): Used for the anti-fly flag, useful to have.
 - [PlaceHolderAPI (PAPI)](https://www.spigotmc.org/resources/placeholderapi.6245/): Used to displaying EliteMobs info on other plugins, like for chat. [More info](https://github.com/MagmaGuy/EliteMobs/wiki/%5BPlaceholderAPI%5D-EliteMobs-placeholders).
