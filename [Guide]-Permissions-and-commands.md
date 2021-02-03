@@ -1,4 +1,4 @@
-# User commands (recommended)
+# User commands
 
 *Note: All player permissions are set to be true by default. This means that they are already set up. If you do not want players to have access to a specific feature via permissions, you will have to deny that player the permission!*
 
