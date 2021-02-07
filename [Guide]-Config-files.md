@@ -721,6 +721,12 @@ noSoulbindLore: STRING
 Sets the item lore of Elite items that are not Soulbound.
 
 
+```yml
+preventEliteItemEnchantment: BOOLEAN
+```
+
+Prevents Elite items from getting used in anvils and other locations where they might be modified by vanilla Minecraft mechanics.
+
 ***
 
 ## MobCombatSettings.yml
