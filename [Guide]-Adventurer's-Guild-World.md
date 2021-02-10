@@ -14,16 +14,10 @@ In the world, the following NPCs are placed ahead of time:
 * Quest Giver (for browsing and accepting quests)
 * Combat Instructor (for giving tips about EliteMobs combat)
 * Barkeep (currently unimplemented)
+* Transporter (for going back to your previous location)
 
-Additionally, features and adventurer's guild building for the NPCs, as well as an EliteMobs Arena (currently unimplemented, coming soon!).
+Additionally, features an adventurer's guild building for the NPCs, as well as an EliteMobs Arena (currently unimplemented, coming soon!).
 
 # How to set up the Adventurer's Guild World
 
-1. Go to [this](https://magmaguy.com/downloads/elitemobs.html) link and download the Adventurer's Guild.
-2. Extract the file and put the folder in your worlds folder (by default inside your spigot or paper directory)
-3. Start or restart your server
-
-That's all for setting up the world, but I recommend using WorldGuard to protect the world, as well as using the following flags / gamerules:
-
-* `/gamerule doMobSpawning false` - Prevents mob spawning
-* `/gamerule doPatrolSpawning false` - Prevents pillager patrols from spawning
+[See this page!](https://github.com/MagmaGuy/EliteMobs/wiki/%5BGuide%5D-Quick-Setup)
