@@ -4,10 +4,16 @@ Lairs, Minidungeons and Dungeons use a physical in-game location mixed with the 
 
 
 ## Current Lair, Minidungeon and Dungeon directory:
-- [Discord Exclusive] [Lair] [Dark Cathedral](https://discord.gg/Sw3ZSbJ)
-- [Patreon Exclusive] [Minidungeon] [Pirate Ship](https://www.patreon.com/posts/first-release-33189761)
-- [Patreon Exlusisve - Coming in February] [Lair] The Catacombs
-- [Patreon Exlusisve - Coming in March] [Minidungeon]Air Ship
+***Note: to view details on premium dungeons, click on the itch.io page, it shows pictures, a description and sometimes videos!***
+- [Free on Discord] [Lair] [Dark Cathedral](https://discord.gg/Sw3ZSbJ)
+- [Free on Discord] [Minidungeon] [The Sewers](https://discord.gg/Sw3ZSbJ)
+- [Free on Discord] [Lair] [The Hallosseum](https://discord.gg/Sw3ZSbJ)
+- [Free on Discord] [Minidungeon] [The North Pole](https://discord.gg/Sw3ZSbJ)
+- [Premium] [Minidungeon] [The Pirate Ship][Patreon](https://www.patreon.com/magmaguy) / [itch.io](https://magmaguy.itch.io/elitemobs-pirate-ship)
+- [Premium] [Lair] [The Catacombs][Patreon](https://www.patreon.com/magmaguy) / [itch.io](https://magmaguy.itch.io/elitemobs-catacombs)
+- [Premium] [Lair] [The Colosseum][Patreon](https://www.patreon.com/magmaguy) / [itch.io](https://magmaguy.itch.io/elitemobs-colosseum)
+- [Premium] [Minidungeon] [The Dark Spire][Patreon](https://www.patreon.com/magmaguy) / [itch.io](https://magmaguy.itch.io/elitemobs-the-dark-spire)
+- [Premium] [Minidungeon] [The Airship][Patreon](https://www.patreon.com/magmaguy) / [itch.io](https://magmaguy.itch.io/elitemobs-airship)
 - [Free - Coming in EliteMobs 7.4] EliteMobs Unnamed Dungeon #1
 - [Free - Coming in EliteMobs 7.4] EliteMobs Unnamed Dungeon #2
 - [Free - Coming in EliteMobs 7.4] EliteMobs Unnamed Dungeon #3
@@ -21,9 +27,8 @@ Lairs, Minidungeons and Dungeons use a physical in-game location mixed with the 
 - Miniboss count: 0
 - Elite count: 0
 - Recommended party size: 5+
-- Time to clear: 30-40 minutes
-- Time to reset: 1-2 hours
-- Where to download: Discord (free) and Patreon. You can also create them yourself.
+- Time to clear: 15-25 minutes
+- Time to reset: 3-4 hours
 
 ## What's a Minidungeon?
 - Structure size: Multi-room, multi-floor structure
@@ -32,8 +37,7 @@ Lairs, Minidungeons and Dungeons use a physical in-game location mixed with the 
 - Elite count: 30+
 - Recommended party size: solo for elites, 3 for minibosses, 5 for the boss
 - Time to clear: 1-5  hours (full clear)
-- Time to reset: 1-2 hours (boss)
-- Where to download: Patreon. You can also create them yourself.
+- Time to reset: 3-4 hours (boss)
 
 ## What's a Dungeon?
 - Structure size: Multi-building complex, requires dedicated map
