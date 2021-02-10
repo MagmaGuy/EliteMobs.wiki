@@ -1,4 +1,4 @@
-*This guide assumes you are using EliteMobs ***7.2.33*** or later.*
+*This guide assumes you are using EliteMobs ***7.2.35*** or later.*
 
 # First boot
 
@@ -11,43 +11,17 @@ This change requires a restart to actually work.</details>
 
 As of EliteMobs 7.2.23, all recommended permissions are already setup by default. You can see more about permissions [here](https://github.com/MagmaGuy/EliteMobs/wiki/%5BGuide%5D-Permissions-and-commands).
 
-# /em setup
+## Adventurer's Guild Hub world & Lairs / Minidungeons
 
-You are able to see everything you can and should install in the `/em setup` menu. If you don't have access to it, OP yourself or give yourself the `elitemobs.*` permission. If you don't know how to give permissions, do `/op YourNameHere` from console.
+As of EliteMobs 7.2.35, there is now an `imports` folder in the EliteMobs directory. The installation process for the Adventurer's Guild World, Lairs and Minidungeons is the same:
 
-## Adventurer's Guild Hub world
+1) Download the files. You can click on the red glass in `/em setup` to get links to the downloads.
 
-The Adventurer's GUild Hub contains all the NPCs for getting EliteMobs quests, ranks, buying and selling items & more. It does not replace your existing world, it just adds a small hub.
+2) Upload / move the files to your server's `/plugins/EliteMobs/imports` folder. Make sure you put the **ZIPPED** files inside of the `imports` folder without modifying them in any way, EliteMobs will automatically extract the files and move them to the correct locations.
 
-1) [Download the world](https://magmaguy.com/downloads/em_adventurers_guild.zip) and unzip it
+3) Restart or do `/em reload`. After a few seconds, when you do `/em setup` the indicators for the features you downloaded should be yellow.
 
-2) Put the folder in the same folder your other worlds are in
-
-3) Restart or do `/em reload`
-
-4) Do `/em setup` and click on the Adventurer's Guild installation if the icon is orange. If it is red, you did one of the previous steps incorrectly.
-
-<details><summary>Common issues</summary>
-
-World is clearly wrong - NPCs floating, no buildings like in the video: 
-
-You uploaded the wrong level of directory. Redownload the file. When you extract it, look inside of the extracted folder. You want to upload the folder called `em_adventurers_guild` which should only contain the folders `data`, `DIM1`, `DIM-1`, `region`, `level.dat`, `level.dat_old`, `session.lock` and `uid.dat`. The folder you put with your other worlds should not contain a folder called `em_adventurers_guild` *inside* of it.
-
-Button is always red:
-
-If you renamed the folder name, it will not work. The folder name must match the name in the AdventurersGuild.yml configuration file, which by default should be `em_adventurers_guild`.
-
-</details>
-
-## Minidungeons
-
-***Note: you need WorldEdit and WorldGuard for minidungeons to work!*** Additionally, disguises require LibsDisguises!
-
-1) Download the minidungeon from [here](https://discord.gg/Sw3ZSbJ) for free ones or [here](https://discord.gg/wRqWBxK6ZT) for premium ones.
-
-2) Read the `ReadMe.txt` file inside to see how to upload the files
-
-3) From in-game, run the command `/em setup`
+4) Click on the yellow glass in the `/em setup` menu to install features! For schematic-based minidungeons, a green message will appear in chat which you can click to install the minidungeon where you are standing.
 
 Not clear enough? Did something go wrong? [Check this page!](https://github.com/MagmaGuy/EliteMobs/wiki/%5BGuide%5D-Dungeon-Packager)
 
