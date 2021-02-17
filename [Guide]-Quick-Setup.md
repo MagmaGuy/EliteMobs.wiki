@@ -1,4 +1,4 @@
-*This guide assumes you are using EliteMobs ***7.2.35*** or later.*
+*This guide assumes you are using EliteMobs ***7.2.37*** or later.*
 
 # First boot
 
