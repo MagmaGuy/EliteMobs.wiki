@@ -27,7 +27,7 @@ In order to use the Dungeon Packager, you will need the following plugins:
 
 # How do you use the Dungeon Packager?
 
->>> **[Check this page to see how to install Lairs & Minidungeons!](https://github.com/MagmaGuy/EliteMobs/wiki/%5BGuide%5D-Quick-Setup)** <<<
+**[>>> Check this page to see how to install Lairs & Minidungeons! <<<](https://github.com/MagmaGuy/EliteMobs/wiki/%5BGuide%5D-Quick-Setup)**
 
 # How do you create a Dungeon Package?
 
@@ -165,6 +165,8 @@ Sets whether WorldGuard will automatically protect the region using flags. It is
 Assuming you did the configuration correctly, you are done with the package! You should now be able to enable and disable it through `/em setup`.
 
 ### Distributing world-based Minidungeons
+
+**WARNING: THIS SECTION IS CURRENTLY OUTDATED!**
 
 If you wish to back it up or distribute it, make sure you get all of the custom bosses, custom items and custom treasure chests, as well as the world, make a copy of them and put them in a zipped file. I highly recommend you follow the same format as the official dungeon packages, meaning that the file is zipped with the following structure:
 
