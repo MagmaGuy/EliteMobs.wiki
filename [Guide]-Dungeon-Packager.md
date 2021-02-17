@@ -27,69 +27,7 @@ In order to use the Dungeon Packager, you will need the following plugins:
 
 # How do you use the Dungeon Packager?
 
-## Setup before using the Dungeon Packager
-
-*Before you use the Dungeon Packager, you need to download the files that it will be using.*
-
-1) Do `/em setup`
-2) Browse the packages, and click on what you want to get a link for its download.
-3) Download the folders.
-
-*There are two types of files that you might've downloaded, World-based Minidungeons or Schematic-based Minidungeons.*
-
-- World-based Minidungeons are Minidungeons which exist in a completely different world and require the use of the Teleports page in the `/em` menu in order to reach, unless you configure a different plugin to do this differently, like using warps.
-- Schematic-based Minidungeon are Minidungeons which can be placed anywhere in your existing worlds. They can also be accessed through the Teleports page in the `/em` menu. They require WorldEdit or FAWE in order to be placed.
-
-4) Upload the folders to your server. Each download has its own ReadMe.txt file. If you are confused about where files go, follow that guide. It's usually 2 lines long. World-based Minidungeons and Schematic-based Minidungeons have slightly different upload procedures.
-5) Either restart the server or do `/em reload`
-
-## Using the Dungeon Packager
-
-Assuming everything in the setup was done correctly, you should now be able to see that the `/em setup` has a yellow Minidungeon, ready to install.
-
-1) Click on the yellow Dungeon Package
-
-If it is a world-based Minidungeon, you are done. Players will be able this location by doing `/em` and going to the Teleports page.
-
-If is a schematic-based Minidungeon, then there will be an additional step.
-
-- If this is the first time you're installing the Minidungeon: just pick the location you want the Minidungeon to be pasted in and click on the green line of text.
-- If for some reason you already have the building pasted in and just want to place the bosses in the already pasted Minidungeon: click on the red line of text which only installs the Bosses without pasting the build.
-
-Once done, players will be able this location by doing `/em` and going to the Teleports page.
-
-## Common issues with the Dungeon Packages
-
-### The world is clearly wrong - just a normal world
-
-You inserted the wrong folder into the server. ***This is the most common issue.*** The folder that you put into the server should have a bunch of files and folders (like `region`, `world.id`...). A lot of people end up inserting the folder above that into the server which generates a new world.
-
-Here's roughly what a world folder ***should*** look like:
-
-- world
-  + DIM-1
-  + poi
-  + region
-  + level.dat
-  + level.dat-old
-  + session.lock
-  + uid.dat
-  + world.id
-
-If you have 
-
-- world
-  + world
-    + DIM-1
-    + poi
-    + region
-    + level.dat
-    + level.dat-old
-    + session.lock
-    + uid.dat
-    + world.id
-
-Then you need to put the SECOND world folder into your server.
+>>> **[Check this page to see how to install Lairs & Minidungeons!](https://github.com/MagmaGuy/EliteMobs/wiki/%5BGuide%5D-Quick-Setup)** <<<
 
 # How do you create a Dungeon Package?
 
