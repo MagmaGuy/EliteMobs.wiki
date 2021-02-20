@@ -1,3 +1,11 @@
+<p align="center">Setup video:</p>
+
+<div align="center"><a href="https://youtu.be/boRg2X4qhw4"><img src="https://i.ytimg.com/vi/boRg2X4qhw4/hqdefault.jpg?sqp=-oaymwEcCPYBEIoBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLBKCzqqxUu0AB95hcrBAg0VwzJ5XA" alt="video thumbnail"></a></div>
+
+
+***
+
+
 *This guide assumes you are using EliteMobs ***7.2.37*** or later.*
 
 # First boot
