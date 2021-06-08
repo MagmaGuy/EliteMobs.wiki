@@ -2,6 +2,7 @@
 * Guides
   * [Quick Setup](https://github.com/MagmaGuy/EliteMobs/wiki/%5BGuide%5D-Quick-Setup)
   * [Understanding the basics of EliteMobs](https://github.com/MagmaGuy/EliteMobs/wiki/%5BGuide%5D-Understanding-the-basics-of-EliteMobs)
+  * [Prestige System](https://github.com/MagmaGuy/EliteMobs/wiki/%5BGuide%5D-Prestige-System)
   * [Config files](https://github.com/MagmaGuy/EliteMobs/wiki/%5BGuide%5D-Config-files)
   * [Adventurer's Guild World](https://github.com/MagmaGuy/EliteMobs/wiki/%5BGuide%5D-Adventurer's-Guild-World)
   * [Dungeon Packager](https://github.com/MagmaGuy/EliteMobs/wiki/%5BGuide%5D-Dungeon-Packager)
