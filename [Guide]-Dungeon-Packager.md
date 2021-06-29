@@ -282,12 +282,9 @@ protect: true
 Sets whether WorldGuard will automatically protect the region using flags. It is highly recommended that this stays set to true.
 
 
-4) Go in-game and install your minidungeon via the `/em setup` menu. Make sure that you install it at the correct location. If you are configuring over your existing build, line up your anchor position with your existing build and make sure you set it up without pasting the build in (red text option).
+4) This is where it gets a bit tricky. For now, go in-game and get these settings:
 
-5) Once installed, a few new configuration options should be added either automatically or by you:
-
-```yml
-anchorPoint: 115_world,205.5,68.5,269.5,0.0,-0.7390747
+```
 teleportPointPitch: 0.0
 teleportPointYaw: 0.0
 teleportPoint: 0,0,0
@@ -295,6 +292,16 @@ corner1: -13,-16,0
 corner2: -18,17,52
 rotation: 0.0
 ```
+
+Now go in-game and install your minidungeon via the `/em setup` menu. Make sure that you install it at the correct location. If you are configuring over your existing build, line up your anchor position with your existing build and make sure you set it up without pasting the build in (red text option).
+
+5) Once installed, the following option should be added (the actual location will vary based on where you're installing it):
+
+```yml
+anchorPoint: 115_world,205.5,68.5,269.5,0.0,-0.7390747
+```
+
+Let's analyze these new options we just set:
 
 ```yml
 anchorPoint: 115_world,205.5,68.5,269.5,0.0,-0.7390747
