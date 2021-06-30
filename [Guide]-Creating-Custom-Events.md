@@ -48,9 +48,9 @@ As you can see, not only is this the most important setting for the Custom Event
 
 ### bossFileNames
 
-`bossFileNames` Sets which bosses spawn when the event conditions are met. Currently, \*\*\*every Custom Event must spawn at least one Custom Boss for the event to happen.\*\*\* While further bosses can be spawned through other methods, such as reinforcements, this will set the main bosses to check. 
+`bossFileNames` Sets which bosses spawn when the event conditions are met. Currently, **every Custom Event must spawn at least one Custom Boss for the event to happen.** While further bosses can be spawned through other methods, such as reinforcements, this will set the main bosses to check. 
 
-\*\*\*For Action Events, the Custom Event starts when the main boss(es) spawn, and ends when they are dead or otherwise gone.\*\*\*
+**For Action Events, the Custom Event starts when the main boss(es) spawn, and ends when they are dead or otherwise gone.**
 
 ### chance
 
@@ -59,6 +59,26 @@ As you can see, not only is this the most important setting for the Custom Event
 ### breakableMaterials
 
 `breakableMaterials` Sets the list of block types that will count towards the chance roll for `BREAK_BLOCK` event types. In the example above, it will have a chance to happen if players break `COAL_ORE` `IRON_ORE` `GOLD_ORE` `LAPIS_ORE` `DIAMOND_ORE` `EMERALD_ORE` `REDSTONE_ORE` . You can find the list of valid materials [here](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Material.html). **If you do not use the materials EXACTLY as listed on that page, it will not work.**
+
+### announcementPriority
+
+`announcementPriority` Set the Announcement Priority for the messages of the event. More info about this can be found [here](https://github.com/MagmaGuy/EliteMobs/wiki/Announcement-Priority-System).
+
+### startMessage
+
+`startMessage` Sets the message to be sent when the event starts. **Note**: Whenever possible use the Custom Boss' spawn message instead, as it allows you to do far more things.
+
+### endMessage
+
+`endMessage` Sets the message to be sent when the event ends. **Note**: Whenever possible use the Custom Boss' spawn message instead, as it allows you to do far more things.
+
+### eventStartCommands
+
+`eventStartCommands` Sets the list of commands that will run when the event starts.
+
+### eventEndCommands
+
+`eventEndCommands` Sets the list of commands that will run when the event ends.
 
 ## Creating a Timed Event
 
