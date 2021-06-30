@@ -4,7 +4,7 @@ This guide is for EliteMobs 7.3.4 and later
 
 Custom Events here refer to events that occur randomly in-game, whether based on player actions or having a timed trigger. The plugin comes preloaded with a number of Custom Events, such as the Balrog event, the Kraken event and the Treasure Goblin events, to name a few.
 
-This system is called \*\*\*Custom\*\*\* Events because the events can not only be customized but created. What follows is a guide on how to create and customize your own events.
+This system is called **Custom** Events because the events can not only be customized but created. What follows is a guide on how to create and customize your own events.
 
 ## Creating an Action Event
 
@@ -58,7 +58,7 @@ As you can see, not only is this the most important setting for the Custom Event
 
 ### breakableMaterials
 
-`breakableMaterials` Sets the list of block types that will count towards the chance roll for `BREAK_BLOCK` event types. In the example above, it will have a chance to happen if players break `COAL_ORE` `IRON_ORE` `GOLD_ORE` `LAPIS_ORE` `DIAMOND_ORE` `EMERALD_ORE` `REDSTONE_ORE` . You can find the list of valid materials [here](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Material.html). \*\*\*If you do not use the materials EXACTLY as listed on that page, it will not work.\*\*\*
+`breakableMaterials` Sets the list of block types that will count towards the chance roll for `BREAK_BLOCK` event types. In the example above, it will have a chance to happen if players break `COAL_ORE` `IRON_ORE` `GOLD_ORE` `LAPIS_ORE` `DIAMOND_ORE` `EMERALD_ORE` `REDSTONE_ORE` . You can find the list of valid materials [here](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Material.html). **If you do not use the materials EXACTLY as listed on that page, it will not work.**
 
 ## Creating a Timed Event
 
