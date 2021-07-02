@@ -10,7 +10,7 @@ This system is called **Custom** Events because the events can not only be custo
 
 [Click here for a full explanation on how to set these values properly! These settings are universal to pretty much all plugins, so it's worth learning.](https://github.com/MagmaGuy/EliteMobs/wiki/%5BGuide%5D-Config-files#getting-started)
 
-## Creating an Action Event
+## Action Events
 
 Action Events are events that happen based on a specific player action. These usually have an extremely low chance to happen, such as 0.01%, and are meant to only be faced by the player creating the event.
 
@@ -24,7 +24,7 @@ Since these are based on player action, the frequency at which they happen is ra
 
 `breakableMaterials: STRING LIST` Sets the list of block types that will count towards the chance roll for `BREAK_BLOCK` event types. In the example above, it will have a chance to happen if players break `COAL_ORE` `IRON_ORE` `GOLD_ORE` `LAPIS_ORE` `DIAMOND_ORE` `EMERALD_ORE` `REDSTONE_ORE` . You can find the list of valid materials [here](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Material.html). **If you do not use the materials EXACTLY as listed on that page, it will not work.**
 
-## Creating a Timed Event
+## Timed Events
 
 Timed Events are events that happen in a specified time interval. More specifically, they are a list of events that get picked from a list using weighed probability, and then follow customizable cooldown rules before the next Timed Event happens.
 
