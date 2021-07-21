@@ -181,11 +181,11 @@ And you're done! Here are a few more tips:
 This iteration of the system is now deprecated, and may stop working at some point in the future.
 
 Let's assume you create a Custom Boss with the following powers field:  
-\`\`\`  
+  
 powers:  
  - summon:once:filename.yml  
  - summon:onHit:chance:filename.yml  
-\`\`\`
+ 
 
 This would mean that the boss would have two summon powers. \*\*\*Note\*\*\* There is no limit to what one Custom Bosses can summon.
 
