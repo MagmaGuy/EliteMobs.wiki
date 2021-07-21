@@ -2,17 +2,17 @@
   * [Steps to create a custom boss:](#steps-to-create-a-custom-boss-)
   * [Creating the reinforcement line](#creating-the-reinforcement-line)
   * [All Custom Reinforcement options](#all-custom-reinforcement-options)
-    + [`summonable`](#-summonable-)
-    + [`summonType`](#-summontype-)
-    + [`file`](#-file-)
+    + [summonable](#summonable)
+    + [summonType](#summontype)
+    + [file](#file)
     + [Minimum viability](#minimum-viability)
-    + [`chance`](#-chance-)
-    + [`location`](#-location-)
-    + [`lightningRod`](#-lightningrod-)
-    + [`inheritAggro`](#-inheritaggro-)
-    + [`amount`](#-amount-)
-    + [`spawnNearby`](#-spawnnearby-)
-    + [`inheritLevel`](#-inheritlevel-)
+    + [chance](#chance)
+    + [location](#location)
+    + [lightningRod](#lightningrod)
+    + [inheritAggro](#inheritaggro)
+    + [amount](#amount)
+    + [spawnNearby](#spawnnearby)
+    + [inheritLevel](#inheritlevel)
   * [Putting a big reinforcement together](#putting-a-big-reinforcement-together)
 
 <small><i><a href='http://ecotrust-canada.github.io/markdown-toc/'>Table of contents generated with markdown-toc</a></i></small>
@@ -63,13 +63,13 @@ The reinforcement is now added to the boss entity. However, as you can see, ther
 
 ## All Custom Reinforcement options
 
-### `summonable`
+### summonable
 
 The `summonable` is a key word that lets EliteMobs know you are writing something for the Custom Reinforcement system. Without it your custom reinforcement won't work.
 
 **Important note:**  every field in the Custom Reinforcement system is split using `:` and every property is set using `=` . Some fields have no properties that require getting set, like `summonable`.
 
-### `summonType`
+### summonType
 
 `summonType=SUMMON_TYPE` **is a mandatory field** **as it sets when the reinforcement should spawn.** Here are the valid options:
 
@@ -80,7 +80,7 @@ The `summonable` is a key word that lets EliteMobs know you are writing somethin
 
 _(1) Bosses enter combat either when they get hit by players or when they detect a player within range._
 
-### `file`
+### file
 
 `file=filename.yml` **is a mandatory field as it sets which reinforcement should spawn.** The only exception to making this field mandatory is when using the `summonType=onCombatPlaceCrystal` setting, as end crystals aren't elites.
 
@@ -108,7 +108,7 @@ powers:
 
 ---
 
-### `chance`
+### chance
 
 `chance=DOUBLE` is an optional config field made to compliment the `summonType` `once` and `onHit` options. It represents the chance of the Custom Reinforcement spawning when a boss gets hit. Here are a few examples:
 
@@ -116,7 +116,7 @@ powers:
 *   `chance=0.5` represents a 50% chance to spawn the Custom Reinforcement
 *   `chance=1` represents a 100% chance to spawn the Custom Reinforcement
 
-### `location`
+### location
 
 `location=x,y,z` is an optional config field which allows admins to offset the location of the reinforcement by a number of blocks. Here are the key concepts you need to know about this option:
 
@@ -131,27 +131,27 @@ Here are a few examples:
 
 _**Important note: This is a mandatory field for `summonType=onCombatEnterPlaceCrystal` specifically!**_
 
-### `lightningRod`
+### lightningRod
 
 `lightningRod=BOOLEAN` is a special setting only useful for `summonType=onCombatEnterPlaceCrystal`. This gives end crystals the ability to smite the floor around them on a delay. It can't be used with the other Custom Reinforcements, as those should rely on powers for these kinds of abilities.
 
 _Note: if you are confused about `DOUBLE` , `INTEGER` and `BOOLEAN` mentions,_ [_read this_](https://github.com/MagmaGuy/EliteMobs/wiki/%5BGuide%5D-Config-files#getting-started)_._
 
-### `inheritAggro`
+### inheritAggro
 
 `inheritAggro=BOOLEAN` is an optional config field which makes Custom Reinforcements inherit the threat levels of the boss. This is especially useful when you want to have the reinforcements that spawn target the person who is dealing the largest amount of damage.
 
-### `amount`
+### amount
 
 `amount=INTEGER` is an optional config field which sets the amount of Custom Bosses that spawn. Example:
 
 *   `amount=5` spawns 5 Custom Bosses
 
-### `spawnNearby`
+### spawnNearby
 
 `spawnNearby=BOOLEAN` is an optional config field which sets whether the Custom Reinforcement should spawn nearby instead of on top of the boss or at a specific relative location. This method should take terrain variation into account correctly, and not spawn bosses inside of walls, though in some setups it might result in them spawning behind walls if the combat area is too small. Has a ~30 blocks radius.
 
-### `inheritLevel`
+### inheritLevel
 
 `inheritLevel=BOOLEAN` is an optional config field which sets whether the Custom Reinforcement should inherit the level of the Custom Boss it is reinforcing.
 
