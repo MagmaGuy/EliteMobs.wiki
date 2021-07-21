@@ -174,26 +174,4 @@ powers:
 And you're done! Here are a few more tips:
 
 *   The fields can be set in any order, though it is recommended to always have `summonable` first!
-*   This is a big improvement on the old reinforcements system, which is listed below. It is not recommended to rely on it at this point, as it may cease to work in the future.
-
-\<details>  
-\<summary>Deprecated Summon power\</summary>  
-This iteration of the system is now deprecated, and may stop working at some point in the future.
-
-Let's assume you create a Custom Boss with the following powers field:  
-  
-powers:  
- - summon:once:filename.yml  
- - summon:onHit:chance:filename.yml  
- 
-
-This would mean that the boss would have two summon powers. \*\*\*Note\*\*\* There is no limit to what one Custom Bosses can summon.
-
-summon:once:filename.yml  
-This power allows the Custom Boss to summon another custom boss once at the start of a fight. The summon will never happen again to that boss after that, unless they are a regional boss, die and respawn.
-
-summon:onHit:chance:filename.yml  
-This power allows the Custom Boss to summon another custom boss at random when hit. The chance is a value between \`0\` and \`1\`, where \`0\` is a 0% chance and \`1\` is a 100%, and where \`0.5\` is a 50% chance.
-
-\*\*\*Warning\*\*\*: It is entirely possible to make bosses summon themselves. It's also 100% not recommended, as that will absolutely cause your server to eventually crash if things go bad.  
-\</details>
+*   This is a big improvement on the old reinforcements system, which is no longer listed. It is not recommended to rely on it at this point, as it may cease to work in the future.
