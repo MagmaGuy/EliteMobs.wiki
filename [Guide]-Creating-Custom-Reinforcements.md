@@ -1,3 +1,23 @@
+- [Creating Custom Reinforcements](#creating-custom-reinforcements)
+  * [Steps to create a custom boss:](#steps-to-create-a-custom-boss-)
+  * [Creating the reinforcement line](#creating-the-reinforcement-line)
+  * [All Custom Reinforcement options](#all-custom-reinforcement-options)
+    + [`summonable`](#-summonable-)
+    + [`summonType`](#-summontype-)
+    + [`file`](#-file-)
+    + [Minimum viability](#minimum-viability)
+    + [`chance`](#-chance-)
+    + [`location`](#-location-)
+    + [`lightningRod`](#-lightningrod-)
+    + [`inheritAggro`](#-inheritaggro-)
+    + [`amount`](#-amount-)
+    + [`spawnNearby`](#-spawnnearby-)
+    + [`inheritLevel`](#-inheritlevel-)
+  * [Putting a big reinforcement together](#putting-a-big-reinforcement-together)
+
+<small><i><a href='http://ecotrust-canada.github.io/markdown-toc/'>Table of contents generated with markdown-toc</a></i></small>
+
+
 # Creating Custom Reinforcements
 
 If you are interested in summoning elites during combat to reinforce the a boss, this guide covers that in detail.
