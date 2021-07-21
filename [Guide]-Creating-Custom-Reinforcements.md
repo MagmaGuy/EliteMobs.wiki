@@ -19,8 +19,6 @@ name: $eventBossLevel &eBinder of Worlds
 level: 200
 powers:
 - ender_dragon_arrow_bombardment.yml
-- summonable:summonType=ON_COMBAT_ENTER_PLACE_CRYSTAL:location=68,10,68
-- summonable:summonType=ON_COMBAT_ENTER:location=-82,-6.45,-82:filename=binder_of_worlds_phase_1_parkour_reinforcement.yml:inheritLevel=true
 ```
 
 And you want to add reinforcements to it. Here is what one such reinforcement could look like:
@@ -111,7 +109,7 @@ Here are a few examples:
 *   `location=0,10,0` for a non-regional Custom Boss will spawn the reinforcement exactly 10 blocks above the boss, regardless of where it might be
 *   `location=0,10,0` for a regional Custom Boss will spawn the reinforcement exactly 10 blocks above the spawn point of the regional boss, regardless of where the boss is.
 
-_**Important note: This is a mandatory field for `summonType=onCombatEnterPlaceCrystal` specifically!**_ 
+_**Important note: This is a mandatory field for `summonType=onCombatEnterPlaceCrystal` specifically!**_
 
 ### `lightningRod`
 
