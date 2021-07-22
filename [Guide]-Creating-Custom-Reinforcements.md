@@ -73,16 +73,16 @@ The `summonable` is a key word that lets EliteMobs know you are writing somethin
 
 `summonType=SUMMON_TYPE` **is a mandatory field** **as it sets when the reinforcement should spawn.** Here are the valid options:
 
-*   `summonType=once` Spawns the reinforcement once, the first time the boss is hit. (can rely on a % chance to happen)
-*   `summonType=onHit` Spawn the reinforcement any time the boss gets hit (can rely on a % chance to happen)
-*   `summonType=onCombatEnter` Spawn the reinforcement when the boss enters combat (1)
-*   `summonType=onCombatEnterPlaceCrystal` Special: this is specifically for placing down end crystals for dragon fights when the boss enters combat(1)
+*   `summonType=ONCE` Spawns the reinforcement once, the first time the boss is hit. (can rely on a % chance to happen)
+*   `summonType=ON_HIT` Spawn the reinforcement any time the boss gets hit (can rely on a % chance to happen)
+*   `summonType=ON_COMBAT_ENTER` Spawn the reinforcement when the boss enters combat (1)
+*   `summonType=ON_COMBAT_ENTER_PLACE_CRYSTAL` Special: this is specifically for placing down end crystals for dragon fights when the boss enters combat(1)
 
 _(1) Bosses enter combat either when they get hit by players or when they detect a player within range._
 
 ### file
 
-`file=filename.yml` **is a mandatory field as it sets which reinforcement should spawn.** The only exception to making this field mandatory is when using the `summonType=onCombatPlaceCrystal` setting, as end crystals aren't elites.
+`file=filename.yml` **is a mandatory field as it sets which reinforcement should spawn.** The only exception to making this field mandatory is when using the `summonType=ON_COMBAT_ENTER_PLACE_CRYSTAL` setting, as end crystals aren't elites.
 
 Here is an example of this field in action:
 
@@ -129,11 +129,11 @@ Here are a few examples:
 *   `location=0,10,0` for a non-regional Custom Boss will spawn the reinforcement exactly 10 blocks above the boss, regardless of where it might be
 *   `location=0,10,0` for a regional Custom Boss will spawn the reinforcement exactly 10 blocks above the spawn point of the regional boss, regardless of where the boss is.
 
-_**Important note: This is a mandatory field for `summonType=onCombatEnterPlaceCrystal` specifically!**_
+_**Important note: This is a mandatory field for `summonType=ON_COMBAT_ENTER_PLACE_CRYSTAL` specifically!**_
 
 ### lightningRod
 
-`lightningRod=BOOLEAN` is a special setting only useful for `summonType=onCombatEnterPlaceCrystal`. This gives end crystals the ability to smite the floor around them on a delay. It can't be used with the other Custom Reinforcements, as those should rely on powers for these kinds of abilities.
+`lightningRod=BOOLEAN` is a special setting only useful for `summonType=ON_COMBAT_ENTER_PLACE_CRYSTAL`. This gives end crystals the ability to smite the floor around them on a delay. It can't be used with the other Custom Reinforcements, as those should rely on powers for these kinds of abilities.
 
 _Note: if you are confused about `DOUBLE` , `INTEGER` and `BOOLEAN` mentions,_ [_read this_](https://github.com/MagmaGuy/EliteMobs/wiki/%5BGuide%5D-Config-files#getting-started)_._
 
