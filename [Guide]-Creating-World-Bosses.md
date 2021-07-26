@@ -23,7 +23,7 @@ Sets whether the boss is a regional boss. Regional bosses are another name for W
 
 ### spawnLocation
 
-Spawn locations should be set from in-game using the command `/em customboss [filename.yml] addSpawnLocation`.
+Spawn locations should be set from in-game using the command `/em addSpawnLocation[filename.yml]`.
 
 While it is possible to manually add locations from config, I don't recommend trying to do that as it is just too easy to mess up.
 
