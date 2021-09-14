@@ -4,7 +4,7 @@
   * [All Custom Reinforcement options](#all-custom-reinforcement-options)
     + [summonable](#summonable)
     + [summonType](#summontype)
-    + [file](#file)
+    + [filename](#filename)
     + [Minimum viability](#minimum-viability)
     + [chance](#chance)
     + [location](#location)
@@ -80,19 +80,19 @@ The `summonable` is a key word that lets EliteMobs know you are writing somethin
 
 _(1) Bosses enter combat either when they get hit by players or when they detect a player within range._
 
-### file
+### filename
 
-`file=filename.yml` **is a mandatory field as it sets which reinforcement should spawn.** The only exception to making this field mandatory is when using the `summonType=ON_COMBAT_ENTER_PLACE_CRYSTAL` setting, as end crystals aren't elites.
+`filename=filename.yml` **is a mandatory field as it sets which reinforcement should spawn.** The only exception to making this field mandatory is when using the `summonType=ON_COMBAT_ENTER_PLACE_CRYSTAL` setting, as end crystals aren't elites.
 
 Here is an example of this field in action:
 
-*   `file=test_boss.yml` uses the boss from the file `test_boss.yml` as the reinforcement boss.
+*   `filename=test_boss.yml` uses the boss from the filename `test_boss.yml` as the reinforcement boss.
 
 ---
 
 ### Minimum viability
 
-`summonType=SUMMON_TYPE` and `file=filename.yml` are enough on their own to create a Custom Reinforcement. The example
+`summonType=SUMMON_TYPE` and `filename=filename.yml` are enough on their own to create a Custom Reinforcement. The example
 
 ```yaml
 isEnabled: true
