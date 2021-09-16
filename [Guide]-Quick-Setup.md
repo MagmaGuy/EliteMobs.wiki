@@ -29,6 +29,8 @@ As of EliteMobs 7.2.35, there is now an `imports` folder in the EliteMobs direct
 
 3) Restart or do `/em reload`. After a few seconds, when you do `/em setup` the indicators for the features you downloaded should be yellow.
 
+**IMPORTANT: [WORLDGUARD](https://dev.bukkit.org/projects/worldguard) AND [WORLDEDIT](https://dev.bukkit.org/projects/worldedit) ARE MANDATORY IF YOU WANT TO INSTALL SOME OF THE CONTENT IN ELITEMOBS!**
+
 4) Click on the yellow glass in the `/em setup` menu to install features! For schematic-based minidungeons, a green message will appear in chat which you can click to install the minidungeon where you are standing.
 
 [More info on the Adventurer's Guild here!](https://github.com/MagmaGuy/EliteMobs/wiki/%5BGuide%5D-Adventurer's-Guild-World)
