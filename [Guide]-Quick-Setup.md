@@ -33,6 +33,8 @@ As of EliteMobs 7.2.35, there is now an `imports` folder in the EliteMobs direct
 
 4) Click on the yellow glass in the `/em setup` menu to install features! For schematic-based minidungeons, a green message will appear in chat which you can click to install the minidungeon where you are standing.
 
+That's it! **You can find teleports to the installed dungeons & adventurers guild in /em, in the Teleports page!**
+
 [More info on the Adventurer's Guild here!](https://github.com/MagmaGuy/EliteMobs/wiki/%5BGuide%5D-Adventurer's-Guild-World)
 
 # Recommended plugins
