@@ -10,9 +10,9 @@ The region leveling mode **is not supposed to act as the main game mode for your
 
 You can activate this game mode on the ValidWorlds.yml folder using the following format:
 
-\`\`\`  
-zoneBasedWorlds:  
-\- worldName1  
-\- worldName2  
-\- worldName3  
-\`\`\`
+```
+zoneBasedWorlds:
+- worldName1
+- worldName2
+- worldName3
+```
