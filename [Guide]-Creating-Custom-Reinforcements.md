@@ -110,7 +110,7 @@ powers:
 
 ### chance
 
-`chance=DOUBLE` is an optional config field made to compliment the `summonType` `once` and `onHit` options. It represents the chance of the Custom Reinforcement spawning when a boss gets hit. Here are a few examples:
+`chance=DOUBLE` is an optional config field made to compliment the `summonType` `ONCE` and `ON_HIT` options. It represents the chance of the Custom Reinforcement spawning when a boss gets hit. Here are a few examples:
 
 *   `chance=0.2` represents a 20% chance to spawn the Custom Reinforcement
 *   `chance=0.5` represents a 50% chance to spawn the Custom Reinforcement
