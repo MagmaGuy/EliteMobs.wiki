@@ -1,3 +1,23 @@
+# Table of contents
+
+- [Creating Custom Quests](#creating-custom-quests)
+- [Example Quest](#example-quest)
+  - [Mandatory configuration fields](#mandatory-configuration-fields)
+    - [`isEnabled`](#isenabled)
+    - [`customObjectives`](#customobjectives)
+    - [`customRewards`](#customrewards)
+    - [`name`](#name)
+    - [`questLore`](#questlore)
+  - [Optional configuration fields](#optional-configuration-fields)
+    - [`questAcceptPermission`](#questacceptpermission)
+    - [`questLockoutPermission`](#questlockoutpermission)
+    - [`questLockoutMinutes`](#questlockoutminutes)
+    - [`temporaryPermissions`](#temporarypermissions)
+    - [`questAcceptDialog`](#questacceptdialog)
+    - [`questCompleteDialog`](#questcompletedialog)
+    - [`questCompleteCommands`](#questcompletecommands)
+    - [`turnInNPC`](#turninnpc)
+
 # Creating Custom Quests
 
 As of EliteMobs 7.3.10, it is possible for admins to create EliteMobs quests. The following is a comprehensive guide on the various features of these quests, as well as a guide on how to create them yourself.
