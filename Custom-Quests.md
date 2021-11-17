@@ -96,7 +96,7 @@ Commands:
 
 ### `questAcceptPermission`
 
-`questAcceptPermission` Sets the quest that a player must have in order to accept a quest. If the player does not have the permission, they will not be able to open the menu associated to this quest.
+`questAcceptPermission` Sets the permission that a player must have in order to accept a quest. If the player does not have the permission, they will not be able to open the menu associated to this quest.
 
 ### `questLockoutPermission`
 
