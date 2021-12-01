@@ -45,9 +45,9 @@ validWorlds:
 - world_nether
 ```
 
-### `validWorldTypes`
+### `validWorldEnvironment`
 
-`validWorldTypes` Sets the list of valid world types, [as defined by the Spigot API](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/WorldType.html), in which the boss can spawn. Example:
+`validWorldEnvironment` Sets the list of valid world types, [as defined by the Spigot API](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/WorldType.html), in which the boss can spawn. Example:
 
 ```yaml
 validWorldTypes:
