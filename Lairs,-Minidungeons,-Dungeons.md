@@ -1,7 +1,6 @@
 # What are these systems?
 
-Lairs, Minidungeons and Dungeons use a physical in-game location mixed with the [World Boss](https://github.com/MagmaGuy/EliteMobs/wiki/%5BGuide%5D-Creating-Custom-Bosses) system to create a fixed challenge for players.
-
+Lairs, Minidungeons and Dungeons use a physical in-game location mixed with the [World Boss](https://github.com/MagmaGuy/EliteMobs/wiki/%5BGuide%5D-Creating-Custom-Bosses) system to create a fixed challenge for players. These have Regional Bosses and can have Custom Loot, Treasure Chests, Transitive Blocks, Custom Quests & more!
 
 ## Current Adventure, Minidungeon, Lair and Dungeon directory:
 ***Note: to view details on premium dungeons, click on the itch.io page, it shows pictures, a description and sometimes videos!***
@@ -258,6 +257,14 @@ EliteMobs Version: 7.3.4+
 Credits: 69OzCanOfBepis, MagmaGuy
 </pre>
 </details>
+
+## Free & Premium!
+
+[magmaguy.itch.io](https://magmaguy.itch.io/) has a page for everything I've made, both free and premium. Additionally, premium downloads are also available at [patreon.com/magmaguy](https://www.patreon.com/magmaguy).
+
+Premium purchases in [itch](https://magmaguy.itch.io/) are permanent; however, you have to purchase everything individually.
+
+[Patreon](https://www.patreon.com/magmaguy) has purchases grouped up, but you will only have access to the downloads for as long as you are a patron. Additionally, Patreon charges when you join and on the 1st of each month, no matter when in the previous month you joined, so be aware if you are considering joining towards the end of a month!
 
 ## What's a Lair?
 - Structure size: Single-room boss room
