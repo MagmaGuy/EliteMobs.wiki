@@ -76,7 +76,7 @@ Credits: 69OzCanOfBepis, MagmaGuy
 </details>
 
 <details>
-<summary>[Levels 10-45] [Free & Premium] [Minidungeon] <a href="https://www.patreon.com/magmaguy">The Invasion</a> / <a href="https://magmaguy.itch.io/the-invasion">itch.io</a></summary>
+<summary>[Levels 35-55] [Free & Premium] [Minidungeon] <a href="https://www.patreon.com/magmaguy">The Invasion</a> / <a href="https://magmaguy.itch.io/the-invasion">itch.io</a></summary>
 <pre>
 EliteMobs Info (Premium version): 
 Recommended Level[s]: 35 - 55 
