@@ -126,6 +126,21 @@ Credits: 69OzCanOfBepis, MagmaGuy
 </details>
 
 <details>
+<summary>[Level 50] [Free] [Lair] <a href="https://magmaguy.itch.io/elitemobs-fireworks">The Fireworks</a></summary>
+<pre>
+EliteMobs Info:
+Recommended Level[s]: 50 
+Bosses: 1 Regional [5 Unique + Reinforcements + Phases] 
+Difficulty: Medium
+Map Type: World 
+Encounter Type: Lair 
+Compatibility: Minecraft Version: 1.16.5+ 
+EliteMobs Version: 7.3.4-SNAPSHOT-2+ 
+Credits: MagmaGuy
+</pre>
+</details>
+
+<details>
 <summary>[Level 70] [Minidungeon] <a href="https://magmaguy.itch.io/elitemobs-colosseum">The Colosseum</a> / <a href="https://magmaguy.itch.io/elitemobs-colosseum">itch.io</a></summary>
 <pre>
 EliteMobs Info:
