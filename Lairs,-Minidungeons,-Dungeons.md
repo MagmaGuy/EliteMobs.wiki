@@ -264,7 +264,7 @@ Credits: 69OzCanOfBepis, MagmaGuy
 
 Premium purchases in [itch](https://magmaguy.itch.io/) are permanent; however, you have to purchase everything individually.
 
-[Patreon](https://www.patreon.com/magmaguy) has purchases grouped up, but you will only have access to the downloads for as long as you are a patron. Additionally, Patreon charges when you join and on the 1st of each month, no matter when in the previous month you joined, so be aware if you are considering joining towards the end of a month!
+[Patreon](https://www.patreon.com/magmaguy) has purchases grouped up (check tier rewards), but you will only have access to the downloads for as long as you are a patron. Additionally, Patreon charges when you join and on the 1st of each month, no matter when in the previous month you joined, so be aware if you are considering joining towards the end of a month!
 
 ## What's a Lair?
 - Structure size: Single-room boss room
