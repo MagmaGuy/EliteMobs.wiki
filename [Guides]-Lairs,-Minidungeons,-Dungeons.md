@@ -243,7 +243,7 @@ EliteMobs Version: 7.3.6+
 </details>
 
 <details>
-<summary>[Levels 200] [Lair] <a href="https://magmaguy.itch.io/elitemobs-binder-of-worlds">The Binder of Worlds</a></summary>
+<summary>[Level 200] [Free] [Lair] <a href="https://magmaguy.itch.io/elitemobs-binder-of-worlds">The Binder of Worlds</a></summary>
 <pre>
 EliteMobs Info:
 Recommended Level[s]: 200
