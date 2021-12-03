@@ -20,7 +20,7 @@
     *   [Item Upgrade System](https://github.com/MagmaGuy/EliteMobs/wiki/%5BGuide%5D-Item-Upgrade-System)
     *   [FAQ](https://github.com/MagmaGuy/EliteMobs/wiki/%5BGuide%5D-FAQ)
     *   [Permissions and commands](https://github.com/MagmaGuy/EliteMobs/wiki/%5BGuide%5D-Permissions-and-commands)
-    *   [Lairs, Minidungeons, Dungeons](https://github.com/MagmaGuy/EliteMobs/wiki/Lairs,-Minidungeons,-Dungeons)
+    *   [Dungeons](https://github.com/MagmaGuy/EliteMobs/wiki/Dungeons)
     *   [Run command on Elite Mob death](https://github.com/MagmaGuy/EliteMobs/wiki/%5BGuide%5D-Run-command-on-Elite-Mob-death)
 *   Custom Enchantments
     *   [Critical Strikes](https://github.com/MagmaGuy/EliteMobs/wiki/%5BCustom-Enchantments%5D-Critical-Strikes)
