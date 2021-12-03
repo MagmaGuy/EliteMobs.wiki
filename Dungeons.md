@@ -284,21 +284,11 @@ Premium purchases in [itch](https://magmaguy.itch.io/) are permanent; however, y
 - Time to clear: 1-5  hours (full clear)
 - Time to reset: 3-4 hours (boss)
 
-## What's a Dungeon?
-- Structure size: Multi-building complex, requires dedicated map
-- Boss count: 3+
-- Miniboss count: 5+
-- Elite count: 50+
-- Recommended party size: 5+
-- Time to clear: 30-40 minutes (death means a full reset)
-- Time to reset: 0 (death or clearing means a full reset)
-- Where to download: They'll be free once they are done
-
-## What's a Raid?
-**It's not certain that this size category will ever make it!**
-- Structure size: City-sized map
-- Boss count: 5+
-- Miniboss count: 15+
-- Elite count: 200+
-- Recommended party size: 10-15+
-- Where to download: Highest patreon tier
+## What's an Adventure?
+- Structure size: Small to medium-sized Minecraft world
+- Boss count: ?
+- Miniboss count: ?
+- Elite count: 1000+
+- Recommended party size: solo for elites, 3 for minibosses, 5 for the boss
+- Time to clear: ?  hours (full clear)
+- Time to reset: 3-4 hours (boss)
