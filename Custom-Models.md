@@ -1,25 +1,24 @@
-- [Foreword](#foreword)
-- [Minimum requirements](#minimum-requirements)
-- [Manually setting a Custom Model](#manually-setting-a-custom-model)
-  * [Step 1. Setting the EliteMobs config](#step-1-setting-the-elitemobs-config)
-  * [Step 2. Generating the Model Engine data](#step-2-generating-the-model-engine-data)
-  * [Step 3. Generating the Resource Pack](#step-3-generating-the-resource-pack)
-  * [Step 4. Cross your fingers and restart](#step-4-cross-your-fingers-and-restart)
-- [Creating and adapting Custom Models for EliteMobs](#creating-and-adapting-custom-models-for-elitemobs)
-  * [Animations](#animations)
-    + [idle](#idle)
-    + [walk](#walk)
-    + [attack](#attack)
-      - [attack](#attack-1)
-      - [attack_melee](#attack-melee)
-      - [attack_ranged](#attack-ranged)
-    + [damaged](#damaged)
-    + [death](#death)
-    + [powers](#powers)
-- [Importing through the imports folder](#importing-through-the-imports-folder)
+*   [Foreword](#foreword)
+*   [Minimum requirements](#minimum-requirements)
+*   [Manually setting a Custom Model](#manually-setting-a-custom-model)
+    *   [Step 1. Setting the EliteMobs config](#step-1-setting-the-elitemobs-config)
+    *   [Step 2. Generating the Model Engine data](#step-2-generating-the-model-engine-data)
+    *   [Step 3. Generating the Resource Pack](#step-3-generating-the-resource-pack)
+    *   [Step 4. Cross your fingers and restart](#step-4-cross-your-fingers-and-restart)
+*   [Creating and adapting Custom Models for EliteMobs](#creating-and-adapting-custom-models-for-elitemobs)
+    *   [Animations](#animations)
+        *   [idle](#idle)
+        *   [walk](#walk)
+        *   [attack](#attack)
+            *   [attack](#attack-1)
+            *   [attack\_melee](#attack-melee)
+            *   [attack\_ranged](#attack-ranged)
+        *   [damaged](#damaged)
+        *   [death](#death)
+        *   [powers](#powers)
+*   [Importing through the imports folder](#importing-through-the-imports-folder)
 
-<small><i><a href='http://ecotrust-canada.github.io/markdown-toc/'>Table of contents generated with markdown-toc</a></i></small>
-
+[_Table of contents generated with markdown-toc_](http://ecotrust-canada.github.io/markdown-toc/)
 
 As of EliteMobs 7.3.12, Custom Models have been added to EliteMobs through Model Engine.
 
@@ -34,7 +33,7 @@ This guide will go into detail insofar as interfacing with Model Engine and Mine
 EliteMobs 7.3.12 or later, Model Engine R2.2.0\* or later, Blockbench\*\*, a using Minecraft Resource Packs.
 
 \* This plugin may have further dependencies. Check the documentation on their end.  
-\** Necessary for creating and editing Custom Models. Not necessary if you are just looking to install content without modifying it.
+\*\* Necessary for creating and editing Custom Models. Not necessary if you are just looking to install content without modifying it.
 
 # Manually setting a Custom Model
 
@@ -62,7 +61,7 @@ And that's it for EliteMobs! Now it gets a bit trickier.
 
 [_Note: In case of doubt or issues, refer to the Model Engine wiki here._](https://github.com/Ticxo/Model-Engine-Wiki/wiki/Importing-and-Exporting#importing)
 
-1.  Put your Custom Model Blockbench file (`.bbmodel`) into the directory `(yourServer)/plugins/ModelEngine/blueprints` . 
+1.  Put your Custom Model Blockbench file (`.bbmodel`) into the directory `(yourServer)/plugins/ModelEngine/blueprints` .
 2.  Run the command `/meg reload` . If everything worked correctly, you should get a message saying `[Model Engine] X models loaded` , where `x` is the amount of models you have registered.
 
 ## Step 3. Generating the Resource Pack
@@ -75,7 +74,7 @@ This is possibly the trickiest part if you are looking to make your server manag
 2.  Distribute your resource pack to your players. **Only players that have the resource pack will be able to see the Custom Models**, and it will look very weird and broken to everyone else. If you intend to make heavy use of these, you may want to force the resource pack use.
     1.  (Optional) To allow players to download a resource pack on login, you will need to host the file somewhere online and change the server.properties `resource-pack=` field to point to that address.**\***
     2.  (Optional) If you are modifying the resource packs, you will want to use the `resource-pack-sha1=` option so the server can check if the player's resource pack needs to be updated. To generate this value, upload your resource pack to [http://onlinemd5.com/](http://onlinemd5.com/) and make sure you pick the SHA1 option. You will have to do this every time you update your Resource Pack, or else your users won't get the update.**\***
-    3.   (Optional) To force players to use resource packs, use the option `require-resource-pack=true` in server.properties.**\***
+    3.  (Optional) To force players to use resource packs, use the option `require-resource-pack=true` in server.properties.**\***
 
 **\*** Note: There are a lot of guides online that can help you get this working if these instructions aren't helping you.
 
@@ -83,7 +82,7 @@ This is possibly the trickiest part if you are looking to make your server manag
 
 Assuming everything was done correctly, you should now be able to see the Custom Model on your boss or NPC. You can spawn them through the commands:
 
-*   Custom Boss: `/em spawncustom filename.yml` 
+*   Custom Boss: `/em spawncustom filename.yml`
 *   NPC: `/em spawncustom filename.yml`
 
 You can then remove them through the command `/em remove`.
@@ -116,11 +115,11 @@ There are three types of attack animations:
 
 `attack` is the correct generic animation name for when a boss attacks.
 
-#### attack_melee
+#### attack\_melee
 
 `attack_melee` is the correct animation name for attacks done when a Custom Boss attacks an entity using a vanilla Minecraft melee attack. Overrides `attack` . Please note that the animation plays **after** the damage is dealt. This is unfortunately a limitation for now. As such, try to make the animation very fast.
 
-#### attack_ranged
+#### attack\_ranged
 
 `attack_ranged` is the correct animation name for attacks done when a Custom Boss spawns a projectile entity. Overrides `attack`. Please note that the animation plays **after** the projectile is fired. This is unfortunately a limitation for now. As such, try to make the animation very fast.
 
@@ -128,10 +127,9 @@ There are three types of attack animations:
 
 `damaged` is the correct animation name for the hurt animation that a Custom Boss plays when damaged.
 
-
 ### death
 
-`death` is the correct animation name for death animation.  EliteMobs does not modify the default idle animation system Model Engine uses.
+`death` is the correct animation name for death animation. EliteMobs does not modify the default idle animation system Model Engine uses.
 
 ### powers
 
@@ -145,4 +143,4 @@ As an example, to add an animation to the zombie necronomicon power, the animati
 
 # Importing through the imports folder
 
-Coming soon!
+Upon importing a dungeon packager zipped folder that contains Custom Models, the Custom Models get automatically moved to `(yourServer)/plugins/ModelEngine/blueprints` and Model Engine automatically reloads to generate the relevant resource pack and Model Engine files. To complete the installation of the Custom Models from there, go to step 3 of "Manually setting a Custom Model" .
