@@ -118,11 +118,11 @@ There are three types of attack animations:
 
 `attack` is the correct generic animation name for when a boss attacks.
 
-#### attack\_melee
+#### attack_melee
 
 `attack_melee` is the correct animation name for attacks done when a Custom Boss attacks an entity using a vanilla Minecraft melee attack. Overrides `attack` . Please note that the animation plays **after** the damage is dealt. This is unfortunately a limitation for now. As such, try to make the animation very fast.
 
-#### attack\_ranged
+#### attack_ranged
 
 `attack_ranged` is the correct animation name for attacks done when a Custom Boss spawns a projectile entity. Overrides `attack`. Please note that the animation plays **after** the projectile is fired. This is unfortunately a limitation for now. As such, try to make the animation very fast.
 
