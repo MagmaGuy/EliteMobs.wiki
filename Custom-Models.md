@@ -5,20 +5,22 @@
     + [For Custom Bosses & NPCs:](#for-custom-bosses---npcs-)
   * [Step 2: Generating the Model Engine data](#step-2--generating-the-model-engine-data)
   * [Step 3: Generating the Resource Pack](#step-3--generating-the-resource-pack)
-  * [Step 4: Cross your fingers & restart](#step-4--cross-your-fingers---restart)
-- [Creating & adapting Custom Models for EliteMobs](#creating---adapting-custom-models-for-elitemobs)
+  * [Step 4: Cross your fingers and restart](#step-4--cross-your-fingers-and-restart)
+- [Creating and adapting Custom Models for EliteMobs](#creating-and-adapting-custom-models-for-elitemobs)
   * [Animations](#animations)
     + [idle](#idle)
     + [walk](#walk)
     + [attack](#attack)
       - [attack](#attack-1)
-      - [attack\_melee](#attack--melee)
-      - [attack\_ranged](#attack--ranged)
+      - [attack_melee](#attack-melee)
+      - [attack_ranged](#attack-ranged)
     + [damaged](#damaged)
+    + [death](#death)
     + [powers](#powers)
 - [Importing through the imports folder](#importing-through-the-imports-folder)
 
 <small><i><a href='http://ecotrust-canada.github.io/markdown-toc/'>Table of contents generated with markdown-toc</a></i></small>
+
 
 
 As of EliteMobs 7.3.12, Custom Models have been added to EliteMobs through Model Engine.
