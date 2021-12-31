@@ -1,24 +1,25 @@
-*   [Foreword](#foreword)
-*   [Minimum requirements](#minimum-requirements)
-*   [Manually setting a Custom Model](#manually-setting-a-custom-model)
-    *   [Step 1. Setting the EliteMobs config](#step-1-setting-the-elitemobs-config)
-    *   [Step 2. Generating the Model Engine data](#step-2-generating-the-model-engine-data)
-    *   [Step 3. Generating the Resource Pack](#step-3-generating-the-resource-pack)
-    *   [Step 4. Cross your fingers and restart](#step-4-cross-your-fingers-and-restart)
-*   [Creating and adapting Custom Models for EliteMobs](#creating-and-adapting-custom-models-for-elitemobs)
-    *   [Animations](#animations)
-        *   [idle](#idle)
-        *   [walk](#walk)
-        *   [attack](#attack)
-            *   [attack](#attack-1)
-            *   [attack\_melee](#attack-melee)
-            *   [attack\_ranged](#attack-ranged)
-        *   [damaged](#damaged)
-        *   [death](#death)
-        *   [powers](#powers)
-*   [Importing through the imports folder](#importing-through-the-imports-folder)
+- [Foreword](#foreword)
+- [Minimum requirements](#minimum-requirements)
+- [Manually setting a Custom Model](#manually-setting-a-custom-model)
+  * [Step 1. Setting the EliteMobs config](#step-1-setting-the-elitemobs-config)
+  * [Step 2. Generating the Model Engine data](#step-2-generating-the-model-engine-data)
+  * [Step 3. Generating the Resource Pack](#step-3-generating-the-resource-pack)
+  * [Step 4. Hope it works](#step-4-hope-it-works)
+- [Creating and adapting Custom Models for EliteMobs](#creating-and-adapting-custom-models-for-elitemobs)
+  * [Animations](#animations)
+    + [idle](#idle)
+    + [walk](#walk)
+    + [attack](#attack)
+      - [attack](#attack-1)
+      - [attack\_melee](#attack--melee)
+      - [attack\_ranged](#attack--ranged)
+    + [damaged](#damaged)
+    + [death](#death)
+    + [powers](#powers)
+- [Importing through the imports folder](#importing-through-the-imports-folder)
 
-[_Table of contents generated with markdown-toc_](http://ecotrust-canada.github.io/markdown-toc/)
+<small><i><a href='http://ecotrust-canada.github.io/markdown-toc/'>Table of contents generated with markdown-toc</a></i></small>
+
 
 As of EliteMobs 7.3.12, Custom Models have been added to EliteMobs through Model Engine.
 
@@ -76,9 +77,11 @@ This is possibly the trickiest part if you are looking to make your server manag
     2.  (Optional) If you are modifying the resource packs, you will want to use the `resource-pack-sha1=` option so the server can check if the player's resource pack needs to be updated. To generate this value, upload your resource pack to [http://onlinemd5.com/](http://onlinemd5.com/) and make sure you pick the SHA1 option. You will have to do this every time you update your Resource Pack, or else your users won't get the update.**\***
     3.  (Optional) To force players to use resource packs, use the option `require-resource-pack=true` in server.properties.**\***
 
+**If you modified server.properties you will need to restart!**
+
 **\*** Note: There are a lot of guides online that can help you get this working if these instructions aren't helping you.
 
-## Step 4. Cross your fingers and restart
+## Step 4. Hope it works
 
 Assuming everything was done correctly, you should now be able to see the Custom Model on your boss or NPC. You can spawn them through the commands:
 
