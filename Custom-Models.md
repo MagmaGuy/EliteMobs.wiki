@@ -1,11 +1,10 @@
 - [Foreword](#foreword)
 - [Minimum requirements](#minimum-requirements)
 - [Manually setting a Custom Model](#manually-setting-a-custom-model)
-  * [Step 1: Setting the EliteMobs config](#step-1--setting-the-elitemobs-config)
-    + [For Custom Bosses & NPCs:](#for-custom-bosses---npcs-)
-  * [Step 2: Generating the Model Engine data](#step-2--generating-the-model-engine-data)
-  * [Step 3: Generating the Resource Pack](#step-3--generating-the-resource-pack)
-  * [Step 4: Cross your fingers and restart](#step-4--cross-your-fingers-and-restart)
+  * [Step 1. Setting the EliteMobs config](#step-1-setting-the-elitemobs-config)
+  * [Step 2. Generating the Model Engine data](#step-2-generating-the-model-engine-data)
+  * [Step 3. Generating the Resource Pack](#step-3-generating-the-resource-pack)
+  * [Step 4. Cross your fingers and restart](#step-4-cross-your-fingers-and-restart)
 - [Creating and adapting Custom Models for EliteMobs](#creating-and-adapting-custom-models-for-elitemobs)
   * [Animations](#animations)
     + [idle](#idle)
@@ -20,7 +19,6 @@
 - [Importing through the imports folder](#importing-through-the-imports-folder)
 
 <small><i><a href='http://ecotrust-canada.github.io/markdown-toc/'>Table of contents generated with markdown-toc</a></i></small>
-
 
 
 As of EliteMobs 7.3.12, Custom Models have been added to EliteMobs through Model Engine.
@@ -44,9 +42,7 @@ Note: This guide assumes you already have a valid Custom Model. These come in Bl
 
 EliteMobs is able to use Custom Models for NPCs and Custom Bosses. The process to do this is the same for both, and is as follows:
 
-## Step 1: Setting the EliteMobs config
-
-### For Custom Bosses & NPCs:
+## Step 1. Setting the EliteMobs config
 
 Go to the configuration file of the Custom Boss or NPC you want to modify and add the following line:
 
@@ -62,14 +58,14 @@ customModel: showcase_boss
 
 And that's it for EliteMobs! Now it gets a bit trickier.
 
-## Step 2: Generating the Model Engine data
+## Step 2. Generating the Model Engine data
 
 [_Note: In case of doubt or issues, refer to the Model Engine wiki here._](https://github.com/Ticxo/Model-Engine-Wiki/wiki/Importing-and-Exporting#importing)
 
 1.  Put your Custom Model Blockbench file (`.bbmodel`) into the directory `(yourServer)/plugins/ModelEngine/blueprints` . 
 2.  Run the command `/meg reload` . If everything worked correctly, you should get a message saying `[Model Engine] X models loaded` , where `x` is the amount of models you have registered.
 
-## Step 3: Generating the Resource Pack
+## Step 3. Generating the Resource Pack
 
 This is possibly the trickiest part if you are looking to make your server manage the downloads. **Try checking if the system works when you have the resource pack on your client before looking into distributing it automatically!**
 
@@ -83,7 +79,7 @@ This is possibly the trickiest part if you are looking to make your server manag
 
 **\*** Note: There are a lot of guides online that can help you get this working if these instructions aren't helping you.
 
-## Step 4: Cross your fingers and restart
+## Step 4. Cross your fingers and restart
 
 Assuming everything was done correctly, you should now be able to see the Custom Model on your boss or NPC. You can spawn them through the commands:
 
