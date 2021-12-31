@@ -143,4 +143,4 @@ As an example, to add an animation to the zombie necronomicon power, the animati
 
 # Importing through the imports folder
 
-Upon importing a dungeon packager zipped folder that contains Custom Models, the Custom Models get automatically moved to `(yourServer)/plugins/ModelEngine/blueprints` and Model Engine automatically reloads to generate the relevant resource pack and Model Engine files. To complete the installation of the Custom Models from there, go to step 3 of "Manually setting a Custom Model" .
+Upon importing a dungeon packager zipped folder that contains Custom Models, the Custom Models get automatically moved to `(yourServer)/plugins/ModelEngine/blueprints` and Model Engine automatically reloads to generate the relevant resource pack and Model Engine files. To complete the installation of the Custom Models from there, [go to step 3 of "Manually setting a Custom Model"](https://github.com/MagmaGuy/EliteMobs/wiki/Custom-Models#step-3-generating-the-resource-pack) .
