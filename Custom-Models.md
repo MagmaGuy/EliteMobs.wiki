@@ -81,7 +81,7 @@ This is possibly the trickiest part if you are looking to make your server manag
 
 **\*** Note: There are a lot of guides online that can help you get this working if these instructions aren't helping you.
 
-## Step 4: Cross your fingers & restart
+## Step 4: Cross your fingers and restart
 
 Assuming everything was done correctly, you should now be able to see the Custom Model on your boss or NPC. You can spawn them through the commands:
 
@@ -90,7 +90,7 @@ Assuming everything was done correctly, you should now be able to see the Custom
 
 You can then remove them through the command `/em remove`.
 
-# Creating & adapting Custom Models for EliteMobs
+# Creating and adapting Custom Models for EliteMobs
 
 EliteMobs is able to use any model considered valid by Model Engine, which means there isn't much that can't be done with it.
 
@@ -118,17 +118,22 @@ There are three types of attack animations:
 
 `attack` is the correct generic animation name for when a boss attacks.
 
-#### attack\_melee
+#### attack_melee
 
 `attack_melee` is the correct animation name for attacks done when a Custom Boss attacks an entity using a vanilla Minecraft melee attack. Overrides `attack` . Please note that the animation plays **after** the damage is dealt. This is unfortunately a limitation for now. As such, try to make the animation very fast.
 
-#### attack\_ranged
+#### attack_ranged
 
 `attack_ranged` is the correct animation name for attacks done when a Custom Boss spawns a projectile entity. Overrides `attack`. Please note that the animation plays **after** the projectile is fired. This is unfortunately a limitation for now. As such, try to make the animation very fast.
 
 ### damaged
 
 `damaged` is the correct animation name for the hurt animation that a Custom Boss plays when damaged.
+
+
+### death
+
+`death` is the correct animation name for death animation.  EliteMobs does not modify the default idle animation system Model Engine uses.
 
 ### powers
 
