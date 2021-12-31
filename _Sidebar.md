@@ -8,6 +8,7 @@
     *   [Adventurer's Guild World](https://github.com/MagmaGuy/EliteMobs/wiki/%5BGuide%5D-Adventurer's-Guild-World)
     *   [Dungeon Packager](https://github.com/MagmaGuy/EliteMobs/wiki/%5BGuide%5D-Dungeon-Packager)
     *   [Creating custom bosses](https://github.com/MagmaGuy/EliteMobs/wiki/%5BGuide%5D-Creating-Custom-Bosses)
+    *   [Custom Models](https://github.com/MagmaGuy/EliteMobs/wiki/Custom-Models#step-4-hope-it-works)
     *   [Creating custom loot](https://github.com/MagmaGuy/EliteMobs/wiki/%5BGuide%5D-Creating-custom-loot)
     *   [Creating world bosses](https://github.com/MagmaGuy/EliteMobs/wiki/%5BGuide%5D-Creating-World-Bosses)
     *   [Creating boss phases](https://github.com/MagmaGuy/EliteMobs/wiki/%5BGuide%5D-Creating-Boss-Phases)
