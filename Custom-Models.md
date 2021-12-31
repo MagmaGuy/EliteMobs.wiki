@@ -86,7 +86,7 @@ This is possibly the trickiest part if you are looking to make your server manag
 Assuming everything was done correctly, you should now be able to see the Custom Model on your boss or NPC. You can spawn them through the commands:
 
 *   Custom Boss: `/em spawncustom filename.yml`
-*   NPC: `/em spawncustom filename.yml`
+*   NPC: `/em spawnnpc filename.yml`
 
 You can then remove them through the command `/em remove`.
 
