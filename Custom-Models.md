@@ -166,6 +166,6 @@ The SHA1 code in the `server.properties` file is used to let clients know if the
 
 **Keep in mind that this updates your server.properties file with the correct SHA1 code for the zipped resource pack in the `exports` folder.** If you delete it or modify the zipped file after running the command it will not work.
 
-### Step 3. Make the file publicly available
+#### Step 3. Make the file publicly available
 
 Host the file at a location of your choice. Some people use Google Drive or Dropbox for this. It is better to host this file yourself, if you have the ability to do so. Some plugins out there might also help you host it directly from your Minecraft server. If you find a plugin like that that works, let MagmaGuy know on Discord and this post will be updated with that info.
