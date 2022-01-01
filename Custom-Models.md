@@ -20,10 +20,9 @@
   * [Step 1. Normal import](#step-1-normal-import)
   * [Step 2. Generating the Resource Pack](#step-2-generating-the-resource-pack)
     + [Step 2.5. Updating the SHA1](#step-25-updating-the-sha1)
-      - [Step 3. Make the file publicly available](#step-3-make-the-file-publicly-available)
+  * [Step 3. Make the file publicly available](#step-3-make-the-file-publicly-available)
 
 <small><i><a href='http://ecotrust-canada.github.io/markdown-toc/'>Table of contents generated with markdown-toc</a></i></small>
-
 
 
 As of EliteMobs 7.3.12, Custom Models have been added to EliteMobs through Model Engine.
@@ -173,6 +172,6 @@ The SHA1 code in the `server.properties` file is used to let clients know if the
 
 **Keep in mind that this updates your server.properties file with the correct SHA1 code for the zipped resource pack in the `exports` folder.** If you delete it or modify the zipped file after running the command it will not work.
 
-#### Step 3. Make the file publicly available
+## Step 3. Make the file publicly available
 
 Host the file at a location of your choice. Some people use Google Drive or Dropbox for this. It is better to host this file yourself, if you have the ability to do so. Some plugins out there might also help you host it directly from your Minecraft server. If you find a plugin like that that works, let MagmaGuy know on Discord and this post will be updated with that info.
