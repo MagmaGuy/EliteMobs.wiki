@@ -146,4 +146,26 @@ As an example, to add an animation to the zombie necronomicon power, the animati
 
 # Importing through the imports folder
 
-Upon importing a dungeon packager zipped folder that contains Custom Models, the Custom Models get automatically moved to `(yourServer)/plugins/ModelEngine/blueprints` and Model Engine automatically reloads to generate the relevant resource pack and Model Engine files. To complete the installation of the Custom Models from there, [go to step 3 of "Manually setting a Custom Model"](https://github.com/MagmaGuy/EliteMobs/wiki/Custom-Models#step-3-generating-the-resource-pack) .
+## Step 1. Normal import
+
+Upon importing a dungeon packager zipped folder that contains Custom Models, the Custom Models get automatically moved to `(yourServer)/plugins/ModelEngine/blueprints` and Model Engine automatically reloads to generate the relevant resource pack and Model Engine files. 
+
+## Step 2. Generating the Resource Pack
+
+If you are online when you reload EliteMobs in order to import files, EliteMobs will automatically post a message in chat which you can click to generate the EliteMobs resource pack. Alternatively, you can run the command `/em generateresourcepack` in order to generate it.
+
+Running this command copies all the resource pack files to the EliteMobs `exports` folder in a non-destructive way. This means that if you unzip a resource pack into the exports folder using the resource pack name `elitemobs_resource_pack` for your resource pack folder EliteMobs will not delete any of the files in there unless a file with the same name is obtained from ModelEngine (except for pack.meta and pack.png). This way you are able to update your resource pack without losing the models you've previously put into it.
+
+Finally, EliteMobs zips the resource pack in the `exports` folder, and this file is ready for distribution
+
+After this is done, EliteMobs also suggests updating the SHA1 code for your resource pack.
+
+### Step 2.5. Updating the SHA1
+
+The SHA1 code in the `server.properties` file is used to let clients know if their resource pack is outdated, and makes them update it if necessary. This code can be generated through EliteMobs by clicking on the option on chat which appears after step 2, or by running the command `/em updateresourcepack`
+
+**Keep in mind that this updates your server.properties file with the correct SHA1 code for the zipped resource pack in the `exports` folder.** If you delete it or modify the zipped file after running the command it will not work.
+
+### Step 3. Make the file publicly available
+
+Host the file at a location of your choice. Some people use Google Drive or Dropbox for this. It is better to host this file yourself, if you have the ability to do so. Some plugins out there might also help you host it directly from your Minecraft server. If you find a plugin like that that works, let MagmaGuy know on Discord and this post will be updated with that info.
