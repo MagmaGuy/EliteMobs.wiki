@@ -11,14 +11,19 @@
     + [walk](#walk)
     + [attack](#attack)
       - [attack](#attack-1)
-      - [attack\_melee](#attack--melee)
-      - [attack\_ranged](#attack--ranged)
+      - [attack_melee](#attack-melee)
+      - [attack_ranged](#attack-ranged)
     + [damaged](#damaged)
     + [death](#death)
     + [powers](#powers)
-- [Importing through the imports folder](#importing-through-the-imports-folder)
+- [Importing Custom Models from dungeons](#importing-custom-models-from-dungeons)
+  * [Step 1. Normal import](#step-1-normal-import)
+  * [Step 2. Generating the Resource Pack](#step-2-generating-the-resource-pack)
+    + [Step 2.5. Updating the SHA1](#step-25-updating-the-sha1)
+      - [Step 3. Make the file publicly available](#step-3-make-the-file-publicly-available)
 
 <small><i><a href='http://ecotrust-canada.github.io/markdown-toc/'>Table of contents generated with markdown-toc</a></i></small>
+
 
 
 As of EliteMobs 7.3.12, Custom Models have been added to EliteMobs through Model Engine.
@@ -66,6 +71,8 @@ And that's it for EliteMobs! Now it gets a bit trickier.
 2.  Run the command `/meg reload` . If everything worked correctly, you should get a message saying `[Model Engine] X models loaded` , where `x` is the amount of models you have registered.
 
 ## Step 3. Generating the Resource Pack
+
+[**Note: there is now an alternative, simpler way to do this step on this link.**](https://github.com/MagmaGuy/EliteMobs/wiki/Custom-Models#step-2-generating-the-resource-pack) However, it is a little bit less flexible than what is listed here.
 
 This is possibly the trickiest part if you are looking to make your server manage the downloads. **Try checking if the system works when you have the resource pack on your client before looking into distributing it automatically!**
 
@@ -144,7 +151,7 @@ In order to assign an animation to a power, the animation must be named the same
 
 As an example, to add an animation to the zombie necronomicon power, the animation should be called `zombie_necronomicon.yml` . It will start playing as soon as the power is triggered, and end when the animation ends if it is not set to loop or when the power is done.
 
-# Importing through the imports folder
+# Importing Custom Models from dungeons
 
 ## Step 1. Normal import
 
