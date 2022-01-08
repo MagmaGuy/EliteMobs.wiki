@@ -18,6 +18,7 @@
     *   [Creating custom quests](https://github.com/MagmaGuy/EliteMobs/wiki/Custom-Quests)
     *   [Creating custom NPCs](https://github.com/MagmaGuy/EliteMobs/wiki/%5BGuide%5D-Creating-Custom-NPCs)
     *   [Creating Treasure Chests](https://github.com/MagmaGuy/EliteMobs/wiki/%5BGuide%5D-Creating-Treasure-Chests)
+    *   [Creating Wormholes](https://github.com/MagmaGuy/EliteMobs/wiki/Creating-Wormholes)
     *   [Item Upgrade System](https://github.com/MagmaGuy/EliteMobs/wiki/%5BGuide%5D-Item-Upgrade-System)
     *   [FAQ](https://github.com/MagmaGuy/EliteMobs/wiki/%5BGuide%5D-FAQ)
     *   [Permissions and commands](https://github.com/MagmaGuy/EliteMobs/wiki/%5BGuide%5D-Permissions-and-commands)
