@@ -34,30 +34,30 @@ location2: em_primis,1288.5,-39,451.5,180,-1
 
 #### isEnabled
 
-`isEnabled` sets whether the wormhole is enabled.
+`isEnabled: true` sets whether the wormhole is enabled.
 
 #### location1
 
-`location1` sets the first location of the wormhole with the standard configuration file fomat `worldName,x,y,z,pitch,yaw` .
+`location1: worldName,x,y,z,pitch,yaw` sets the first location of the wormhole with the standard configuration file fomat `worldName,x,y,z,pitch,yaw` .
 
 #### location2
 
-`location2` sets the second location of the wormhole, same way \`location1\` works.
+`location2: worldName,x,y,z,pitch,yaw` sets the second location of the wormhole, same way \`location1\` works.
 
 ### Optional config fields
 
 #### type
 
-`type` sets the visual effect type of the portal. Current valid values are: `NONE`, `CUBE`, `CRYSTAL`. Defaults to `CUBE`
+`type: CRYSTAL` sets the visual effect type of the portal. Current valid values are: `NONE`, `CUBE`, `CRYSTAL`. Defaults to `CUBE`
 
 #### blindPlayer
 
-`blindPlayer` sets whether the player will get a temporarily blindness effect to smooth the teleport transition. Defaults to `false`.
+`blindPlayer: true` sets whether the player will get a temporarily blindness effect to smooth the teleport transition. Defaults to `false`.
 
 #### permission
 
-`permission` sets the permission required to use the portal. No default value.
+`permission: your.permission` sets the permission required to use the portal. No default value.
 
 #### coinCost
 
-`coinCost` sets the cost of using the portal. No default value.
+`coinCost: 10` sets the cost of using the portal. No default value.
