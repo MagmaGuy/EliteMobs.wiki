@@ -61,3 +61,15 @@ location2: em_primis,1288.5,-39,451.5,180,-1
 #### coinCost
 
 `coinCost: 10` sets the cost of using the portal. No default value.
+
+#### particleColor
+
+`particleColor: 0x800080` sets the color of the particles of the portal. Uses hexadecimal color codes, with the format `0x` followed by the hexcode. [You can preview hex codes here](https://www.w3schools.com/colors/colors_hexadecimal.asp), just remove the `#`.
+
+#### location1Text
+
+`location1Text: "&cMy text here"` sets the text to be displayed above the wormhole at location 1. Accepts the traditional Minecraft color codes for coloring.
+
+#### location2Text
+
+`location2Text: "&2My text here` sets the text to be displayed above the wormhole at location 2. Same as `location1Text`.
