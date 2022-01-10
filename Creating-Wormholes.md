@@ -12,7 +12,7 @@ Wormholes can do the following:
 *   Play a sound when players go through them
 *   Temporarily blind players while going through them to smooth the transition
 *   Push players out to avoid getting caught in a teleport loop
-*   Lock players out of teleporation for 3 seconds to avoid getting caught in a teleport loop
+*   Lock players out of teleporation for 5 seconds to avoid getting caught in a teleport loop
 *   Play elaborate visual effects
 *   Require permissions to use the wormhole
 *   Require the use of currency to use the wormhole
