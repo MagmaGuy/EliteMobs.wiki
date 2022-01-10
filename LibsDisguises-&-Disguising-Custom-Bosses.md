@@ -1,4 +1,5 @@
 # What's LibsDisguises?
+
 LibsDisguises is a plugin that allows servers to disguise any entity as any other type of entity. As an example, you can disguise players as sheep, or disguise sheep as players.
 
 There is a [free](https://www.spigotmc.org/resources/libs-disguises-free.81/) and a [premium](https://www.spigotmc.org/resources/libs-disguises.32453/) version to LibsDisguises. LibsDisguises was created and is maintained by other developers, so please don't ask for support for it in EliteMobs support sections.
@@ -15,6 +16,20 @@ As an example, if you want to disguise a boss as my player's skin, the configura
 
 ```yml
 disguise: player:magmaguy
+```
+
+# How can I disguise an entity as a player skin, but not necessarily a player?
+
+This is the most flexible way of disguising an entity as a player, as it allows admins to use online skins or even create their own to disguise a boss. It is also a little bit more complex to do.
+
+For the sake of simplicity, the examples listed here assume you are going to use a skin available online. Libsdisguises provides different ways of deserializing skins, including one where you put your own custom skin in their folder. Check their documentation if you don't wish to use a skin already available online.
+
+### 1\. Setting the disguise
+
+For the disguise, you will want to do something like this:
+
+```yaml
+disguise: custom:your_unique_skin_name
 ```
 
 # How can I disguise a custom boss as another type of entity?
@@ -36,6 +51,7 @@ disguise: SHEEP
 To disguise a custom boss (or a regional boss) as a custom LibsDisguises entity, you need to create the LibsDisguises disguise first.
 
 Once that's done, the correct syntax is:
+
 ```yml
 disguise: custom:you_custom_disguise_name
 ```
