@@ -72,4 +72,4 @@ location2: em_primis,1288.5,-39,451.5,180,-1
 
 #### location2Text
 
-`location2Text: "&2My text here` sets the text to be displayed above the wormhole at location 2. Same as `location1Text`.
+`location2Text: "&2My text here"` sets the text to be displayed above the wormhole at location 2. Same as `location1Text`.
