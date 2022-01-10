@@ -337,6 +337,7 @@ Unique loot accepts the following special values:
 - `minecraft:type=ITEM_TYPE:amount=AMOUNT:chance=CHANCE` - Drops vanilla Minecraft items. [Valid types can be seen here](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Material.html). Amount sets the amount of items to drop. Chance sets the chance to drop, where `1`is 100% and `0.5` is 50%.
 - `SCRAP:level=x-y:amount=x-y:ignorePlayerLevel=x:chance:x` - Drops EliteMobs scrap. `level=x-y` sets the level range to be randomized. `amount=x-y` sets the range of amounts to be randomized. `ignorePlayerLevel=x` sets whether or not the player level will be ignored, defaults to not ignored. If ignored, players will be able to obtain loot they would otherwise be too low level for.
 - `UPGRADE_ITEM:level=x-y:amount=x-y:ignorePlayerLevel=x:chance:x` - Drops EliteMobs upgrade items. Same format as for `SCRAP`.
+- `itemFilename.yml:chanceToDrop:your.permission` - Sets a permission which the player must have in order to be able to roll for this loot.
 
 
 Example:
@@ -346,6 +347,7 @@ Example:
 - minecraft:type=DIAMOND:amount=1:chance=0.9
 - SCRAP:level=5-10:amount=10-20:ignorePlayerLevel=false:chance=0.5
 - UPGRADE_ITEM:level=5-10:amount=1-2:ignorePlayerLevel=false:chance=0.1
+- magmaguys_toothpick.yml:0.5:elitemobs.*
 ```
 
 
