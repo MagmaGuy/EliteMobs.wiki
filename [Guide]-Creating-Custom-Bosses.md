@@ -249,7 +249,13 @@ The main goal of this command is not to broadcast messages, but to allow admins 
 
 ## customModel
 
-`customMode` Allows you to use Custom Models to disguise your custom boss as any Custom Model. [More info here.](https://github.com/MagmaGuy/EliteMobs/wiki/Custom-Models)
+`customModel` Allows you to use Custom Models to disguise your custom boss as any Custom Model. [More info here.](https://github.com/MagmaGuy/EliteMobs/wiki/Custom-Models)
+
+Example:
+
+```yml
+customModel: your_model
+```
 
 ## frozen
 `frozen`Lets you set whether the boss can move or not. Frozen bosses can still attack players, just not move. 
