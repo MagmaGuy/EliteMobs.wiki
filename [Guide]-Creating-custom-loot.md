@@ -189,6 +189,10 @@ In the case of our `test_item.yml` example, a level 1 Elite Zombie would drop it
 
 Instruction are not provided here on how to create data packs. There are hundreds of guides on how to do that online. Please don't ask support rooms about it, we're not good at making data packs.
 
+## permission
+
+`permission: your.permission` allows you to set a permission which the player will be required to have in order to drop the item. This will not work correctly if you are not using the Soulbind enchantment.
+
 # Simplified item creation
 
 All fields are not mandatory when creating items. If an item has no `dropWeight` defined, it defaults to `dynamic`. If an item has no `scalability` defined, it defaults to `scalable`. If an item has no `itemType` defined, it defaults to `custom`. This means that, by default, if these fields are not present, EliteMobs uses the recommended settings for combat items. This also means that our `test_item.yml` item can be simplified to be the following:
