@@ -316,7 +316,7 @@ These commands are meant to be run when interacting with menus or interactable t
 
 Stops showing messages on admin login.
 
-- `/em setup minidungeon <minidungeonName> 
+- `/em setup minidungeon <minidungeonName> `
 
 Installs a Minidungeon
 
