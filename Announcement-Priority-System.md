@@ -2,7 +2,7 @@ The Announcement Priority System manages how important EliteMobs messages are. T
 
 # Short-form cheat sheet:
 
-*   Level 0: Silent
+*   Level 0: Silent / Local to players that fought the boss
 *   Level 1: Chat Messages (if it has spawn messages)
 *   Level 2: Tracking (if it has a location message)
 *   Level 3: [Discord announcements (if it has spawn messages and DiscordSRV is installed & configured correctly)](https://github.com/MagmaGuy/EliteMobs/wiki/DiscordSRV---Discord-broadcasts)
