@@ -36,6 +36,10 @@ Using weighted probabilities means you can keep adding events without having to 
 
 Finally, there is one important thing to mention and that's event queuing. Certain events, like the Dead Moon, require specific conditions to start. If this event is queued, nothing will happen until the conditions are met. It can happen that the conditions are met a few seconds later, or a few hours later, and this will result in moments where seemingly no events are happening, while in others they seem to be happening back to back. **If you aren't seeing an event happening, instead of just trying to increase the weight, make sure you see what the conditions for it to start are!**
 
+### customSpawn
+
+`customSpawn: String` Sets the custom spawn that the boss will do. This is the most important setting for timed events, as it may set where and when the boss will spawn. The value should be valid [custom spawn](https://github.com/MagmaGuy/EliteMobs/wiki/Creating-Custom-Spawns) configuration file.
+
 ### **localCooldown**
 
 `localCooldown: DOUBLE` Sets the amount of time, in minutes, before the next time this event can start again. This starts counting when the event actually starts.
@@ -55,6 +59,10 @@ Finally, there is one important thing to mention and that's event queuing. Certa
 ### endEventWithBossDeath
 
 `endEventWithBossDeath: BOOLEAN` Sets whether events should end with boss deaths or should go for the full `eventDuration`. This is true by default. If you want to set it to false, you will have to set a valid `eventDuration` so the event can end.
+
+### eventEndTime
+
+`eventEndTime: INTEGER` Sets the in-game time at which the event will end.
 
 ## Shared Event Properties
 
@@ -100,3 +108,7 @@ As you can see, not only is this the most important setting for the Custom Event
 ### eventEndCommands
 
 `eventEndCommands : STRING LIST` Sets the list of commands that will run when the event ends.
+
+### announcementPriority
+
+`announcementPriority: INTEGER` Sets the [announcement priority](https://github.com/MagmaGuy/EliteMobs/wiki/Announcement-Priority-System) of the event.
