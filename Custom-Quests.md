@@ -58,7 +58,7 @@ Not all configuration fields are mandatory when creating quests, but the followi
 Custom Objectives are constructed using the following format:
 
 1.  `- KILL_CUSTOM`, `- FETCH_ITEM` or `- DIALOG`: Used to set the type of objective this represents. `KILL_CUSTOM` indicates the quest involves killing a specific Custom Boss, `FETCH_ITEM` indicates that the quest involves getting a specific Custom Item and `DIALOG` indicates that the quest involves talking to an NPC.
-2.  `filename=your_filename_here.yml` : Used to set the file name of the Custom Boss or the Custom Item that the player has to kill / obtain.
+2.  `filename=your_filename_here.yml` : Used to set the file name of the Custom Boss, the Custom Item that the player has to kill / obtain or the NPC they have to talk to.
 3.  `amount=x` : Used to set the amount of Custom Bosses that must be killed or items that must be obtained.
 4. `dialog=x` : Used to set the dialog of the NPC the player talks to.
 6. `name=x`: Used to set the name of the quest objective, be it an NPC or a custom item. For visual purposes only.
