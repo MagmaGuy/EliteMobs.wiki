@@ -20,6 +20,10 @@ The following is the full list of PAPI placeholders for EliteMobs.
 
 `%elitemobs_player_shortened_guild_rank%` Displays the shortened version of the prestige and active guild ranks, specifically for chat or other locations where rank names can't take up too much space (scoreboards). By default, uses a fleur de lis and a star unicode to represent the prestige level and active guild rank respectively, and uses roman numerals for the numbers. This is 100% configurable in the AdventurersGuild.yml configuration file.
 
+`%elitemobs_player_kills%` Displays the amount of Elite kills a player has.
+
+`%elitemobs_player_deaths%` Displays the amount of times a player has died to an elite.
+
 # How to use
 
 1) ***EliteMobs does not require using the PAPI eCloud.*** It just works as long as EliteMobs is on your server. You can skip this step.
