@@ -1,3 +1,31 @@
+- [What are Custom Events?](#what-are-custom-events-)
+- [I don't know what a BOOLEAN/DOUBLE/STRING/STRING LIST are](#i-don-t-know-what-a-boolean-double-string-string-list-are)
+  * [Action Events](#action-events)
+    + [chance](#chance)
+    + [breakableMaterials](#breakablematerials)
+  * [Timed Events](#timed-events)
+    + [customSpawn](#customspawn)
+    + [**localCooldown**](#--localcooldown--)
+    + [globalCooldown](#globalcooldown)
+    + [weight](#weight)
+    + [eventDuration](#eventduration)
+    + [endEventWithBossDeath](#endeventwithbossdeath)
+    + [eventEndTime](#eventendtime)
+    + [minimumPlayerCount](#minimumplayercount)
+  * [Shared Event Properties](#shared-event-properties)
+    + [isEnabled](#isenabled)
+    + [eventType](#eventtype)
+    + [bossFileNames](#bossfilenames)
+    + [announcementPriority](#announcementpriority)
+    + [startMessage](#startmessage)
+    + [endMessage](#endmessage)
+    + [eventStartCommands](#eventstartcommands)
+    + [eventEndCommands](#eventendcommands)
+    + [announcementPriority](#announcementpriority-1)
+
+<small><i><a href='http://ecotrust-canada.github.io/markdown-toc/'>Table of contents generated with markdown-toc</a></i></small>
+
+
 This guide is for EliteMobs 7.3.4 and later
 
 # What are Custom Events?
