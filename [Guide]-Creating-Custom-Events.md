@@ -64,6 +64,10 @@ Finally, there is one important thing to mention and that's event queuing. Certa
 
 `eventEndTime: INTEGER` Sets the in-game time at which the event will end.
 
+### minimumPlayerCount
+
+`minimumPlayerCount: INTEGER` Sets the minimum amount of online players for this event to trigger.
+
 ## Shared Event Properties
 
 The following config fields can be applied to every event type, unless otherwise stated.
