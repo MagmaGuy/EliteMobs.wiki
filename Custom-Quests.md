@@ -1,22 +1,25 @@
-# Table of contents
-
 - [Creating Custom Quests](#creating-custom-quests)
 - [Example Quest](#example-quest)
-  - [Mandatory configuration fields](#mandatory-configuration-fields)
-    - [`isEnabled`](#isenabled)
-    - [`customObjectives`](#customobjectives)
-    - [`customRewards`](#customrewards)
-    - [`name`](#name)
-    - [`questLore`](#questlore)
-  - [Optional configuration fields](#optional-configuration-fields)
-    - [`questAcceptPermission`](#questacceptpermission)
-    - [`questLockoutPermission`](#questlockoutpermission)
-    - [`questLockoutMinutes`](#questlockoutminutes)
-    - [`temporaryPermissions`](#temporarypermissions)
-    - [`questAcceptDialog`](#questacceptdialog)
-    - [`questCompleteDialog`](#questcompletedialog)
-    - [`questCompleteCommands`](#questcompletecommands)
-    - [`turnInNPC`](#turninnpc)
+  * [Mandatory configuration fields](#mandatory-configuration-fields)
+    + [`isEnabled`](#-isenabled-)
+    + [`customObjectives`](#-customobjectives-)
+    + [`customRewards`](#-customrewards-)
+    + [`name`](#-name-)
+    + [`questLore`](#-questlore-)
+  * [Optional configuration fields](#optional-configuration-fields)
+    + [`questAcceptPermission`](#-questacceptpermission-)
+    + [`questLockoutPermission`](#-questlockoutpermission-)
+    + [`questLockoutMinutes`](#-questlockoutminutes-)
+    + [`temporaryPermissions`](#-temporarypermissions-)
+    + [`questAcceptDialog`](#-questacceptdialog-)
+    + [`questCompleteDialog`](#-questcompletedialog-)
+    + [`questCompleteCommands`](#-questcompletecommands-)
+    + [`turnInNPC`](#-turninnpc-)
+    + [`questLevel`](#-questlevel-)
+    + [`trackable`](#-trackable-)
+
+<small><i><a href='http://ecotrust-canada.github.io/markdown-toc/'>Table of contents generated with markdown-toc</a></i></small>
+
 
 # Creating Custom Quests
 
