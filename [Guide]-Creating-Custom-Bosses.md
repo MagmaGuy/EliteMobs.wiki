@@ -450,6 +450,7 @@ Sets a range of 30 blocks where if a player gets within that distance near the b
 - `$name` for the name of the Elite Mob
 - `$chance=x$` for the chance of the command running
 - `$players` for the players that killed the elite mob
+- `$locationX`, `$locationY` and `$locationZ` for the x, y and z coordinates of the location where the boss died
 
 ***Please note that this probably doesn't work the way you assume it does!*** The `$players` placeholder will make the command run multiple times and each time it will replace the placeholder with the name of a player who damaged the Elite Mob. As an example:
 
