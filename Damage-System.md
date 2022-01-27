@@ -20,7 +20,7 @@ The damage formula for Custom Bosses is:
 
 This can be one of two things:
 
-1.  The value in mobproperties for the entity type of the boss. 
+1.  The value in mobproperties for the entity type of the boss.
 2.  Since this can be hard to keep in mind to while designing dungeons and other content, Custom Bosses can have the normalizedCombat field, which applies a standard 5 damage, which has the best scaling for EliteMobs progression. In a later update, normalized combat will be enabled by default for all regional bosses.
 
 ## custom boss damage multiplier
@@ -51,7 +51,7 @@ The health formula for Custom Bosses is:
 
 This can be one of two things:
 
-1.  The value in mobproperties for the entity type of the boss. 
+1.  The value in mobproperties for the entity type of the boss.
 2.  Since this can be hard to keep in mind to while designing dungeons and other content, Custom Bosses can have the normalizedCombat field, which applies a standard 7 health, which has the best scaling for EliteMobs progression. In a later update, normalized combat will be enabled by default for all regional bosses.
 
 ## level
@@ -84,8 +84,8 @@ The following is presented in the correct format for the Custom Boss file.
 
 1.  EliteMobs has 7 hits as the amount of hits that a player with a weapon of the same level as a boss takes to kill it, assuming no modifiers.
     1.  This means that a 2.0 multiplier means players will have to hit the boss 2 x 7 = 14 times. 0.5 means 7 / 2 = 3.5 .
-2.  The baseline normalizedCombat damage, assuming the player's armor is the same level as the boss, is 2.5 damage or 1.5 hearts of damage per hit.
-    1.  This means that a 2.0 multiplier means that players will lose 3 hearts per hit, and a 0.5 multiplier will make players lose 0.75 hearts per hit. 
+2.  The baseline normalizedCombat damage, assuming the player's armor is the same level as the boss, is 2.5 damage or 1.25 hearts of damage per hit.
+    1.  This means that a 2.0 multiplier means that players will lose 3 hearts per hit, and a 0.5 multiplier will make players lose 0.75 hearts per hit.
 
 **Keep in mind that players tend to prioritize weapons, and often end up with much worse armor than weapons. Unless you design very specific types of arenas with range combat, you probably don't want to deal a lot of damage per hit.** Playtest your content!
 
