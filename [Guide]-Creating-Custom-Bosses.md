@@ -192,6 +192,28 @@ Example:
 damageMultiplier: 1.5
 ```
 
+## damageModifiers
+
+`damageModifiers` modifies the damage the Custom Boss takes from players. This allows you to set specific weapons that bosses are weak or resistant against.
+
+Example:
+
+```yml
+damageModifiers:
+- material:DIAMOND_SWORD,multiplier:0.8
+- material:TRIDENT,multiplier:2.0
+```
+
+In this example, bosses will only take 80% damage from diamond swords (or 20% less), but will take 200% damage from tridents (or 2x more).
+
+## normalizedCombat
+
+`normalizedCombat` modifies the boss' damage and max health to follow the settings in MobCombatSettings.yml for the normalized entity. This is useful for creating dungeons, as you no longer have to consider the base damage of each entity type when balancing for combat.
+
+Example:
+```yml
+normalizedCombat: INTEGER
+```
 
 ## helmet/chestplate/leggings/boots/mainhand/offhand
 
@@ -367,6 +389,15 @@ dropsEliteMobsLoot: true
 Example:
 ```yml
 dropsVanillaLoot: true
+```
+
+## dropsRandomLoot
+
+`dropsRandomLoot` sets whether the Custom Boss will drop procedurally generated loot from EliteMobs.
+
+Example:
+```yml
+dropsRandomLoot: true
 ```
 
 ## trails
