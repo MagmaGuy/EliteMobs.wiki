@@ -23,6 +23,7 @@
     *   [FAQ](https://github.com/MagmaGuy/EliteMobs/wiki/%5BGuide%5D-FAQ)
     *   [Permissions and commands](https://github.com/MagmaGuy/EliteMobs/wiki/%5BGuide%5D-Permissions-and-commands)
     *   [Dungeons](https://github.com/MagmaGuy/EliteMobs/wiki/Dungeons)
+    *   [How damage works](https://github.com/MagmaGuy/EliteMobs/wiki/Damage-System)
 *   Custom Enchantments
     *   [Critical Strikes](https://github.com/MagmaGuy/EliteMobs/wiki/%5BCustom-Enchantments%5D-Critical-Strikes)
     *   [Drilling](https://github.com/MagmaGuy/EliteMobs/wiki/%5BCustom-Enchantments%5D-Drilling)
