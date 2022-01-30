@@ -2,6 +2,10 @@ This is a comprehensive breakdown of how the health / damage scales in EliteMobs
 
 It's focused on Custom Bosses, but normal Elites scale in the same way.
 
+# Before you start!
+
+You don't need to read all of this if you just want to do quick tweaks. Skip to the "Using this data for dungeons" section to see very simplified quick maths and a series of premade recommended settings!
+
 # Scaling (in general)
 
 In EliteMobs, by default, bosses get 7 max health deal 1 more damage per level.
@@ -94,6 +98,7 @@ The following is presented in the correct format for the Custom Boss file.
 With the scaling of normalizedCombat, you can apply a very minimalistic configuration:
 
 ```yaml
+normalizedCombat: true
 healthMultiplier: 1.0
 damageMultiplier: 1.0
 ```
@@ -105,6 +110,7 @@ damageMultiplier: 1.0
 Trash packs are numerous but not very dangerous:
 
 ```yaml
+normalizedCombat: true
 healthMultiplier: 0.75
 damageMultiplier: 0.5
 ```
@@ -114,6 +120,7 @@ damageMultiplier: 0.5
 Reinforcements should die very easily, but pose a danger damage-wise (these values recommended for 4+ melee entities, actual use may vary):
 
 ```yaml
+normalizedCombat: true
 healthMultiplier: 0.25
 damageMultiplier: 0.8
 ```
@@ -123,6 +130,7 @@ damageMultiplier: 0.8
 Minibosses should hold their ground, and pose a mechanic challenge to players. It should be a test of skill that lasts for a little while, but not something extremely deadly:
 
 ```yaml
+normalizedCombat: true
 healthMultiplier: 2.0 - 3.0
 damageMultiplier: 2.0
 ```
@@ -132,6 +140,7 @@ damageMultiplier: 2.0
 Bosses are a real challenge, the conclusion of a buildup in a dungeon and a real test of skill with everything on the line. Encounters should be long and death should be a present threat.
 
 ```yaml
+normalizedCombat: true
 healthMultiplier: TBD
 damageMultiplier: TBD
 ```
@@ -141,6 +150,7 @@ damageMultiplier: TBD
 World bosses are dangerous, but most of all they have a lot of health and summon a lot of reinforcements  / have a lot of area of effect attacks. These are meant to be fought by large groups of players over the longest amount of time an elite encounter should last. They aren't very deadly, but have a lot of mechanics that can overwhelm underprepared players.
 
 ```yaml
+normalizedCombat: true
 healthMultiplier: TBD
 damageMultiplier: TBD
 ```
