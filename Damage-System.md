@@ -55,7 +55,7 @@ The health formula for Custom Bosses is:
 
 This can be one of two things:
 
-1.  The value in mobproperties for the entity type of the boss.
+1.  The default maximum health of the vanilla Minecraft entity.
 2.  Since this can be hard to keep in mind to while designing dungeons and other content, Custom Bosses can have the normalizedCombat field, which applies a standard 7 health, which has the best scaling for EliteMobs progression. In a later update, normalized combat will be enabled by default for all regional bosses.
 
 ## level
