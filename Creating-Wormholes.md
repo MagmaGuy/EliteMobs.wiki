@@ -44,11 +44,13 @@ location2: em_primis,1288.5,-39,451.5,180,-1
 
 `location2: worldName,x,y,z,pitch,yaw` sets the second location of the wormhole, same way \`location1\` works.
 
+**Note:** Locations have a special value which allows them to use the name of a dungeon as set in the dungeonpackages, which will automatically set the destination as the teleport point of dungeon if it is installed. It will display a message warning players if the content is not installed.
+
 ### Optional config fields
 
 #### type
 
-`type: CRYSTAL` sets the visual effect type of the portal. Current valid values are: `NONE`, `CUBE`, `CRYSTAL`. Defaults to `CUBE`
+`type: CRYSTAL` sets the visual effect type of the portal. Current valid values are: `NONE`, `CUBE`, `CRYSTAL`, `ICOSAHEDRON`. Defaults to `CUBE`
 
 #### blindPlayer
 
@@ -73,3 +75,7 @@ location2: em_primis,1288.5,-39,451.5,180,-1
 #### location2Text
 
 `location2Text: "&2My text here"` sets the text to be displayed above the wormhole at location 2. Same as `location1Text`.
+
+#### sizeMultiplie:
+
+`sizeMultiplier: 1.0` sets the multiplier for the portal's size. This can increase or decrease the size of the portal, but it is not recommended that you try to make them smaller, as they  become hard to access.
