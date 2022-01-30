@@ -8,7 +8,7 @@ You don't need to read all of this if you just want to do quick tweaks. Skip to 
 
 # Scaling (in general)
 
-In EliteMobs, by default, bosses get 7 max health deal 1 more damage per level.
+In EliteMobs, by default, bosses get 7 max health and deal 1 more damage per level.
 
 Player weapons deal 7 more damage per level, and armor reduces 0.25 damage per level (but there are 4 armor slots that contribute to the total, which amounts to 1). Finally, players gain maximum health as they unlock the prestige ranks.
 
