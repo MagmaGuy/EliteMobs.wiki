@@ -48,9 +48,9 @@ location2: em_primis,1288.5,-39,451.5,180,-1
 
 ### Optional config fields
 
-#### type
+#### style
 
-`type: CRYSTAL` sets the visual effect type of the portal. Current valid values are: `NONE`, `CUBE`, `CRYSTAL`, `ICOSAHEDRON`. Defaults to `CUBE`
+`style: CRYSTAL` sets the visual effect style of the portal. Current valid values are: `NONE`, `CUBE`, `CRYSTAL`, `ICOSAHEDRON`. Defaults to `CUBE`
 
 #### blindPlayer
 
