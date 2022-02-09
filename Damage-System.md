@@ -141,8 +141,8 @@ Bosses are a real challenge, the conclusion of a buildup in a dungeon and a real
 
 ```yaml
 normalizedCombat: true
-healthMultiplier: TBD
-damageMultiplier: TBD
+healthMultiplier: 4.0-6.0
+damageMultiplier: 2.0
 ```
 
 ## Creating World Bosses
