@@ -151,6 +151,6 @@ World bosses are dangerous, but most of all they have a lot of health and summon
 
 ```yaml
 normalizedCombat: true
-healthMultiplier: TBD
-damageMultiplier: TBD
+healthMultiplier: 30.0
+damageMultiplier: 1.5
 ```
