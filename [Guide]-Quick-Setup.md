@@ -62,6 +62,21 @@ Run the command `/em reload` after setting a dungeon up to make sure all of the 
 
 ## Bosses aren't spawning
 
+### But it was here earlier!
+
+Regional bosses have a respawn time. You can check when the boss is scheduled to respawn by going to its configuration file and copying the numbers after the `:` in the spawn locations section. 
+
+Example: 
+
+```yml
+spawnLocations:
+- em_primis,1100.5,22.5,526.5,0.0,0.0:1643259941451
+```
+
+In this case the numbers you're looking for are `1643259941451`. You can use [this](https://www.unixtimestamp.com/index.php) website to convert that to a specific date. You can delete the numbers to force the boss to respawn, make sure you do `/em reload` after deleting them.
+
+### It was never there!
+
 Check the following things:
 
 - See if there are any errors on console, especially after you install the dungeon or after an `/em reload`. The errors should tell you what's wrong.
@@ -69,6 +84,7 @@ Check the following things:
 - Check the difficulty of your world, mobs can't spawn in peaceful difficulty
 - Check WorldGuard flags, see if mob spawning is set to allow
 - Check if you installed the dungeon content over the spawn area, that is protected by default
+- Very, very rarely, the issue might have to do with the day your server thinks it is. Make sure your server machine's date is correct, otherwise the respawn mechanic might cause some issues.
 
 ## Something's messed up and I just can't fix it
 
