@@ -70,6 +70,12 @@ Check the following things:
 - Check WorldGuard flags, see if mob spawning is set to allow
 - Check if you installed the dungeon content over the spawn area, that is protected by default
 
+## Something's messed up and I just can't fix it
+
+This usually happens after trying and failing to correctly modify files in a way that EliteMobs could not self-repair. If you are stuck and can't figure out how to repair it from the console messages on startup / dungeon installation, the best thing to do is a clean installation of EliteMobs. 
+
+Back up your `~/plugins/EliteMobs/data` folder to keep player data, then delete the `~/plugins/EliteMobs/` folder. Start your server up, shut it down, restore the contents of your backed up data folder **while the server is offline** and then start it up again. You can now resume installing EliteMobs content.
+
 # Recommended plugins
 
 - [WorldEdit](https://dev.bukkit.org/projects/worldedit): Used to install schematic-based minidungeons.
