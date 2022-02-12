@@ -1,3 +1,5 @@
+<details><summary>Index</summary>
+
 - [Setup video](#setup-video-)
 - [First boot](#first-boot)
 - [Permissions](#permissions)
@@ -15,6 +17,8 @@
 
 <small><i><a href='http://ecotrust-canada.github.io/markdown-toc/'>Table of contents generated with markdown-toc</a></i></small>
 
+
+</details>
 
 
 ***
