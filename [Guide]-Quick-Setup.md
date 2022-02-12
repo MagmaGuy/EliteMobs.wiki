@@ -1,4 +1,4 @@
-<details><summary>_**Index**_</summary>
+<details><summary>Index</summary>
 
 - [Setup video](#setup-video-)
 - [First boot](#first-boot)
