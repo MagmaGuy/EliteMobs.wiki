@@ -1,8 +1,9 @@
+- [Setup video](#setup-video-)
 - [First boot](#first-boot)
 - [Permissions](#permissions)
 - [Adventurer's Guild Hub world & Lairs / Minidungeons](#adventurer-s-guild-hub-world---lairs---minidungeons)
-- [Updating dungeon content](#updating-dungeon-content)
 - [Recommended plugins](#recommended-plugins)
+- [Updating dungeon content](#updating-dungeon-content)
 - [Frequently Asked Questions (FAQ)](#frequently-asked-questions--faq-)
   * [EliteMobs says WorldGuard / WorldEdit is not installed when it is](#elitemobs-says-worldguard---worldedit-is-not-installed-when-it-is)
   * [The world-based minidungeon is just flat terrain](#the-world-based-minidungeon-is-just-flat-terrain)
@@ -15,9 +16,10 @@
 <small><i><a href='http://ecotrust-canada.github.io/markdown-toc/'>Table of contents generated with markdown-toc</a></i></small>
 
 
+
 ***
 
-<p align="center">Setup video:</p>
+# Setup video
 
 <div align="center"><a href="https://youtu.be/boRg2X4qhw4"><img src="https://i.ytimg.com/vi/boRg2X4qhw4/hqdefault.jpg?sqp=-oaymwEcCPYBEIoBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLBKCzqqxUu0AB95hcrBAg0VwzJ5XA" alt="video thumbnail"></a></div>
 
