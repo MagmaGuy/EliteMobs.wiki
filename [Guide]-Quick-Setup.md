@@ -19,7 +19,7 @@ This change requires a restart to actually work.</details>
 
 As of EliteMobs 7.2.23, all recommended permissions are already setup by default. You can see more about permissions [here](https://github.com/MagmaGuy/EliteMobs/wiki/%5BGuide%5D-Permissions-and-commands).
 
-## Adventurer's Guild Hub world & Lairs / Minidungeons
+# Adventurer's Guild Hub world & Lairs / Minidungeons
 
 As of EliteMobs 7.2.35, there is now an `imports` folder in the EliteMobs directory. The installation process for the Adventurer's Guild World, Lairs and Minidungeons is the same:
 
@@ -29,13 +29,46 @@ As of EliteMobs 7.2.35, there is now an `imports` folder in the EliteMobs direct
 
 3) Restart or do `/em reload`. After a few seconds, when you do `/em setup` the indicators for the features you downloaded should be yellow.
 
-**IMPORTANT: [WORLDGUARD](https://dev.bukkit.org/projects/worldguard) AND [WORLDEDIT](https://dev.bukkit.org/projects/worldedit) ARE MANDATORY IF YOU WANT TO INSTALL SOME OF THE CONTENT IN ELITEMOBS!**
+**IMPORTANT: [WORLDGUARD](https://dev.bukkit.org/projects/worldguard) AND [WORLDEDIT](https://dev.bukkit.org/projects/worldedit) (or FastAsyncWorldEdit) ARE MANDATORY IF YOU WANT TO INSTALL SOME OF THE CONTENT IN ELITEMOBS!**
 
 4) Click on the yellow glass in the `/em setup` menu to install features! For schematic-based minidungeons, a green message will appear in chat which you can click to install the minidungeon where you are standing.
+
+5) ***If your dungeon files have Custom Models***, you can optionally follow the installation steps listed [here](https://github.com/MagmaGuy/EliteMobs/wiki/Custom-Models#importing-custom-models-from-dungeons) to install them.
 
 That's it! **You can find teleports to the installed dungeons & adventurers guild in /em, in the Teleports page!**
 
 [More info on the Adventurer's Guild here!](https://github.com/MagmaGuy/EliteMobs/wiki/%5BGuide%5D-Adventurer's-Guild-World)
+
+# Updating dungeon content
+
+To update dungeon content, simply repeat the installation steps above. **You do ***not*** have to delete any files**, EliteMobs handles that when you import the update.
+
+- For world-based dungeons, no further setup is required
+- For schematic-base dungeons, go to your anchor location (the place where the target blocks appeared when installing the content the first time) and you can select the option to install only the bosses during the setup process if the schematic has not changed for the update.
+
+# Frequently Asked Questions (FAQ)
+
+## EliteMobs says WorldGuard / WorldEdit is not installed when it is
+
+This 100% means you are using the wrong version of WorldGuard / WorldEdit on your server. [You can get the right version from the section below.](https://github.com/MagmaGuy/EliteMobs/wiki/%5BGuide%5D-Quick-Setup/_edit#recommended-plugins)
+
+## The world-based minidungeon is just flat terrain
+
+95% of the time this means you did not follow the setup instructions. If you unzipped any files or loaded any worlds using other plugins, reinstall the content following the steps listed above. You do not need any other plugins to load the worlds correctly.
+
+## NPC chat looks weird / wormholes aren't working / other weird behavior after installing
+
+Run the command `/em reload` after setting a dungeon up to make sure all of the values get fully initialized. A restart is even better, but should not be necessary.
+
+## Bosses aren't spawning
+
+Check the following things:
+
+- See if there are any errors on console, especially after you install the dungeon or after an `/em reload`. The errors should tell you what's wrong.
+- Check if your region is protected by some other plugin that would prevent mob spawning
+- Check the difficulty of your world, mobs can't spawn in peaceful difficulty
+- Check WorldGuard flags, see if mob spawning is set to allow
+- Check if you installed the dungeon content over the spawn area, that is protected by default
 
 # Recommended plugins
 
