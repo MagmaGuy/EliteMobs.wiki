@@ -1,3 +1,22 @@
+- [First boot](#first-boot)
+- [Permissions](#permissions)
+- [Adventurer's Guild Hub world & Lairs / Minidungeons](#adventurer-s-guild-hub-world---lairs---minidungeons)
+- [Updating dungeon content](#updating-dungeon-content)
+- [Recommended plugins](#recommended-plugins)
+- [Frequently Asked Questions (FAQ)](#frequently-asked-questions--faq-)
+  * [EliteMobs says WorldGuard / WorldEdit is not installed when it is](#elitemobs-says-worldguard---worldedit-is-not-installed-when-it-is)
+  * [The world-based minidungeon is just flat terrain](#the-world-based-minidungeon-is-just-flat-terrain)
+  * [NPC chat looks weird / wormholes aren't working / other weird behavior after installing](#npc-chat-looks-weird---wormholes-aren-t-working---other-weird-behavior-after-installing)
+  * [Bosses aren't spawning](#bosses-aren-t-spawning)
+    + [But it was here earlier!](#but-it-was-here-earlier-)
+    + [It was never there!](#it-was-never-there-)
+  * [Something's messed up and I just can't fix it](#something-s-messed-up-and-i-just-can-t-fix-it)
+
+<small><i><a href='http://ecotrust-canada.github.io/markdown-toc/'>Table of contents generated with markdown-toc</a></i></small>
+
+
+***
+
 <p align="center">Setup video:</p>
 
 <div align="center"><a href="https://youtu.be/boRg2X4qhw4"><img src="https://i.ytimg.com/vi/boRg2X4qhw4/hqdefault.jpg?sqp=-oaymwEcCPYBEIoBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLBKCzqqxUu0AB95hcrBAg0VwzJ5XA" alt="video thumbnail"></a></div>
@@ -39,6 +58,15 @@ That's it! **You can find teleports to the installed dungeons & adventurers guil
 
 [More info on the Adventurer's Guild here!](https://github.com/MagmaGuy/EliteMobs/wiki/%5BGuide%5D-Adventurer's-Guild-World)
 
+# Recommended plugins
+
+- [WorldEdit](https://dev.bukkit.org/projects/worldedit): Used to install schematic-based minidungeons.
+- [WorldGuard](https://dev.bukkit.org/projects/worldguard): Used to setup and protect areas. [EliteMobs flags list](https://github.com/MagmaGuy/EliteMobs/wiki/%5BThird-party-support%5D-Worldguard-flags).
+- [WorldGuardExtraFlags](https://www.spigotmc.org/resources/worldguard-extra-flags.4823/): Used for the anti-fly flag, useful to have.
+- [PlaceHolderAPI (PAPI)](https://www.spigotmc.org/resources/placeholderapi.6245/): Used to displaying EliteMobs info on other plugins, like for chat. [More info](https://github.com/MagmaGuy/EliteMobs/wiki/%5BPlaceholderAPI%5D-EliteMobs-placeholders).
+- [LibsDisguises](https://www.spigotmc.org/resources/libs-disguises-free.81/): Used to disguise Custom Bosses as anything else. [More info](https://github.com/MagmaGuy/EliteMobs/wiki/LibsDisguises-&-Disguising-Custom-Bosses).
+- [DiscordSRV](https://www.spigotmc.org/resources/discordsrv.18494/): Used to link EliteMobs announcements to Discord chat. [More info](https://github.com/MagmaGuy/EliteMobs/wiki/DiscordSRV---Discord-broadcasts)
+
 # Updating dungeon content
 
 To update dungeon content, simply repeat the installation steps above. **You do ***not*** have to delete any files**, EliteMobs handles that when you import the update.
@@ -50,19 +78,32 @@ To update dungeon content, simply repeat the installation steps above. **You do 
 
 ## EliteMobs says WorldGuard / WorldEdit is not installed when it is
 
+<details><summary>Answer</summary>
+
 This 100% means you are using the wrong version of WorldGuard / WorldEdit on your server. [You can get the right version from the section below.](https://github.com/MagmaGuy/EliteMobs/wiki/%5BGuide%5D-Quick-Setup/_edit#recommended-plugins)
+
+</details>
 
 ## The world-based minidungeon is just flat terrain
 
+<details><summary>Answer</summary>
+
 95% of the time this means you did not follow the setup instructions. If you unzipped any files or loaded any worlds using other plugins, reinstall the content following the steps listed above. You do not need any other plugins to load the worlds correctly.
+
+</details>
 
 ## NPC chat looks weird / wormholes aren't working / other weird behavior after installing
 
+<details><summary>Answer</summary>
+
 Run the command `/em reload` after setting a dungeon up to make sure all of the values get fully initialized. A restart is even better, but should not be necessary.
+</details>
 
 ## Bosses aren't spawning
 
 ### But it was here earlier!
+
+<details><summary>Answer</summary
 
 Regional bosses have a respawn time. You can check when the boss is scheduled to respawn by going to its configuration file and copying the numbers after the `:` in the spawn locations section. 
 
@@ -75,10 +116,15 @@ spawnLocations:
 
 In this case the numbers you're looking for are `1643259941451`. You can use [this](https://www.unixtimestamp.com/index.php) website to convert that to a specific date. You can delete the numbers to force the boss to respawn, make sure you do `/em reload` after deleting them.
 
+</details>
+
 ### It was never there!
+
+<details><summary>Answer</summary>
 
 Check the following things:
 
+- Did you or someone else kill the boss, or did it escape via the timeout feature? The boss may be respawning. Check the cooldowns, info about that is in the section above.
 - See if there are any errors on console, especially after you install the dungeon or after an `/em reload`. The errors should tell you what's wrong.
 - Check if your region is protected by some other plugin that would prevent mob spawning
 - Check the difficulty of your world, mobs can't spawn in peaceful difficulty
@@ -86,17 +132,15 @@ Check the following things:
 - Check if you installed the dungeon content over the spawn area, that is protected by default
 - Very, very rarely, the issue might have to do with the day your server thinks it is. Make sure your server machine's date is correct, otherwise the respawn mechanic might cause some issues.
 
+</details>
+
+
 ## Something's messed up and I just can't fix it
+
+<details><summary>Answer</summary>
 
 This usually happens after trying and failing to correctly modify files in a way that EliteMobs could not self-repair. If you are stuck and can't figure out how to repair it from the console messages on startup / dungeon installation, the best thing to do is a clean installation of EliteMobs. 
 
 Back up your `~/plugins/EliteMobs/data` folder to keep player data, then delete the `~/plugins/EliteMobs/` folder. Start your server up, shut it down, restore the contents of your backed up data folder **while the server is offline** and then start it up again. You can now resume installing EliteMobs content.
 
-# Recommended plugins
-
-- [WorldEdit](https://dev.bukkit.org/projects/worldedit): Used to install schematic-based minidungeons.
-- [WorldGuard](https://dev.bukkit.org/projects/worldguard): Used to setup and protect areas. [EliteMobs flags list](https://github.com/MagmaGuy/EliteMobs/wiki/%5BThird-party-support%5D-Worldguard-flags).
-- [WorldGuardExtraFlags](https://www.spigotmc.org/resources/worldguard-extra-flags.4823/): Used for the anti-fly flag, useful to have.
-- [PlaceHolderAPI (PAPI)](https://www.spigotmc.org/resources/placeholderapi.6245/): Used to displaying EliteMobs info on other plugins, like for chat. [More info](https://github.com/MagmaGuy/EliteMobs/wiki/%5BPlaceholderAPI%5D-EliteMobs-placeholders).
-- [LibsDisguises](https://www.spigotmc.org/resources/libs-disguises-free.81/): Used to disguise Custom Bosses as anything else. [More info](https://github.com/MagmaGuy/EliteMobs/wiki/LibsDisguises-&-Disguising-Custom-Bosses).
-- [DiscordSRV](https://www.spigotmc.org/resources/discordsrv.18494/): Used to link EliteMobs announcements to Discord chat. [More info](https://github.com/MagmaGuy/EliteMobs/wiki/DiscordSRV---Discord-broadcasts)
+</details>
