@@ -175,10 +175,10 @@ Credits: 69OzCanOfBepis, MagmaGuy
 </details>
 
 <details>
-<summary>[Level 70] [Free] [Minidungeon] <a href="https://magmaguy.itch.io/elitemobs-the-north-pole">The North Pole</a></summary>
+<summary>[Level 55-60] [Free] [Minidungeon] <a href="https://magmaguy.itch.io/elitemobs-the-north-pole">The North Pole</a></summary>
 <pre>
 EliteMobs Info:
-Recommended Level[s]: 70
+Recommended Level[s]: 55-60
 Bosses: 47 Regional [8 Unique + Reinforcements + Phases + Treasure]
 Unique Items: 7
 Difficulty: Medium
