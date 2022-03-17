@@ -86,7 +86,7 @@ To update dungeon content, simply repeat the installation steps above. **You do 
 
 <details><summary>Answer</summary>
 
-This 100% means you are using the wrong version of WorldGuard / WorldEdit on your server. [You can get the right version from the section below.](https://github.com/MagmaGuy/EliteMobs/wiki/%5BGuide%5D-Quick-Setup/_edit#recommended-plugins)
+This 100% means you are using the wrong version of WorldGuard / WorldEdit on your server. [You can get the right version from the section above.](https://github.com/MagmaGuy/EliteMobs/wiki/%5BGuide%5D-Quick-Setup/_edit#recommended-plugins)
 
 </details>
 
