@@ -19,4 +19,4 @@ Like all enchantments, it can be disabled in the enchantments folder (soulbind.y
 
 Admins can remove Soulbind from items using `/em unbind`.
 
-Ways to for players to remove them from items will be added for the EliteMobs 7.3 update.
+Players can remove soulbind from an item by using an Unbind Scroll. By default this is dropped by the Binder of Worlds, but you can configure other bosses to drop it if you want.
