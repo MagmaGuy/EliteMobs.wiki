@@ -35,6 +35,7 @@ Here's a short explanation of what the powers do:
 * **InvulnerabilityFallDamage**: Makes the elite immune to fall damage
 * **InvulnerabilityFire**: Makes the elite immune to fire damage of any kind
 * **InvulnerabilityKnockback**: Drastically reduces the amount of knockback the elite takes when hit
+* **ShieldWall**: Spawns a wall of shields in 3 cardinal directions around the boss. These shields have their own health which scales with boss level and go away if enough damage is dealt.
 
 # Offensive powers
 
@@ -51,7 +52,9 @@ Here's a short explanation of what the powers do:
 * **AttackVaccuum**: Pulls the elite's target towards it (the opposite of knockback)
 * **AttackWeakness**: Adds the weakness potion effect to players attacked by the entity
 * **AttackWeb**: Spawns a web block at the player's location
-* **AttackWither**: Adds the wither effect to the elite's attacks
+* **AttackWither**: Adds the wither effect to the elite's attacks~
+* **AttackFireworks**: Fires fireworks when the boss attacks. The fireworks have arrows.
+* **ArrowRain**: Makes arrows rain.
 
 # Miscellaneous powers
 
@@ -61,6 +64,7 @@ Here's a short explanation of what the powers do:
 * **MoonWalk**: Adds the jump boost potion effect to the elite
 * **MovementSpeed**: Adds the speed boost potion effect to the elite
 * **Taunt**: Makes the entity say various taunts during combat
+* **GroundPound**: Makes the boss jump high then knock everyone back on landing
 
 # Major powers
 
@@ -80,6 +84,18 @@ Here's a short explanation of what the powers do:
 
 * **Tracking fireball**: fires a slow fireball at nearby players that will follow them. If hit, the fireball will track and hit the boss instead.
 
+## Ender Dragon
+* **EnderDragonDiscorFireballs**: Spawns fireballs that rotate around the boss before they fire off
+* **EnderDragonEmpoweredLightning**: Fires lightning all around the boss with huge destruction capability if explosions are enabled. Explosion damage regenerates after 2 minutes.
+* **EnderDragonShockwave**: Blasts everyone and even terrain away from the boss.
+* **EnderDragonTornado**: Fires a tornado in a random direction, blasting players away and destroying the terrain
+* **EnderDragonAimedFireball**: Fires a fireball at players below
+* **EnderDragonArrowBombardment**: Drops arrows in a straight line
+* **EnderDragonEnderFireballBombardment**: Drops ender fireballs in a line
+* **EnderDragonEndermiteBobmarment**: Drops elite endermite reinforcements in a line
+* **EnderDragonFireballBombardment**: Drops fireballs in a lina
+* **EnderDragonPotionBombardment**: Drops potions in a line
+
 # Boss Powers
 
 * **BulletHell**: Teleports the boss to the air and makes it shoot tracking arrows to all nearby players. Use of shields is recommended to beat it.
@@ -93,3 +109,13 @@ Here's a short explanation of what the powers do:
 * **SummonEmbers**: Summons the embers custom boss
 * **SummonRaug**: Summons the raug custom boss
 * **SummonTheReturned**: Summons the returned custom boss
+* **BonusCoins**: Drops bonus coins
+* **ChannelHealing**: Makes the boss channel healing to the nearest boss when they're below max health
+* **DeathSlice**: Creates a pizza-shaped damage area on the floor that damages players who stand in the particles
+* **Firestorm**: Creates a series of fire pillars randomly around the boss
+* **FireworksBarrage**: Fires lots of fireworks when the boss gets damaged. This is just visual.
+* **FrostCone**: Fires snowballs in a cone, freezing players who get hit
+* **LightningBolts**: Fires lightning bolts in a line
+* **PhotonRay**: Fires a ray towards players that bounces on walls
+* **PlasmaBlaster**: Fires green particle projectiles at players
+* **ThunderStorm**: Fires lightning randomly around the boss
