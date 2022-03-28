@@ -56,7 +56,7 @@ The health formula for Custom Bosses is:
 This can be one of two things:
 
 1.  The default maximum health of the vanilla Minecraft entity.
-2.  Since this can be hard to keep in mind to while designing dungeons and other content, Custom Bosses can have the normalizedCombat field, which applies a standard 7 health, which has the best scaling for EliteMobs progression. In a later update, normalized combat will be enabled by default for all regional bosses.
+2.  Since this can be hard to keep in mind to while designing dungeons and other content, Custom Bosses can have the normalizedCombat field, which applies a standard 7 health, which has the best scaling for EliteMobs progression. Normalized combat is enabled by default for all regional bosses.
 
 ## level
 
@@ -71,7 +71,7 @@ This is the multiplier in the Custom Boss file. Defaults to 1.
 The damage formula that players hit Custom Bosses with has too many small variables like critical strikes and cooldowns to explain in-depth here. A simplified version looks like this:
 
 ```
-Level of the weapon * 7
+damage = Level of the weapon
 ```
 
 This is what the damage should roughly look like in an ideal average setting.
