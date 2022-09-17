@@ -16,11 +16,11 @@
         * [amplifier](#amplifier)
         * [duration](#duration)
       - [Example](#example)
-    + [Cooldowns](#cooldowns)
-      - [local_cooldown](#local-cooldown)
-      - [global_cooldown](#global-cooldown)
-      - [Example](#example-1)
-    + [Multiple actions](#multiple-actions)
+  * [Cooldowns](#cooldowns)
+    + [local_cooldown](#local-cooldown)
+    + [global_cooldown](#global-cooldown)
+    + [Example](#example-1)
+  * [Multiple actions](#multiple-actions)
 - [Adding multiple EliteScripts](#adding-multiple-elitescripts)
 
 <small><i><a href='http://ecotrust-canada.github.io/markdown-toc/'>Table of contents generated with markdown-toc</a></i></small>
@@ -207,7 +207,7 @@ eliteScript:
       message: "I see you!"
 ```
 
-#### Cooldowns
+### Cooldowns
 
 Cooldowns set the amount of time that must pass before the boss is eligible to do a both the same script or any other power*.
 
@@ -215,7 +215,7 @@ Cooldowns set the amount of time that must pass before the boss is eligible to d
 
 Cooldowns have two values:
 
-##### local_cooldown
+#### local_cooldown
 
 `local_cooldown` sets the time, in ticks, before the same script can happen again. Example:
 
@@ -223,7 +223,7 @@ Cooldowns have two values:
 local_cooldown: 60
 ```
 
-##### global_cooldown
+#### global_cooldown
 
 `global_cooldown` sets the time, in ticks, before any other script or power can happen again[1]. Example:
 
@@ -233,7 +233,7 @@ global_cooldown: 20
 
 [1] some of the older powers are currently unaffected by this, it is a work in progress.
 
-##### Example
+#### Example
 
 Finally, let's make our previous message example only trigger every 3 seconds, and stop other powers from firing for 1 second:
 
@@ -255,7 +255,7 @@ eliteScript:
 
 And that's all you need to create an Elite Script! But what if you want multiple actions?
 
-#### Multiple actions
+### Multiple actions
 
 Sometimes you may want to do several actions all at once when an event happens, like sending multiple messages or doing different actions sequentially. This is easily done! Let's add a potion effect action to our example:
 
