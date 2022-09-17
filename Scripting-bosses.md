@@ -1,3 +1,25 @@
+- [EliteMobs Scripting system](#elitemobs-scripting-system)
+  * [Adding an EliteScript](#adding-an-elitescript)
+    + [Events](#events)
+    + [Conditions](#conditions)
+    + [Actions](#actions)
+      - [Shared attributes](#shared-attributes)
+        * [target](#target)
+        * [wait](#wait)
+        * [range](#range)
+      - [Action types](#action-types)
+        * [TELEPORT](#teleport)
+          + [location](#location)
+        * [MESSAGE](#message)
+          + [message](#message)
+        * [POTION_EFFECT](#potion-effect)
+          + [potionEffectType](#potioneffecttype)
+          + [amplifier](#amplifier)
+          + [duration](#duration)
+
+<small><i><a href='http://ecotrust-canada.github.io/markdown-toc/'>Table of contents generated with markdown-toc</a></i></small>
+
+
 # EliteMobs Scripting system
 
 The following page covers how to script Custom Bosses. This is an advanced feature and requires some in-depth knowledge of EliteMobs.
