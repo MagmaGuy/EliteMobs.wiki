@@ -3,23 +3,14 @@
   * [Conditions](#conditions)
   * [Actions](#actions)
     + [Shared attributes](#shared-attributes)
-      - [target](#target)
-      - [wait](#wait)
-      - [range](#range)
     + [Action types](#action-types)
       - [TELEPORT](#teleport)
-        * [location](#location)
       - [MESSAGE](#message)
-        * [message](#message)
       - [POTION_EFFECT](#potion-effect)
-        * [potionEffectType](#potioneffecttype)
-        * [amplifier](#amplifier)
-        * [duration](#duration)
-      - [Example](#example)
+      - [EFFECT_ZONE](#effect-zone)
+      - [DAMAGE](#damage)
+      - [RUN_SCRIPT](#run-script)
   * [Cooldowns](#cooldowns)
-    + [local_cooldown](#local-cooldown)
-    + [global_cooldown](#global-cooldown)
-    + [Example](#example-1)
   * [Multiple actions](#multiple-actions)
 - [Adding multiple EliteScripts](#adding-multiple-elitescripts)
 
@@ -81,7 +72,20 @@ eliteScript:
 
 ### Conditions
 
-Conditions are currently unimplemented. Coming soon!
+Conditions limit whether the script will run after getting called by the event. Conditions are special because they can also be inserted anywhere in the actions directly, meaning that you can have one set of conditions for the whole script but also individual conditions for specific actions.
+
+#### bossIsAlive
+
+Sets the condition to be whether the boss is alive.
+
+<details> 
+  <summary>Example</summary>
+  
+  ```yml
+  bossIsAlive: false
+  ```
+  Will only run if the boss is dead.
+  </details>
 
 ### Actions
 
@@ -528,6 +532,9 @@ This simply runs the scripts defined in `scripts`. Any action can do this, this 
 
 Following with the earlier example of sending players a message, we can now add the action:
 
+<details> 
+  <summary>Example</summary>
+
 ```yml
 eliteScript:
   BasicMessage:
@@ -539,6 +546,7 @@ eliteScript:
       target: DIRECT_TARGET
       message: "I see you!"
 ```
+</details>
 
 ### Cooldowns
 
@@ -552,17 +560,25 @@ Cooldowns have two values:
 
 `local_cooldown` sets the time, in ticks, before the same script can happen again. Example:
 
+<details> 
+  <summary>Example</summary>
+
 ```yml
 local_cooldown: 60
 ```
+</details>
 
 #### global_cooldown
 
 `global_cooldown` sets the time, in ticks, before any other script or power can happen again[1]. Example:
 
+<details> 
+  <summary>Example</summary>
+  
 ```yml
 global_cooldown: 20
 ```
+</details>
 
 [1] some of the older powers are currently unaffected by this, it is a work in progress.
 
@@ -570,7 +586,8 @@ global_cooldown: 20
 
 Finally, let's make our previous message example only trigger every 3 seconds, and stop other powers from firing for 1 second:
 
-
+<details> 
+  <summary>Example</summary>
 ```yml
 eliteScript:
   BasicMessage:
@@ -585,6 +602,7 @@ eliteScript:
     - local_cooldown: 60
     - global_cooldown: 20
 ```
+</details>
 
 And that's all you need to create an Elite Script! But what if you want multiple actions?
 
@@ -592,6 +610,8 @@ And that's all you need to create an Elite Script! But what if you want multiple
 
 Sometimes you may want to do several actions all at once when an event happens, like sending multiple messages or doing different actions sequentially. This is easily done! Let's add a potion effect action to our example:
 
+<details> 
+  <summary>Example</summary>
 ```yml
 eliteScript:
   BasicMessage:
@@ -612,11 +632,15 @@ eliteScript:
     - local_cooldown: 60
     - global_cooldown: 20
 ```
+</details>
 
 ## Adding multiple EliteScripts
 
 You can have multiple actions on an event, but what if you want multiple scripts on the same boss? This is as simple as creating a new script entry! Let's expand the previous example with a teleport.
 
+<details> 
+  <summary>Example</summary>
+  
 ```yml
 eliteScript:
   BasicMessage:
@@ -647,5 +671,5 @@ eliteScript:
     - local_cooldown: 60
     - global_cooldown: 20
 ```
-
+</details>
 The boss now has two scripts that work independently: BasicMessage and BasicTeleport!
