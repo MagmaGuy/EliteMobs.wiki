@@ -588,6 +588,7 @@ Finally, let's make our previous message example only trigger every 3 seconds, a
 
 <details> 
   <summary>Example</summary>
+
 ```yml
 eliteScript:
   BasicMessage:
@@ -612,6 +613,7 @@ Sometimes you may want to do several actions all at once when an event happens, 
 
 <details> 
   <summary>Example</summary>
+
 ```yml
 eliteScript:
   BasicMessage:
