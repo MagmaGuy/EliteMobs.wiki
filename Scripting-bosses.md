@@ -47,12 +47,12 @@ eliteScript:
   BasicMessage:
 ```
 
-EliteScripts have 4 different keys: `Events`, `Conditions`, `Actions` and `Cooldowns`. `Events` and `Actions` are mandatory.
+EliteScripts have 4 different keys: `Events`, `Conditions`, `Actions` and `Cooldowns`. Only `Actions` are mandatory.
 
 ### Events
 
 EliteScripts are event-based. This means that they are launched when a specific event is triggered. The following are the currently valid events:
-| Event | Details | Player Target |
+| Event | Details | Direct Target |
 |--------------|:-----:|:-----------:|
 | EliteMobDamagedByEliteMobEvent | Elite damaged by another elite | ❌ |
 | EliteMobDamagedByPlayerEvent | Elite damaged by a player | ✅ |
@@ -67,7 +67,7 @@ EliteScripts are event-based. This means that they are launched when a specific 
 
 **Note: "Elite" refers to any aggressive entity spawned by the plugin, no matter if they're a reinforcement, a boss or anything else.**
 
-`Player Target` is used by the Script Action, more on that below.
+`Direct Target` is used by the Script Action, more on that below.
 
 For our example, we are going to send a message when a boss targets a player or enters combat, so we'll want to use `EliteMobTargetPlayerEvent` and `EliteMobEnterCombatEvent`.
 
@@ -99,8 +99,8 @@ The `target` value sets what is being targeted in the event. This is used by all
 - `NEARBY_PLAYERS` - targets players in radius defined by `range`, default is 20.
 - `WORLD_PLAYERS` - targets all players in the same world
 - `ALL_PLAYERS` - targets all online players
-- `PLAYER` - targets the player in the action's event, requires an event with a player target
-- `SELF` - targets the boss in the event
+- `DIRECT_TARGET` - targets the entity in the action's event. In the specific case of the `behavior` field of `EFFECT_ZONE`, targets entities inside the zone, more on that below.
+- `SELF` - targets the boss
 
 ##### wait
 
@@ -203,7 +203,7 @@ eliteScript:
     - EliteMobEnterCombatEvent
     Actions:
     - action: MESSAGE
-      target: PLAYER
+      target: DIRECT_TARGET
       message: "I see you!"
 ```
 
@@ -246,7 +246,7 @@ eliteScript:
     - EliteMobEnterCombatEvent
     Actions:
     - action: MESSAGE
-      target: PLAYER
+      target: DIRECT_TARGET
       message: "I see you!"
     Cooldowns:
     - local_cooldown: 60
@@ -267,7 +267,7 @@ eliteScript:
     - EliteMobEnterCombatEvent
     Actions:
     - action: MESSAGE
-      target: PLAYER
+      target: DIRECT_TARGET
       message: "I see you!"
     - action: POTION_EFFECT
       target: NEARBY_PLAYERS
@@ -292,10 +292,10 @@ eliteScript:
     - EliteMobEnterCombatEvent
     Actions:
     - action: MESSAGE
-      target: PLAYER
+      target: DIRECT_TARGET
       message: "I see you!"
     - action: POTION_EFFECT
-      target: NEARBY_PLAYERS
+      target: DIRECT_TARGET
       range: 40
       potionEffectType: slowness
       amplifier: 0
