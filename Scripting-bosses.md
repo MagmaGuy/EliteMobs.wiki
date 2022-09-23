@@ -480,10 +480,10 @@ Example of a zone:
   height: 3.0
   particles:
     x: 0.1
-	y: 0.1
-	z: 0.1
-	particle: SOUL
-	amount: 1
+    y: 0.1
+    z: 0.1
+    particle: SOUL
+    amount: 1
   behavior:
   - NextScript
 ```
