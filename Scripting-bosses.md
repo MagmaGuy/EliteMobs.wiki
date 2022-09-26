@@ -55,6 +55,7 @@ EliteScripts are event-based. This means that they are launched when a specific 
 | EliteMobSpawnEvent | Elite spawn | ❌ |
 | EliteMobTargetPlayerEvent| Elite target player | ✅ |
 | PlayerDamagedByEliteMobEvent| Elite damage player | ✅ |
+| ElitePhaseSwitchEvent | Boss spawn from phase switch | ❌ |
 
 **Note: "Elite" refers to any aggressive entity spawned by the plugin, no matter if they're a reinforcement, a boss or anything else.**
 
@@ -527,6 +528,26 @@ This simply runs the scripts defined in `scripts`. Any action can do this, this 
   At the core of this power is a `RUN_SCRIPT` action, which calls the script which creates the `EFFECT_ZONE` which handles the warning and debuff phases.
   This way, instead of creating and chaining several `EFFECT_ZONE` actions in order to get the power to work, the same thing can be achieved with just 3 scripts and comparatively next to no scripting. 
   </details>
+
+##### SET_ON_FIRE
+
+Sets a player on fire for the duration.
+
+##### VISUAL_FREEZE
+
+Gives the frozen visual effect to the player & does its associated damage. This should be combined with a repeating script if you don't want the effect to immediately fade.
+
+##### PLACE_BLOCK
+
+Places a block at the target location(s).
+
+##### RUN_COMMAND_AS_PLAYER
+
+Runs a command as a player. Requires the target to be players.
+
+##### RUN_COMMAND_AS_CONSOLE
+
+Runs a command as console.
 
 ###### Full Example
 
