@@ -1,6 +1,8 @@
 - [Adding an EliteScript](#adding-an-elitescript)
   * [Events](#events)
   * [Conditions](#conditions)
+    + [bossIsAlive](#bossisalive)
+    + [locationIsAir](#locationisair)
   * [Actions](#actions)
     + [Shared attributes](#shared-attributes)
     + [Action types](#action-types)
@@ -10,11 +12,20 @@
       - [EFFECT_ZONE](#effect-zone)
       - [DAMAGE](#damage)
       - [RUN_SCRIPT](#run-script)
+      - [SET_ON_FIRE](#set-on-fire)
+      - [VISUAL_FREEZE](#visual-freeze)
+      - [PLACE_BLOCK](#place-block)
+      - [material](#material)
+      - [RUN_COMMAND_AS_PLAYER](#run-command-as-player)
+      - [RUN_COMMAND_AS_CONSOLE](#run-command-as-console)
   * [Cooldowns](#cooldowns)
+    + [local](#local)
+    + [global](#global)
   * [Multiple actions](#multiple-actions)
 - [Adding multiple EliteScripts](#adding-multiple-elitescripts)
 
 <small><i><a href='http://ecotrust-canada.github.io/markdown-toc/'>Table of contents generated with markdown-toc</a></i></small>
+
 
 
 EliteMobs Scripting system
@@ -37,6 +48,8 @@ Now that you have your script start declared, you can add your specific script. 
 eliteScript:
   BasicMessage:
 ```
+
+**Note: A full list of examples and explanations is shown at the bottom of this page!**
 
 EliteScripts have 4 different keys: `Events`, `Conditions`, `Actions` and `Cooldowns`. Only `Actions` are mandatory.
 
@@ -61,16 +74,6 @@ EliteScripts are event-based. This means that they are launched when a specific 
 
 `Direct Target` is used by the Script Action, more on that below.
 
-For our example, we are going to send a message when a boss targets a player or enters combat, so we'll want to use `EliteMobTargetPlayerEvent` and `EliteMobEnterCombatEvent`.
-
-```yml
-eliteScript:
-  BasicMessage:
-    Events:
-    - EliteMobTargetPlayerEvent
-    - EliteMobEnterCombatEvent
-```
-
 ### Conditions
 
 Conditions limit whether the script will run after getting called by the event. Conditions are special because they can also be inserted anywhere in the actions directly, meaning that you can have one set of conditions for the whole script but also individual conditions for specific actions.
@@ -86,7 +89,20 @@ Sets the condition to be whether the boss is alive.
   bossIsAlive: false
   ```
   Will only run if the boss is dead.
-  </details>
+</details>
+  
+#### locationIsAir
+
+Sets the condition to be whether the location of the target is air.
+
+<details> 
+  <summary>Example</summary>
+  
+  ```yml
+  locationIsAir: true
+  ```
+  Will only run if the location is air.
+</details>
 
 ### Actions
 
@@ -99,13 +115,25 @@ Actions always start with the type of action you are going to do. Different acti
 
 ##### target
 
-The `target` value sets what is being targeted in the event. This is used by all actions. The value values are as follow:
+The `target` value sets what is being targeted in the event. **This is used by and is mandatory for (nearly) all actions.** The value values are as follow:
 
 - `NEARBY_PLAYERS` - targets players in radius defined by `range`, default is 20.
 - `WORLD_PLAYERS` - targets all players in the same world
 - `ALL_PLAYERS` - targets all online players
 - `DIRECT_TARGET` - targets the entity in the action's event. In the specific case of the `behavior` field of `EFFECT_ZONE`, targets entities inside the zone, more on that below.
 - `SELF` - targets the boss
+- `LOCATION` - targets a specific location with the format `worldname,x,y,z,pitch,yaw`
+- `LOCATIONS` - targets a list of locations using the same format a `LOCATION`
+
+<details> 
+  <summary>Example</summary>
+  
+  ```yml
+  target: SELF
+  ```
+</details>
+
+**Note:** Only one target field can be defined per action! However, the field can and often times does target multiple entities or locations.
 
 ##### wait
 
@@ -116,10 +144,10 @@ Wait is set in ticks, where 20 ticks should be 1 second assuming the server is r
 <details> 
   <summary>Example</summary>
   
-  ``yml
+  ```yml
   wait: 20
   ```
-  </details>
+</details>
 
 ##### range
 
@@ -131,7 +159,7 @@ The `range` value sets the range of the action. This does different things for d
   ```yml
   range: 20.0
   ```
-  </details>
+</details>
 
 ##### repeatEvery
 
@@ -146,6 +174,8 @@ repeatEvery: 20
 </details>
 
 Will make an action repeat every second.
+
+**Note: Combine this with `times` to make this a finite task!**
 
 ##### times
 
@@ -407,7 +437,7 @@ Sets the entity type to filter in the zone. Valid values:
   filter: PLAYER
   ```
   Will only include players as `DIRECT_TARGET` for the `behavior` scripts.
-  </details>
+</details>
   
   
 ###### track
@@ -420,7 +450,7 @@ Sets whether the region will follow the target or stick to the location it first
   ```yml
   track: false
   ```
-  </details>
+</details>
   
   
 <details> 
@@ -456,7 +486,7 @@ It has the following sub-fields:
 <details> 
   <summary>Example</summary>
   
-```yaml
+```yml
 particles:
   x: 0.1
   y: 0.1
@@ -515,11 +545,11 @@ This means that a multiplier of 1.0 is the same as a normal hit from the boss. 2
   multiplier: 2.0
   ```
   Sets the damage to be twice the amount of base damage the boss would deal to the player.
-  </details>
+</details>
 
 ##### RUN_SCRIPT
 
-This simply runs the scripts defined in `scripts`. Any action can do this, this action only exists as a convenience tool for when you just want to do that.
+This simply runs the scripts defined in `scripts`. Any action can do this, this action only exists as a convenience action for when you just want to do that.
 
 <details> 
   <summary>Advanced configuration hint</summary>
@@ -527,27 +557,129 @@ This simply runs the scripts defined in `scripts`. Any action can do this, this 
   Part of the mechanics for the Frost Palace include a power where the Frost Queen starts setting down frost zones which players can't enter without getting damaged and debuffed.
   At the core of this power is a `RUN_SCRIPT` action, which calls the script which creates the `EFFECT_ZONE` which handles the warning and debuff phases.
   This way, instead of creating and chaining several `EFFECT_ZONE` actions in order to get the power to work, the same thing can be achieved with just 3 scripts and comparatively next to no scripting. 
-  </details>
+</details>
 
 ##### SET_ON_FIRE
 
 Sets a player on fire for the duration.
 
+Requirements:
+- `target`
+- `duration`
+
+<details> 
+  <summary>Example</summary>
+  
+  ```yml
+  - action: SET_ON_FIRE
+    target: DIRECT_TARGET
+    duration: 20
+  ```
+  Sets a player on fire for 1 second.
+</details> 
+
 ##### VISUAL_FREEZE
 
 Gives the frozen visual effect to the player & does its associated damage. This should be combined with a repeating script if you don't want the effect to immediately fade.
 
+Requirements:
+- `target`
+- `duration`
+
+<details> 
+  <summary>Example</summary>
+  
+  ```yml
+  - action: VISUAL_FREEZE
+    target: DIRECT_TARGET
+    duration: 20
+  ```
+  Gives players the freezing visual for 1 second.
+</details> 
+
 ##### PLACE_BLOCK
 
-Places a block at the target location(s).
+Places a block at the target location(s) for the duration.
+
+Requirements:
+- `target`
+- `duration`
+- `material`
+
+##### material
+
+Sets the material to use for the block placement, using the [Spigot API names](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Material.html).
+
+<details> 
+  <summary>Example</summary>
+  
+  ```yml
+  - action: PLACE_BLOCK
+    target: DIRECT_TARGET
+    duration: 20
+	material: LAVA
+  ```
+  Places lava down at the player's location for 1 second.
+</details> 
 
 ##### RUN_COMMAND_AS_PLAYER
 
+**Note: RUN_COMMAND_AS_PLAYER and RUN_COMMAND_AS_CONSOLE use the following placeholders:**
+- $playerName - name of the targetted player
+- $playerX - X location of the player
+- $playerY - Y location of the player
+- $playerZ - Z location of the player
+- $bossName - name of the boss
+- $bossX - x location of the boss
+- $bossY - y location of the boss
+- $bossZ - z location of the boss
+- $bossLevel - level of the boss
+
+Requirements:
+- `target`
+- `command`
+
 Runs a command as a player. Requires the target to be players.
+
+###### command
+
+Sets the command to use.
+
+<details> 
+  <summary>Example</summary>
+  
+  ```yml
+  - action: RUN_COMMAND_AS_PLAYER
+    target: DIRECT_TARGET
+	command: say Hello world!
+  ```
+  Makes the player run the say command with Hello world!, meaning they just say "Hello world!"
+</details> 
 
 ##### RUN_COMMAND_AS_CONSOLE
 
+**Note: there are placeholders available! Check RUN_COMMAND_AS_PLAYER, they're the same**
+
+Requirements:
+- `target`
+- `command`
+
 Runs a command as console.
+
+###### command
+
+Check RUN_COMMAND_AS_PLAYER
+
+<details> 
+  <summary>Example</summary>
+  
+  ```yml
+  - action: RUN_COMMAND_AS_CONSOLE
+    target: DIRECT_TARGET
+	command: broadcast Hello world!
+  ```
+  Makes console broadcast the message "Hello world!"
+</details> 
 
 ###### Full Example
 
@@ -577,54 +709,39 @@ Cooldowns set the amount of time that must pass before the boss is eligible to d
 
 Cooldowns have two values:
 
-#### local_cooldown
+#### local
 
-`local_cooldown` sets the time, in ticks, before the same script can happen again. Example:
+`local` sets the time, in ticks, before the same script can happen again. Example:
 
 <details> 
   <summary>Example</summary>
 
 ```yml
-local_cooldown: 60
+local: 60
 ```
+Sets the power to be able to run again for 3 seconds.
 </details>
 
-#### global_cooldown
+#### global
 
-`global_cooldown` sets the time, in ticks, before any other script or power can happen again[1]. Example:
+`global` sets the time, in ticks, before any other script or power can happen again[1]. Example:
 
 <details> 
   <summary>Example</summary>
   
 ```yml
-global_cooldown: 20
+global: 20
 ```
+Sets all other powers to not be able to start for 1 second. 
 </details>
 
 [1] some of the older powers are currently unaffected by this, it is a work in progress.
 
-#### Example
+**Note: by making the local cooldown longer and the global cooldown shorter, you can guarantee that the boss will alternate between its available powers!** Never make the global cooldown longer, and I recommend leaving at least one second of local cooldown to give other powers a chance to trigger.
 
-Finally, let's make our previous message example only trigger every 3 seconds, and stop other powers from firing for 1 second:
+Additionally, if your power has a specific duration during which it is active, you should use this system to prevent other powers from running simultaneously and potentially ruining your power.
 
-<details> 
-  <summary>Example</summary>
-
-```yml
-eliteScript:
-  BasicMessage:
-    Events:
-    - EliteMobTargetPlayerEvent
-    - EliteMobEnterCombatEvent
-    Actions:
-    - action: MESSAGE
-      target: DIRECT_TARGET
-      message: "I see you!"
-    Cooldowns:
-    - local_cooldown: 60
-    - global_cooldown: 20
-```
-</details>
+----
 
 And that's all you need to create an Elite Script! But what if you want multiple actions?
 
@@ -637,62 +754,85 @@ Sometimes you may want to do several actions all at once when an event happens, 
 
 ```yml
 eliteScript:
-  BasicMessage:
+  MessagePlayers:
     Events:
-    - EliteMobTargetPlayerEvent
-    - EliteMobEnterCombatEvent
+    - EliteMobDamagedEventByPlayerEvent
     Actions:
     - action: MESSAGE
+      target: ALL_PLAYERS
+      message: I am messaging all online players!
+    - action: MESSAGE
       target: DIRECT_TARGET
-      message: "I see you!"
-    - action: POTION_EFFECT
-      target: NEARBY_PLAYERS
-      range: 40
-      potionEffectType: slowness
-      amplifier: 0
-      duration: 120
-    Cooldowns:
-    - local_cooldown: 60
-    - global_cooldown: 20
+	  message: I am messaging the player that hit the boss!
 ```
 </details>
 
 ## Adding multiple EliteScripts
 
-You can have multiple actions on an event, but what if you want multiple scripts on the same boss? This is as simple as creating a new script entry! Let's expand the previous example with a teleport.
+You can have multiple actions on an event, but what if you want multiple scripts on the same boss? This is as simple as creating a new script entry! Let's take a look at a complex power:
 
 <details> 
-  <summary>Example</summary>
+  <summary>Complex power</summary>
   
 ```yml
 eliteScript:
-  BasicMessage:
+  CylinderEffect:
     Events:
-    - EliteMobTargetPlayerEvent
-    - EliteMobEnterCombatEvent
+    - EliteMobDamagedEvent
     Actions:
-    - action: MESSAGE
-      target: DIRECT_TARGET
-      message: "I see you!"
+    - action: RUN_SCRIPT
+      times: 10
+      repeatevery: 20
+      scripts:
+      - Cylinder
+    Cooldowns:
+      local: 600
+      global: 300
+  Cylinder:
+    Actions:
+    - action: EFFECT_ZONE
+      target: SELF
+      radius: 5.0
+      times: 12
+      shape: CYLINDER
+      repeatevery: 5
+      height: 1
+      particles:
+      - particle: SMOKE_NORMAL
+    - action: EFFECT_ZONE
+      wait: 60
+      target: SELF
+      radius: 5.0
+      times: 80
+      shape: CYLINDER
+      repeatevery: 5
+      height: 1
+      particles:
+      - particle: EXPLOSION_NORMAL
+      - particle: SOUL
+    - action: EFFECT_ZONE
+      wait: 60
+      target: SELF
+      radius: 5.0
+      times: 20
+      shape: CYLINDER
+      repeatevery: 20
+      height: 3
+      filter: PLAYER
+      behavior:
+      - CylinderDamage
+  CylinderDamage:
+    Actions:
+    - action: DAMAGE
+      multiplier: 10.0
     - action: POTION_EFFECT
       target: DIRECT_TARGET
-      range: 40
-      potionEffectType: slowness
-      amplifier: 0
-      duration: 120
-    Cooldowns:
-    - local_cooldown: 60
-    - global_cooldown: 20
-  BasicTeleport:
-    Events:
-    - EliteMobSpawnEvent
-    Actions:
-    - action: TELEPORT
-      target: ALL_PLAYERS
-      location: same_as_boss,-32,64,32,0,0
-    Cooldowns:
-    - local_cooldown: 60
-    - global_cooldown: 20
+      potionEffectType: SLOWNESS
+      amplifier: 1
+      duration: 60
 ```
 </details>
-The boss now has two scripts that work independently: BasicMessage and BasicTeleport!
+
+This complex script does a lot of things. Only one of the scripts has an event: the CylinderEffect. This script runs the Cylinder script every second for 10 seconds.
+
+The cylinder script runs 3 `EFFECT_ZONE` on the boss. The all `EFFECT_ZONE` create a cylinder of 5 radius and 1 height. The first one just does SMOKE_NORMAL particles for 3 seconds, and is used as a warning. The other two `EFFECT_ZONE` wait for 3 seconds before activating. Once activated, for 10 seconds, they will do visual effects that indicate the damage phase is running, and apply damage with a 10x damage multiplier from the damage baseline of the boss. Additionally, they will also apply slowness 2 to the player for 1 second for as long as the player is in the `EFFECT_ZONE`.
