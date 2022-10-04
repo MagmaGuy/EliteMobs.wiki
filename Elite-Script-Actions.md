@@ -9,25 +9,7 @@ Actions always start with the type of action you are going to do. Different acti
 
 ### target
 
-The `target` value sets what is being targeted in the event. **This is used by and is mandatory for (nearly) all actions.** The value values are as follow:
-
-- `NEARBY_PLAYERS` - targets players in radius defined by `range`, default is 20.
-- `WORLD_PLAYERS` - targets all players in the same world
-- `ALL_PLAYERS` - targets all online players
-- `DIRECT_TARGET` - targets the entity in the action's event. In the specific case of the `behavior` field of `EFFECT_ZONE`, targets entities inside the zone, more on that below.
-- `SELF` - targets the boss
-- `LOCATION` - targets a specific location with the format `worldname,x,y,z,pitch,yaw`
-- `LOCATIONS` - targets a list of locations using the same format a `LOCATION`
-- `ZONE_FULL` - targets the entirety of a zone
-- `ZONE_BORDER` - targets only the border of a zone
-
-<details> 
-  <summary>Example</summary>
-  
-  ```yml
-  target: SELF
-  ```
-</details>
+[Read about targets here!](https://github.com/MagmaGuy/EliteMobs/wiki/Elite-Script-Targets)
 
 **Note:** Only one target field can be defined per action! However, the field can and often times does target multiple entities or locations.
 
