@@ -14,11 +14,11 @@ eliteScript:
 
 **Note: The following is extremely case and space sensitive! Make sure your spaces, line breaks and overall formatting matches the examples!**
 
-Now that you have your script start declared, you can add your specific script. For this example, we're going to create a script called `BasicMessage`:
+Now that you have your script start declared, you can add your specific script. For this example, we're going to create a script called `Example`:
 
 ```yml
 eliteScript:
-  BasicMessage:
+  Example:
 ```
 
 **Note: A full list of examples and explanations is shown at the bottom of this page!**
