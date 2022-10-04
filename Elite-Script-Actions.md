@@ -428,6 +428,19 @@ eliteScript:
 
 ### SPAWN_PARTICLE
 
+#### particles
+
+Sets the particles to spawn in the `EFFECT_ZONE` to indicate its existance. This is a special format since particles can have several options, and in the future will be used for other action types as well. Example:
+
+It has the following sub-fields:
+- `x` Sets the x offset of the particle
+- `y` Sets the y offset of the particle
+- `z` Sets the z offset of the particle
+- `amount` Sets the amount of particles per block of the shape
+- `speed` Sets the speed of the particle
+- `particle` Sets the particle type, as defined in the Spigot API
+
+
 ### SET_MOB_AI
 
 ### SET_MOB_AWARE
