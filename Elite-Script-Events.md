@@ -1,4 +1,4 @@
-Events
+# Events
 
 EliteScripts are event-based. This means that they are launched when a specific event is triggered. The following are the currently valid events:
 | Event | Details | Direct Target |
