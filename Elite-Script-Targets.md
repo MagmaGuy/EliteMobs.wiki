@@ -75,3 +75,23 @@ eliteScript:
 In this example, when a boss gets hit, a cooldown starts which lasts 1200 ticks (1 minute assuming 20TPS). The script creates a cylindrical zone with a radius of 4 blocks and a height of 1 block. Since the target of the area is `SELF`, the power will happen on the boss.
 
 There is only one action in this example, which spawns a particle. The target of the action is `ZONE_BORDER`, which means it will spawn the FIREWORKS_SPARK particle several times at the edge of the cylinder. In this case, this will essentially draw a circle of particles around the boss.
+
+## track
+
+Sets if a zone should be updated as it runs, assuming it runs over a period of time. Format: `track: true`. Defaults to true.
+
+To best explain this one, let's come up with two examples.
+
+### Example 1
+
+Let's say you want to make a power where players have to dodge a boss. To do this, you decide to create a sphere around the boss that will damage players if they approach the boss. For the duration of the effect, the particles will tell the players that they should be running away from the boss.
+
+In this case, you will want to set `track` to `true`, as you want the zone to keep following the boss.
+
+### Example 2
+
+Let's say that you want to make a power where the boss leaves particles on the floor where players are standing, and they have to dodge before they start dealing damage. To do this, you make the target of the zone `NEARBY_PLAYERS` and set some particles to warn players that it is about to happen. After a few seconds, the zones do damage.
+
+By default, even as players try to run away, the zones will follow them. This is probably not great. To solve this, set `track` to `false`. By doing this, you guarantee that the zone will not move from where it was originally placed.
+
+**Note:** If you have a script with two phases - a warning phase and a damage phase - keep in mind that locations get picked at the start of the wait time, otherwise this would not work. This also means that if you want zones not to track, you should not be using the `RUN_SCRIPT` action to wait the set amount of time and create the zone at the moment of damage, since the zone would be generated at the time the script is called. Advanced users can use this for even more advanced mechanics!
