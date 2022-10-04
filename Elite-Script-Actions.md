@@ -9,7 +9,7 @@ Actions always start with the type of action you are going to do. Different acti
 
 ### target
 
-[Read about targets here!](https://github.com/MagmaGuy/EliteMobs/wiki/Elite-Script-Targets)
+[**Read about targets here!**](https://github.com/MagmaGuy/EliteMobs/wiki/Elite-Script-Targets)
 
 **Note:** Only one target field can be defined per action! However, the field can and often times does target multiple entities or locations.
 
