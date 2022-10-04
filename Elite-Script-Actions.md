@@ -465,3 +465,26 @@ eliteScript:
 ### SPAWN_FIREWORKS
 
 ### MAKE_INVULNERABLE
+
+
+# Multiple actions
+
+Sometimes you may want to do several actions all at once when an event happens, like sending multiple messages or doing different actions sequentially. This is easily done! Let's add a potion effect action to our example:
+
+<details> 
+  <summary>Example</summary>
+
+```yml
+eliteScript:
+  MessagePlayers:
+    Events:
+    - EliteMobDamagedEventByPlayerEvent
+    Actions:
+    - action: MESSAGE
+      target: ALL_PLAYERS
+      message: I am messaging all online players!
+    - action: MESSAGE
+      target: DIRECT_TARGET
+	  message: I am messaging the player that hit the boss!
+```
+</details>
