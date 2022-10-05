@@ -82,7 +82,7 @@ There is only one action in this example, which spawns a particle. The target of
 
 ## track
 
-Sets if a zone should be updated as it runs, assuming it runs over a period of time. Format: `track: true`. Defaults to true.
+Sets if a target (usually a zone) should be updated as it runs, assuming it runs over a period of time. Format: `track: true`. Defaults to true.
 
 To best explain this one, let's come up with two examples.
 
