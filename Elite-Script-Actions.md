@@ -89,9 +89,10 @@ Will run a script called `MyCoolScript`, assuming that one exists in the boss fi
 
 Teleports the target(s) to the defined location.
 
-Requirements:
-- `target`
-- `location`
+| Values | Details | Mandatory |
+|-|:-:|:-:|
+| `target` | [More info here](https://github.com/MagmaGuy/EliteMobs/wiki/Elite-Script-Targets) | ✅ |
+| `location` | Teleport location | ✅ |
 
 #### location
 
@@ -115,66 +116,121 @@ location: same_as_boss,0,64,0,0,0
 
 <details> 
   <summary>Example</summary>
-  
-```yml
-location: 10,0,10
-```
-</details>
-
-#### Example
-
-Example teleport:
-
-<details> 
-  <summary>Example</summary>
 
 ```yml
 eliteScript:
-  Actions
-  - action: TELEPORT
-    target: WORLD_PLAYERS
-    location: same_as_boss,0,64,0,0,0
+  Events:
+  - EliteMobDeathEvent
+  Example:
+    Actions
+    - action: TELEPORT
+      target: WORLD_PLAYERS
+      location: same_as_boss,0,64,0,0,0
 ```
 </details>
 
-This would teleport all players in the same world as the boss to the coordinates 0, 64, 0 of that world.
+This would teleport all players in the same world as the boss to the coordinates 0, 64, 0 of that world upon its death.
 
 ### MESSAGE
 
 Sends a message to the target(s).
 
-Requirements:
-- `target`
-- `sValue`
+| Values | Details | Mandatory | Special |
+|-|:-:|:-:|:-:|
+| `target` | [More info here](https://github.com/MagmaGuy/EliteMobs/wiki/Elite-Script-Targets) | ✅ | ❌ |
+| `sValue` | Message | ✅ | Can use color codes with `&` |
 
-#### sValue
-
-Sets the message that will be sent in this action. Example:
-<details> 
-  <summary>Example</summary>
-  
-```yml
-sValue: "&2Hello!"
-```
-</details>
-
-*Note: color codes can be used!*
-
-#### Example
-
-Example message:
 <details> 
   <summary>Example</summary>
   
 ```yml
 eliteScript:
   Example:
-    - action: MESSAGE
-    target: ALL_PLAYERS
-    sValue: "&2Hello World!"
+    Actions:
+      - action: MESSAGE
+      target: ALL_PLAYERS
+      sValue: "&2Hello World!"
 ```
 
 Will send a message to all online players.
+</details>
+
+### BOSS_BAR_MESSAGE
+
+Adds a bossbar to the target(s).
+
+| Values | Details | Mandatory | Special |
+|-|:-:|:-:|:-:|
+| `target` | [More info here](https://github.com/MagmaGuy/EliteMobs/wiki/Elite-Script-Targets) | ✅ | ❌ |
+| `sValue` | Message | ✅ | Can use color codes with `&` |
+| `duration` | Duration of the boss bar in ticks | ❌ | ❌ |
+
+<details> 
+  <summary>Example</summary>
+  
+```yml
+eliteScript:
+  Example:
+    Actions:
+      - action: BOSS_BAR_MESSAGE
+      target: DIRECT_TARGET
+      duration: 20
+      sValue: "&2Hello World!"
+```
+
+Will set a boss bar saying Hello World to a direct target for 1 second.
+</details>
+
+### ACTION_BAR_MESSAGE
+
+Sets the action bar message for the targets.
+
+| Values | Details | Mandatory | Special |
+|-|:-:|:-:|:-:|
+| `target` | [More info here](https://github.com/MagmaGuy/EliteMobs/wiki/Elite-Script-Targets) | ✅ | ❌ |
+| `sValue` | Message | ✅ | Can use color codes with `&` |
+
+<details> 
+  <summary>Example</summary>
+  
+```yml
+eliteScript:
+  Example:
+    Actions:
+      - action: ACTION_BAR_MESSAGE
+      target: DIRECT_TARGET
+      sValue: "&2Hello World!"
+```
+
+Will set the action bar to say Hello World to a direct target.
+</details>
+
+### TITLE_MESSAGE
+
+Sets the action bar message for the targets.
+
+| Values | Details | Mandatory | Special | Default |
+|-|:-:|:-:|:-:|:-:|
+| `target` | [More info here](https://github.com/MagmaGuy/EliteMobs/wiki/Elite-Script-Targets) | ✅ | ❌ | ❌ |
+| `title` | Sets the title message | ✅ | Can use color codes with `&` | ❌ |
+| `subtitle` | Sets the subtitle message | ✅ | Can use color codes with `&` | ❌ |
+| `duration` | Sets the duration of the message (ticks) | ✅ | ❌ | `0` |
+| `fadeIn` | Sets fade in time (ticks) | ❌ | ❌ | `0` |
+| `fadeOut` | Sets fade out time (ticks) | ❌ | ❌ | `0` |
+
+<details> 
+  <summary>Example</summary>
+  
+```yml
+eliteScript:
+  Example:
+    Actions:
+      - action: ACTION_BAR_MESSAGE
+      target: DIRECT_TARGET
+      sValue: "&2Hello World!"
+```
+
+Will set the action bar to say Hello World to a direct target.
 </details>
 
 ### POTION_EFFECT
@@ -432,7 +488,7 @@ eliteScript:
 
 Particles have their own special settings, which go as follows:
 
-| Particle values | Details |  Default | Special |
+| Values | Details |  Default | Special |
 |-|:-:|:-:|:-:|
 | `x` | Sets offset of X | 0.01 | (1) |
 | `y` | Sets offset of Y | 0.01 | (1) |
@@ -463,11 +519,7 @@ Particles have their own special settings, which go as follows:
 
 ### SUMMON_REINFORCEMENT
 
-### BOSS_BAR_MESSAGE
 
-### ACTION_BAR_MESSAGE
-
-### TITLE_MESSAGE
 
 ### SPAWN_FIREWORKS
 
