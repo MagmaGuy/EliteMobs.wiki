@@ -1,6 +1,8 @@
 # EliteMobs Scripting system
 
-The following page covers how to Create Elite Scripts This is an advanced feature and requires some in-depth knowledge of EliteMobs.
+The following page covers how to Create Elite Scripts!
+
+This is an advanced feature and requires some in-depth knowledge of EliteMobs.
 
 **Note: Elite Scripts can be added as power files or to custom boss files!** If used as power files, you can add them as normal powers to bosses using the `powers` configuration setting of Custom Bosses, as per usual.
 
