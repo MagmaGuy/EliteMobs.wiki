@@ -399,7 +399,7 @@ Check RUN_COMMAND_AS_PLAYER
   ```yml
   - action: RUN_COMMAND_AS_CONSOLE
     target: DIRECT_TARGET
-	command: broadcast Hello world!
+    command: broadcast Hello world!
   ```
   Makes console broadcast the message "Hello world!"
 </details> 
@@ -430,16 +430,28 @@ eliteScript:
 
 #### particles
 
-Sets the particles to spawn in the `EFFECT_ZONE` to indicate its existance. This is a special format since particles can have several options, and in the future will be used for other action types as well. Example:
+Particles have their own special settings, which go as follows:
 
-It has the following sub-fields:
-- `x` Sets the x offset of the particle
-- `y` Sets the y offset of the particle
-- `z` Sets the z offset of the particle
-- `amount` Sets the amount of particles per block of the shape
-- `speed` Sets the speed of the particle
-- `particle` Sets the particle type, as defined in the Spigot API
+| Particle values | Details |  Default | Special |
+|-|:-:|:-:|:-:|
+| `x` | Sets offset of X | 0.01 | (1) |
+| `y` | Sets offset of Y | 0.01 | (1) |
+| `z` | Sets offset of Z | 0.01 | (1) |
+| `amount` | Sets amount of particles spawned | 1 | (1) |
+| `speed` | Sets speed of particles | 0.01 | ❌ |
+| `particle` | Sets entity type | `FLAME` | [Pick from this list!](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Particle.html) |
+| `red` | Sets red value | `255` | (2) |
+| `green` | Sets green value | `255` | (2) |
+| `blue` | Sets blue value | `255` | (2) |
+| `toRed` | Sets final red value | `255` | (3) |
+| `toGreen` | Sets final green value | `255` | (3) |
+| `toBlue` | Sets final blue value | `255` | (3) |
 
+*(1) If the `amount` is set to 0, `x`, `y` and `z` will set the particle's velocity instead.*
+
+*(2) Only for the `REDSTONE`, `DUST_COLOR_TRANSITION`, `SPELL_MOB` and `SPELL_MOB_AMBIENT` `particle`s*
+
+*(3) Only for the `DUST_COLOR_TRANSITION` `particle`*
 
 ### SET_MOB_AI
 
