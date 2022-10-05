@@ -18,3 +18,22 @@ EliteScripts are event-based. This means that they are launched when a specific 
 **Note: "Elite" refers to any aggressive entity spawned by the plugin, no matter if they're a reinforcement, a boss or anything else.**
 
 `Direct Target` is used by the Script Targets, more on that [here](https://github.com/MagmaGuy/EliteMobs/wiki/Elite-Script-Targets#targets).
+
+There can only be one `Events` section per script. However, several events can be set as triggers for a script:
+
+```yml
+eliteScript:
+  Example:
+    Events:
+    - EliteMobDamagedByPlayerEvent
+    - EliteMobTargetPlayerEvent
+    Actions:
+    - action: PUSH
+      target: SELF
+      vValue: 0,.3,0
+    Cooldowns:
+      local: 60
+      global: 20
+```
+
+This script would make the elite jump when hit by a player or when hit by the player.
