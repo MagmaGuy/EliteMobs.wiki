@@ -405,26 +405,26 @@ Places lava down at the Direct Target's location for 1 second.
 
 ### RUN_COMMAND_AS_PLAYER
 
-**Note: RUN_COMMAND_AS_PLAYER and RUN_COMMAND_AS_CONSOLE use the following placeholders:**
-- $playerName - name of the targetted player
-- $playerX - X location of the player
-- $playerY - Y location of the player
-- $playerZ - Z location of the player
-- $bossName - name of the boss
-- $bossX - x location of the boss
-- $bossY - y location of the boss
-- $bossZ - z location of the boss
-- $bossLevel - level of the boss
-
-Requirements:
-- `target`
-- `command`
-
 Runs a command as a player. Requires the target to be players.
 
-### command
+| Values | Details | Mandatory |
+|-|:-:|:-:|
+| `target` | [More info here](https://github.com/MagmaGuy/EliteMobs/wiki/Elite-Script-Targets) | ✅ |
+| `sValue` | Command that will be run | ✅ |
 
-Sets the command to use.
+**Note: RUN_COMMAND_AS_PLAYER and RUN_COMMAND_AS_CONSOLE use the following placeholders:**
+
+| Placeholder | Details | Special |
+|-|:-:|:-:|
+| `$playerName` | Display name of the player | Target must be player |
+| `$playerX` | Player's X location | Target must be player |
+| `$playerY` | Player's Y location | Target must be player |
+| `$playerZ` | Player's Z location | Target must be player |
+| `$bossName` | Display name of the player | Target must be player |
+| `$bossX` | Boss' X location | ❌ |
+| `$bossY` | Boss' Y location | ❌ |
+| `$bossZ` | Boss' Z location | ❌ |
+| `$bossLevel` | Level of the boss | ❌ |
 
 <details> 
   <summary>Example</summary>
@@ -439,17 +439,14 @@ Sets the command to use.
 
 ### RUN_COMMAND_AS_CONSOLE
 
-**Note: there are placeholders available! Check RUN_COMMAND_AS_PLAYER, they're the same**
-
-Requirements:
-- `target`
-- `command`
-
 Runs a command as console.
 
-###### command
+| Values | Details | Mandatory |
+|-|:-:|:-:|
+| `target` | [More info here](https://github.com/MagmaGuy/EliteMobs/wiki/Elite-Script-Targets) | ✅ |
+| `sValue` | Command that will be run | ✅ |
 
-Check RUN_COMMAND_AS_PLAYER
+**Note: there are placeholders available! Check RUN_COMMAND_AS_PLAYER, they're the same**
 
 <details> 
   <summary>Example</summary>
@@ -458,33 +455,25 @@ Check RUN_COMMAND_AS_PLAYER
   - action: RUN_COMMAND_AS_CONSOLE
     target: DIRECT_TARGET
     command: broadcast Hello world!
-  ```
-  Makes console broadcast the message "Hello world!"
-</details> 
-
-### Full Example
-
-Following with the earlier example of sending players a message, we can now add the action:
-
-<details> 
-  <summary>Example</summary>
-
-```yml
-eliteScript:
-  BasicMessage:
-    Events:
-    - EliteMobTargetPlayerEvent
-    - EliteMobEnterCombatEvent
-    Actions:
-    - action: MESSAGE
-      target: DIRECT_TARGET
-      message: "I see you!"
 ```
-</details>
+Makes console broadcast the message "Hello world!"
+</details> 
 
 ### STRIKE_LIGHTNING
 
+Strikes lightning. This is a visual effect, if you want damage you should add a damage action.
+
+| Values | Details | Mandatory |
+|-|:-:|:-:|
+| `target` | [More info here](https://github.com/MagmaGuy/EliteMobs/wiki/Elite-Script-Targets) | ✅ |
+
 ### SPAWN_PARTICLE
+
+Spawns particles at the target.
+
+| Values | Details | Mandatory |
+|-|:-:|:-:|
+| `target` | [More info here](https://github.com/MagmaGuy/EliteMobs/wiki/Elite-Script-Targets) | ✅ |
 
 #### particles
 
@@ -513,20 +502,73 @@ Particles have their own special settings, which go as follows:
 
 ### SET_MOB_AI
 
+Sets if the mob has AI. In Minecraft, mobs with no AI will not move and will not attack. They can still get damaged, but damaging them will not result in them getting knocked back.
+
+| Values | Details | Mandatory |
+|-|:-:|:-:|
+| `target` | [More info here](https://github.com/MagmaGuy/EliteMobs/wiki/Elite-Script-Targets) | ✅ |
+| `bValue` | Sets whether the boss has AI | ✅ |
+| `duration` | Sets the of the value set (ticks) | ❌ |
+
 ### SET_MOB_AWARE
+
+Sets if the mob is aware. In Minecraft, mobs that are not aware will not move to new locations and will not attack. They can still get damaged, and they will get knocked back.
+
+As a note, if the mob was already moving to a location when it lose awareness, it will finish going to that location before fully stopping and not moving anymore.
+
+This means you can use unaware mobs to move to defined locations, unlike mobs with no AI.
+
+| Values | Details | Mandatory |
+|-|:-:|:-:|
+| `target` | [More info here](https://github.com/MagmaGuy/EliteMobs/wiki/Elite-Script-Targets) | ✅ |
+| `bValue` | Sets whether the is aware | ✅ |
+| `duration` | Sets the of the value set (ticks) | ❌ |
 
 ### PLAY_SOUND
 
+Plays an in-game sound.
+
+| Values | Details | Mandatory |
+|-|:-:|:-:|
+| `target` | [More info here](https://github.com/MagmaGuy/EliteMobs/wiki/Elite-Script-Targets) | ✅ |
+| `sValue` | Sets the name of the sound to be played | ✅ |
+
 ### PUSH
+
+Pushes a target by a set vector.
+
+| Values | Details | Mandatory |
+|-|:-:|:-:|
+| `target` | [More info here](https://github.com/MagmaGuy/EliteMobs/wiki/Elite-Script-Targets) | ✅ |
+| `vVector` | Sets vector of the velocity that will be applied | ✅ |
 
 ### SUMMON_REINFORCEMENT
 
+Summons reinforcements from EliteMobs Custom Bosses.
 
+| Values | Details | Mandatory |
+|-|:-:|:-:|
+| `target` | [More info here](https://github.com/MagmaGuy/EliteMobs/wiki/Elite-Script-Targets) | ✅ |
+| `sValue` | Sets the filename of the Custom Boss reinforcement | ✅ |
+| `duration` | Sets the duration of the reinforcement (ticks) | ❌ |
 
 ### SPAWN_FIREWORKS
 
+Spawns fireworks.
+
+| Values | Details | Mandatory |
+|-|:-:|:-:|
+| `target` | [More info here](https://github.com/MagmaGuy/EliteMobs/wiki/Elite-Script-Targets) | ✅ |
+
 ### MAKE_INVULNERABLE
 
+Makes a target invulnerable.
+
+| Values | Details | Mandatory |
+|-|:-:|:-:|
+| `target` | [More info here](https://github.com/MagmaGuy/EliteMobs/wiki/Elite-Script-Targets) | ✅ |
+| `invulnerable` | Sets if the boss is invulnerable | ✅ |
+| `duration` | Sets the duration of the invulnerability (ticks) | ❌ |
 
 # Multiple actions
 
