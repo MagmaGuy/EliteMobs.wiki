@@ -69,11 +69,11 @@ eliteScript:
     Conditions:
       bossIsAlive: true
     Actions:
-	- action: MESSAGE
-	  target: ALL_PLAYERS
-	  sValue: "Hello!"
-	  Conditions:
-	    locationIsAir: true
+      - action: MESSAGE
+        target: ALL_PLAYERS
+        sValue: "Hello!"
+        Conditions:
+          locationIsAir: true
 ```
 Will only run if the boss is alive and if the players are in valid air blocks (so not underwater or suffocating).
 </details>
