@@ -17,4 +17,4 @@ EliteScripts are event-based. This means that they are launched when a specific 
 
 **Note: "Elite" refers to any aggressive entity spawned by the plugin, no matter if they're a reinforcement, a boss or anything else.**
 
-`Direct Target` is used by the Script Action, more on that [here](https://github.com/MagmaGuy/EliteMobs/wiki/Elite-Script-Targets#targets).
+`Direct Target` is used by the Script Targets, more on that [here](https://github.com/MagmaGuy/EliteMobs/wiki/Elite-Script-Targets#targets).
