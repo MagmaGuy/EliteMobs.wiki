@@ -163,7 +163,7 @@ Adds a bossbar to the target(s).
 |-|:-:|:-:|:-:|
 | `target` | [More info here](https://github.com/MagmaGuy/EliteMobs/wiki/Elite-Script-Targets) | ✅ | ❌ |
 | `sValue` | Message | ✅ | Can use color codes with `&` |
-| `duration` | Duration of the boss bar in ticks | ❌ | ❌ |
+| `duration` | Duration of the boss bar in ticks | ✅ | ❌ |
 
 <details> 
   <summary>Example</summary>
@@ -237,51 +237,12 @@ Will set the action bar to say Hello World to a direct target.
 
 Applies a specific potion effect to the target(s).
 
-Requirements:
-- `target`
-- `potionEffectType`
-- `amplifier`
-- `duration`
-
-#### potionEffectType
-
-Sets the type of potion effect that will be applied. Uses the minecraft namespaced keys for the potion effects. 
-
-<details> 
-  <summary>Example</summary>
-  
-```yml
-potionEffectType: slowness
-```
-</details>
-
-#### amplifier
-
-Sets the amplifier (or level) of the potion effect. As a reminder, potion effects start at level 0, not 1. An amplifier of 1 is level 2.
-
-<details> 
-  <summary>Example</summary>
-  
-```yml
-amplifier: 0
-```
-</details>
-
-#### duration
-
-Sets the duration of the potion effect, in ticks.
-
-<details> 
-  <summary>Example</summary>
-  
-```yml
-duration: 20
-```
-</details>
-
-#### Potion Effect Example
-
-Example potion effect:
+| Values | Details | Mandatory |
+|-|:-:|:-:|
+| `target` | [More info here](https://github.com/MagmaGuy/EliteMobs/wiki/Elite-Script-Targets) | ✅ |
+| `potionEffectType` | Effect type, [valid list is here](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/potion/PotionEffectType.html) | ✅ |
+| `amplifier` | Potion effect level (starts at 0) | ✅ |
+| `duration` | Duration of the effect (ticks) | ✅ |
 
 <details> 
   <summary>Example</summary>
@@ -305,9 +266,11 @@ This is how you can damage entities as other entities.
 
 *Note: this natively uses the EliteMobs damage system! This means that you will see the normal elite armor reduction from strikes. More on this in the multipliers section.*
 
-Requirements:
-- `target`
-- `multiplier`
+| Values | Details | Mandatory |
+|-|:-:|:-:|
+| `target` | [More info here](https://github.com/MagmaGuy/EliteMobs/wiki/Elite-Script-Targets) | ✅ |
+| `multiplier` | Damage multiplier | ✅ |
+
 
 #### multiplier
 
@@ -321,85 +284,124 @@ This means that a multiplier of 1.0 is the same as a normal hit from the boss. 2
   <summary>Example</summary>
   
   ```yml
-  multiplier: 2.0
+eliteScript:
+  Example:
+    Actions:
+    - action: DAMAGE
+      target: DIRECT_TARGET
+      multiplier: 0.5
   ```
-  Sets the damage to be twice the amount of base damage the boss would deal to the player.
+  Sets the damage to be half the amount of base damage the boss would deal to the player, taking damage reductions into account.
 </details>
 
 ### RUN_SCRIPT
 
 This simply runs the scripts defined in `scripts`. Any action can do this, this action only exists as a convenience action for when you just want to do that.
 
+| Values | Details | Mandatory |
+|-|:-:|:-:|
+| `target` | [More info here](https://github.com/MagmaGuy/EliteMobs/wiki/Elite-Script-Targets) | ✅ |
+| `scripts` | Scripts that will be run | ✅ |
+
 <details> 
-  <summary>Advanced configuration hint</summary>
+  <summary>Example</summary>
   
-  Part of the mechanics for the Frost Palace include a power where the Frost Queen starts setting down frost zones which players can't enter without getting damaged and debuffed.
-  At the core of this power is a `RUN_SCRIPT` action, which calls the script which creates the `EFFECT_ZONE` which handles the warning and debuff phases.
-  This way, instead of creating and chaining several `EFFECT_ZONE` actions in order to get the power to work, the same thing can be achieved with just 3 scripts and comparatively next to no scripting. 
+```yml
+eliteScript:
+  ScriptRunner:
+    Events:
+    - EliteMobDamagedByPlayerEvent
+    Actions:
+    - action: RUN_SCRIPT
+      scripts:
+      - Example1
+      - Example2
+  Example1:
+    Actions:
+    - action: DAMAGE
+      target: DIRECT_TARGET
+      multiplier: 0.5
+  Example2:
+    Actions:
+    - action: MESSAGE
+      target: DIRECT_TARGET
+      multiplier: "&2Gotcha back!"
+```
+When an elite gets damaged, runs ScriptRunner, which runs Example1 and Example2.
 </details>
 
 ### SET_ON_FIRE
 
 Sets a player on fire for the duration.
 
-Requirements:
-- `target`
-- `duration`
+| Values | Details | Mandatory |
+|-|:-:|:-:|
+| `target` | [More info here](https://github.com/MagmaGuy/EliteMobs/wiki/Elite-Script-Targets) | ✅ |
+| `duration` | Duration of effect, in ticks | ✅ |
 
 <details> 
   <summary>Example</summary>
   
-  ```yml
-  - action: SET_ON_FIRE
-    target: DIRECT_TARGET
-    duration: 20
-  ```
-  Sets a player on fire for 1 second.
+```yml
+eliteScript:
+  Example:
+    Actions:
+    - action: SET_ON_FIRE
+      target: DIRECT_TARGET
+      duration: 20
+```
+Sets a direct target on fire for 1 second.
 </details> 
 
 ### VISUAL_FREEZE
 
 Gives the frozen visual effect to the player & does its associated damage. This should be combined with a repeating script if you don't want the effect to immediately fade.
 
-Requirements:
-- `target`
-- `duration`
+| Values | Details | Mandatory |
+|-|:-:|:-:|
+| `target` | [More info here](https://github.com/MagmaGuy/EliteMobs/wiki/Elite-Script-Targets) | ✅ |
+| `duration` | Duration of effect, in ticks | ✅ |
 
 <details> 
   <summary>Example</summary>
   
-  ```yml
-  - action: VISUAL_FREEZE
-    target: DIRECT_TARGET
-    duration: 20
-  ```
-  Gives players the freezing visual for 1 second.
+```yml
+eliteScript:
+  Example:
+    Actions:
+    - action: VISUAL_FREEZE
+      target: DIRECT_TARGET
+      duration: 20
+```
+Gives direct targets the freezing visual for 1 second.
 </details> 
 
 ### PLACE_BLOCK
 
 Places a block at the target location(s) for the duration.
 
-Requirements:
-- `target`
-- `duration`
-- `material`
-
-### material
-
-Sets the material to use for the block placement, using the [Spigot API names](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Material.html).
+| Values | Details | Mandatory |
+|-|:-:|:-:|
+| `target` | [More info here](https://github.com/MagmaGuy/EliteMobs/wiki/Elite-Script-Targets) | ✅ |
+| `material` | Material of the block, [full list here](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Material.html) | ✅ |
+| `duration` | Duration of effect, in ticks | ❌ |
 
 <details> 
   <summary>Example</summary>
   
-  ```yml
-  - action: PLACE_BLOCK
-    target: DIRECT_TARGET
-    duration: 20
-	material: LAVA
-  ```
-  Places lava down at the player's location for 1 second.
-</details> 
+```yml
+eliteScript:
+  Example:
+    Actions:
+    - action: PLACE_BLOCK
+      target: DIRECT_TARGET
+      duration: 20
+      material: LAVA
+```
+Places lava down at the Direct Target's location for 1 second.
+</details>
+
+*Note: If no duration is defined, the block placement is permanent.*
 
 ### RUN_COMMAND_AS_PLAYER
 
