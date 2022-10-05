@@ -20,6 +20,10 @@ The following are all the valid targets:
 
 Sets the range for nearby players. Format: `range: 20.0`. Default is 20.
 
+## DIRECT_TARGET
+
+Some events have a direct target. This means an entity other than the boss that caused the event to happen (usually a player). As an example, the `EliteMobDamagedByPlayerEvent` event has the player hitting the elite as the `DIRECT_TARGET`.
+
 ## location
 
 Sets a specific location. Format: `location: worldname,x,y,z,pitch,yaw`.
