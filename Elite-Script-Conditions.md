@@ -22,7 +22,7 @@ eliteScript:
       global: 20
 ```
 
-In this example, the `Example` script will only run if the elite is still alive, and will only place a dirt block 3 blocks above the elite location if that block is an air block.
+In this example, the `Example` script will only run if the elite is still alive, and will only place a dirt block 3 blocks above the elite location if that block is an air block. Individual actions can have individual conditions.
 
 ## bossIsAlive
 
