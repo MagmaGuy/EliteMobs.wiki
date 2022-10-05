@@ -6,15 +6,27 @@ The following are all the valid targets:
 
 | Target Type | Details | Special |
 |--------------|:-----------:|:-----------:|
-| `NEARBY_PLAYERS` | Players in range | Requires `range`
-| `WORLD_PLAYERS` | Players in world | ❌
-| `ALL_PLAYERS` | Players in the server | ❌
-| `DIRECT_TARGET` | Players in event | [Requires compatible event](https://github.com/MagmaGuy/EliteMobs/wiki/Elite-Script-Events)
-| `SELF` | Elite using power | ❌
-| `LOCATION` | Specific location | Requires `location`
-| `LOCATIONS` | Several specific locations | Requires `locations`
-| `ZONE_FULL` | Targets inside of zone | [Requires `Zone`](https://github.com/MagmaGuy/EliteMobs/wiki/Elite-Script-Zones)
-| `ZONE_BORDER` | Targets border of zone | [Requires `Zone`](https://github.com/MagmaGuy/EliteMobs/wiki/Elite-Script-Zones)
+| `NEARBY_PLAYERS` | Players in range | Requires `range` |
+| `WORLD_PLAYERS` | Players in world | ❌ |
+| `ALL_PLAYERS` | Players in the server | ❌ |
+| `DIRECT_TARGET` | Players in event | [Requires compatible event](https://github.com/MagmaGuy/EliteMobs/wiki/Elite-Script-Events) |
+| `SELF` | Elite using power | ❌ |
+| `LOCATION` | Specific location | Requires `location` |
+| `LOCATIONS` | Several specific locations | Requires `locations`|
+| `ZONE_FULL` | Targets inside of zone | [Requires `Zone`](https://github.com/MagmaGuy/EliteMobs/wiki/Elite-Script-Zones) |
+| `ZONE_BORDER` | Targets border of zone | [Requires `Zone`](https://github.com/MagmaGuy/EliteMobs/wiki/Elite-Script-Zones) |
+
+**Important note: Offsets**
+
+If your action requires a location and not an entity, then you can offset the target location by a vector.
+
+Only actions that apply to entities require entities. SET_MOB_AI, POTION_EFFECT and RUN_COMMAND_AS_PLAYER would require entities, and can therefore not be offset.
+
+However, actions like STRIKE_LIGHTNING and PLACE_BLOCK don't require entity targets, meaning these can be offset.
+
+Offsetting means that you can change the position of where you want your action to run. As an example, if you want to cage a player, you will want to target the player's location, and then offset that location a bunch of times so you have all the blocks you need around the player.
+
+Offsets use the following format: `offset: x,y,z`. As an example, if you want to get the block under a player, you can do `offset: 0,-1,0`.
 
 ## range
 
