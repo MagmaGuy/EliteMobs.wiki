@@ -23,35 +23,53 @@ eliteScript:
   Example:
 ```
 
-**Note: A full list of examples and explanations is shown at the bottom of this page!**
+EliteScripts have 5 different sections: `Events`, `Conditions`, `Zones`, `Actions` and `Cooldowns`. Only `Actions` are mandatory.
 
-EliteScripts have 5 different keys: `Events`, `Conditions`, `Zones`, `Actions` and `Cooldowns`. Only `Actions` are mandatory.
+Let's look at a simple example:
+
+```yml
+eliteScript:
+  Example:
+    Events:
+    - EliteMobDamagedByPlayerEvent
+    Actions:
+    - action: PUSH
+      target: SELF
+      vValue: 0,.3,0
+    Cooldowns:
+      local: 60
+      global: 20
+```
+
+This script makes an elite jump up when hit by a player, and will not do so again for 3 seconds (and will stop other powers from triggering for 1 second).
+
+Now that you know the general format of how scripts are structured, it's time to learn what you can do with each section!
 
 ----
 
 # [Events](https://github.com/MagmaGuy/EliteMobs/wiki/Elite-Script-Events)
 
-Click on the link to learn how to use events!
+Click on the link above to learn how to use events!
  
 # [Targets](https://github.com/MagmaGuy/EliteMobs/wiki/Elite-Script-Targets)
 
-Click on the link to learn how to use targets!
+Click on the link above to learn how to use targets!
 
 # [Actions](https://github.com/MagmaGuy/EliteMobs/wiki/Elite-Script-Actions)
 
-Click on the link to learn how to use actions!
+Click on the link above to learn how to use actions!
 
 # [Zones](https://github.com/MagmaGuy/EliteMobs/wiki/Elite-Script-Zones)
 
-Click on the link to learn how to use zones!
+Click on the link above to learn how to use zones!
 
 # [Conditions](https://github.com/MagmaGuy/EliteMobs/wiki/Elite-Script-Conditions)
 
-Click on the link to learn how to use conditions!
+Click on the link above to learn how to use conditions!
 
 # [Cooldowns](https://github.com/MagmaGuy/EliteMobs/wiki/Elite-Script-Cooldowns)
 
-Click on the link to learn how to use cooldowns!
+Click on the link above to learn how to use cooldowns!
 
 ----
 
