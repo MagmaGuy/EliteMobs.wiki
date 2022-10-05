@@ -25,7 +25,7 @@ eliteScript:
 
 EliteScripts have 5 different sections: `Events`, `Conditions`, `Zones`, `Actions` and `Cooldowns`. Only `Actions` are mandatory.
 
-Let's look at a simple example:
+Let's take a look at a simple example:
 
 ```yml
 eliteScript:
