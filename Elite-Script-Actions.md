@@ -11,7 +11,7 @@ Actions always start with the type of action you are going to do. Different acti
 |-|:-:|:-:|
 | `target` | [More info here](https://github.com/MagmaGuy/EliteMobs/wiki/Elite-Script-Targets) | ❌ |
 | `wait` | Sets the amount of time to wait before running actions | ❌ |
-| `repeatEvey` | Sets the actions to repeat every set amount of ticks | ❌ |
+| `repeatEvery` | Sets the actions to repeat every set amount of ticks | ❌ |
 | `times` | Sets the amount of times an action will happen for | Requires `repeatEvery` |
 | `scripts` | Sets the scripts that will run at the end of the action | ❌ |
 
