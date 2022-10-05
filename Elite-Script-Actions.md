@@ -7,81 +7,13 @@ Actions always start with the type of action you are going to do. Different acti
 
 ## Shared attributes
 
-### target
-
-[**Read about targets here!**](https://github.com/MagmaGuy/EliteMobs/wiki/Elite-Script-Targets)
-
-**Note:** Only one target field can be defined per action!
-
-### wait
-
-The `wait` values sets the amount of time to wait before running the action. Please note that actions will not wait for the previous action to complete before firing, meaning that if you want to send one message 1 second after the event and another message 2 seconds after the event you will have to set two different wait timers, one for 1 second and the other for 2 seconds.
-
-Wait is set in ticks, where 20 ticks should be 1 second assuming the server is running at 20 TPS.
-
-<details> 
-  <summary>Example</summary>
-  
-  ```yml
-  wait: 20
-  ```
-</details>
-
-### range
-
-The `range` value sets the range of the action. This does different things for different actions. The distance is set in blocks, and the default is 20.0 blocks.
-
-<details> 
-  <summary>Example</summary>
-  
-```yml
-range: 20.0
-```
-</details>
-
-### repeatEvery
-
-The `repeatEvery` value sets the interval, in ticks, at which the action will run, creating a repeating action. 
-
-<details> 
-  <summary>Example</summary>
-
-```yml
-repeatEvery: 20
-```
-</details>
-
-Will make an action repeat every second.
-
-**Note: Combine this with `times` to make this a finite task!**
-
-### times
-
-The `times` value sets the amount of times a repeating task will run. 
-
-<details> 
-  <summary>Example</summary>
-
-```yml
-times: 10
-```
-</details>
-
-Will make a repeating action run 10 times. Requires the `repeatEvery` value to be configured.
-
-### scripts
-
-The `scripts` values make the action run another script in the boss configuration file.
-<details> 
-  <summary>Example</summary>
-  
-```yml
-script:
-- MyCoolScript
-```
-</details>
-
-Will run a script called `MyCoolScript`, assuming that one exists in the boss file.
+| Values | Details | Special |
+|-|:-:|:-:|
+| `target` | [More info here](https://github.com/MagmaGuy/EliteMobs/wiki/Elite-Script-Targets) | ❌ |
+| `wait` | Sets the amount of time to wait before running actions | ❌ |
+| `repeatEvey` | Sets the actions to repeat every set amount of ticks | ❌ |
+| `times` | Sets the amount of times an action will happen for | Requires `repeatEvery` |
+| `scripts` | Sets the scripts that will run at the end of the action | ❌ |
 
 ## Action types
 
@@ -540,7 +472,11 @@ Pushes a target by a set vector.
 | Values | Details | Mandatory |
 |-|:-:|:-:|
 | `target` | [More info here](https://github.com/MagmaGuy/EliteMobs/wiki/Elite-Script-Targets) | ✅ |
-| `vVector` | Sets vector of the velocity that will be applied | ✅ |
+| `vValue` | Sets vector of the velocity that will be applied | ✅ |
+
+#### vector
+
+Vectors are defined by `vValue: x,y,z`. As an example, if you want the target to be pushed upwards, you can do `vValue: 0,0.3,0`.
 
 ### SUMMON_REINFORCEMENT
 
