@@ -18,6 +18,7 @@ Sets the shape of the zone. Valid shapes:
 
 <details> 
   <summary>Example</summary>
+
 ```yml
 shape: CYLINDER
 ```
