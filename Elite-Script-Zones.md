@@ -48,19 +48,6 @@ height: 3.0
 ```
 </details>
 
-## behavior
-
-Sets the scripts to run for players inside of the shape. This is where the magic happens.
-<details> 
-  <summary>Example</summary>
-  
-```yml
-behavior: NextScript
-```
-
-Will run the script NextScript if such a script is defined inside of the boss file.
-</details>
-
 **Important!** This sets the `DIRECT_TARGET` to be the entity in the zone! Use `DIRECT_TARGET` in scripts linked through behavior to target the entity correctly!
 
 ## filter
