@@ -524,6 +524,6 @@ eliteScript:
       message: I am messaging all online players!
     - action: MESSAGE
       target: DIRECT_TARGET
-	  message: I am messaging the player that hit the boss!
+      message: I am messaging the player that hit the boss!
 ```
 </details>
