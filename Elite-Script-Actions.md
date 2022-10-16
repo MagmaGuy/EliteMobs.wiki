@@ -506,6 +506,20 @@ Makes a target invulnerable.
 | `invulnerable` | Sets if the boss is invulnerable | ✅ |
 | `duration` | Sets the duration of the invulnerability (ticks) | ❌ |
 
+<details> 
+  <summary>Example</summary>
+  
+```yml
+eliteScript:
+  Example:
+    Actions:
+    - action: MAKE_INVULNERABLE
+      target: SELF
+      duration: 60
+```
+  Makes a boss invulnerable for 60 ticks (3 seconds).
+</details>
+
 ### TAG
 
 Adds tags to the boss. Tags are just Strings, or words, that scripters can define. These are only used to run condition checks and have no direct gameplay effect outside of what they are used for in scripts.
@@ -522,10 +536,13 @@ Adds tags to the boss. Tags are just Strings, or words, that scripters can defin
   <summary>Example</summary>
   
   ```yml
-  - action: TAG
-    target: SELF
-    tags:
-    - very_sus
+eliteScript:
+  Example:
+    Actions:
+    - action: TAG
+      target: SELF
+      tags:
+      - very_sus
   ```
   Tags the boss with the string "very_sus", which can later be checked through script conditions.
 </details>
@@ -544,10 +561,13 @@ Removes tags from the boss. Check `TAG` to see how tags work.
   <summary>Example</summary>
   
   ```yml
-  - action: UNTAG
-    target: SELF
-    tags:
-    - very_sus
+eliteScript:
+  Example:
+    Actions:
+    - action: UNTAG
+      target: SELF
+      tags:
+      - very_sus
   ```
   Removes the tag "very_sus" from the boss, which can later be checked through script conditions.
 </details>
