@@ -506,6 +506,52 @@ Makes a target invulnerable.
 | `invulnerable` | Sets if the boss is invulnerable | ✅ |
 | `duration` | Sets the duration of the invulnerability (ticks) | ❌ |
 
+### TAG
+
+Adds tags to the boss. Tags are just Strings, or words, that scripters can define. These are only used to run condition checks and have no direct gameplay effect outside of what they are used for in scripts.
+
+| Values | Details | Mandatory |
+|-|:-:|:-:|
+| `target` | [More info here](https://github.com/MagmaGuy/EliteMobs/wiki/Elite-Script-Targets) | ✅ |
+| `tags` | Sets the tags| ✅ |
+| `duration` | Sets the duration of the tags (ticks) | ❌ |
+
+**Important:** It is only possible to tag player and elite mobs.
+
+<details> 
+  <summary>Example</summary>
+  
+  ```yml
+  - action: TAG
+    target: SELF
+    tags:
+    - very_sus
+  ```
+  Tags the boss with the string "very_sus", which can later be checked through script conditions.
+</details>
+
+### UNTAG
+
+Removes tags from the boss. Check `TAG` to see how tags work.
+
+| Values | Details | Mandatory |
+|-|:-:|:-:|
+| `target` | [More info here](https://github.com/MagmaGuy/EliteMobs/wiki/Elite-Script-Targets) | ✅ |
+| `tags` | Sets the tags| ✅ |
+| `duration` | Sets the duration of the remove of the tags (ticks) | ❌ |
+
+<details> 
+  <summary>Example</summary>
+  
+  ```yml
+  - action: UNTAG
+    target: SELF
+    tags:
+    - very_sus
+  ```
+  Removes the tag "very_sus" from the boss, which can later be checked through script conditions.
+</details>
+
 # Multiple actions
 
 Sometimes you may want to do several actions all at once when an event happens, like sending multiple messages or doing different actions sequentially. This is easily done! Let's add a potion effect action to our example:
