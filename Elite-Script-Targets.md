@@ -104,6 +104,8 @@ Let's say you want to make a power where players have to dodge a boss. To do thi
 
 In this case, you will want to set `track` to `true`, as you want the zone to keep following the boss.
 
+***Note: the track setting goes on every single individual Script Action!***
+
 ### Example 2
 
 Let's say that you want to make a power where the boss leaves particles on the floor where players are standing, and they have to dodge before they start dealing damage. To do this, you make the target of the zone `NEARBY_PLAYERS` and set some particles to warn players that it is about to happen. After a few seconds, the zones do damage.
