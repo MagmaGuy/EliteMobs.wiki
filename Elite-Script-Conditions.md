@@ -85,6 +85,9 @@ Will only run if the boss is alive and if the players are in valid air blocks (s
 
 Checks if the target entity has specific tags. Scripters can assign and unassign any tag through actions and use them as conditions for later behavior. Tags are just strings, or words, that you can assign to a boss.
 
+<details> 
+  <summary>Example</summary>
+  
 ```yml
 eliteScript:
   Example:
@@ -100,6 +103,9 @@ Will only run if the boss is alive and if the players are in valid air blocks (s
 
 Same as `hasTags`, but checks if the boss does not have these values.
 
+<details> 
+  <summary>Example</summary>
+  
 ```yml
 eliteScript:
   Example:
