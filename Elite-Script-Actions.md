@@ -715,23 +715,7 @@ Spawns fireworks.
 
 These are the effects the fireworks rocket will show. At least one effect is required. The following are valid effects:
 
-- WHITE
-- SILVER
-- GRAY
-- BLACK
-- RED
-- MAROON
-- YELLOW
-- OLIVE
-- LIME
-- GREEN
-- AQUA
-- TEAL
-- BLUE
-- NAVY
-- FUCHSIA
-- PURPLE
-- ORANGE
+- WHITE, SILVER, GRAY, BLACK, RED, MAROON, YELLOW, OLIVE, LIME, GREEN, AQUA, TEAL, BLUE, NAVY, FUCHSIA, PURPLE, ORANGE
 
 <details> 
   <summary>Example</summary>
