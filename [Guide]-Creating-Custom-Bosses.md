@@ -21,7 +21,6 @@
   * [escapeMessage](#escapemessage)
   * [locationMessage](#locationmessage)
   * [uniqueLootList](#uniquelootlist)
-    + [Special values](#special-values)
   * [dropsEliteMobsLoot](#dropselitemobsloot)
   * [dropsVanillaLoot](#dropsvanillaloot)
   * [trails](#trails)
