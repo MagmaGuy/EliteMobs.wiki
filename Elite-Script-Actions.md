@@ -458,6 +458,9 @@ Strikes lightning. This is a visual effect, if you want damage you should add a 
 |-|:-:|:-:|
 | `target` | [More info here](https://github.com/MagmaGuy/EliteMobs/wiki/Elite-Script-Targets) | ✅ |
 
+<details> 
+  <summary>Example</summary>
+  
 ```yml
 eliteScript:
   Example:
