@@ -524,8 +524,6 @@ eliteScript:
 This will spawn a flame particle and a smoke particle at the boss location.
 </details>
 
-***
-
 #### Moving a particle:
 
 It is possible to set a specific speed for a particle, and it works the same way the Spigot API does. This allows scripters to set a particle to go in a specific direction at a specific speed. It is not possible to make particles change direction midway. This effect is used in the flamethrower enchantment and boss power.
