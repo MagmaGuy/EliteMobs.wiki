@@ -864,8 +864,6 @@ Sets the weather of the world the target is in for a set amount of time.
 | `weather` | Sets the weather type| ✅ |
 | `duration` | Sets the duration of the weather pattern | ✅ |
 
-***
-
 #### weather
 
 The following are valid weather patterns:
