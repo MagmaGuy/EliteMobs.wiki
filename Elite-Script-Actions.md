@@ -73,6 +73,10 @@ location: world,0,64,0,0,0
 ```
 </details>
 
+
+***
+
+
 This has a few special values:
 - If the world name is set to `same_as_boss`, it will replace the world name with the name of the world the boss is currently in:
 
@@ -148,6 +152,7 @@ eliteScript:
 Will set a boss bar saying Hello World to a direct target for 1 second.
 </details>
 
+***
 ### ACTION_BAR_MESSAGE
 
 Sets the action bar message for the targets.
@@ -171,6 +176,8 @@ eliteScript:
 
 Will set the action bar to say Hello World to a direct target.
 </details>
+
+***
 
 ### TITLE_MESSAGE
 
@@ -200,6 +207,8 @@ eliteScript:
 Will set the action bar to say Hello World to a direct target.
 </details>
 
+***
+
 ### POTION_EFFECT
 
 Applies a specific potion effect to the target(s).
@@ -226,6 +235,7 @@ eliteScript:
 This adds a level 1 slowness potion effect to a direct entity for 1 second (20 ticks).
 </details>
 
+***
 
 ### DAMAGE
 
@@ -259,6 +269,8 @@ eliteScript:
   ```
   Sets the damage to be half the amount of base damage the boss would deal to the player, taking damage reductions into account.
 </details>
+
+***
 
 ### RUN_SCRIPT
 
@@ -296,6 +308,8 @@ eliteScript:
 When an elite gets damaged, runs ScriptRunner, which runs Example1 and Example2.
 </details>
 
+***
+
 ### SET_ON_FIRE
 
 Sets a player on fire for the duration.
@@ -319,6 +333,8 @@ eliteScript:
 Sets a direct target on fire for 1 second.
 </details> 
 
+***
+
 ### VISUAL_FREEZE
 
 Gives the frozen visual effect to the player & does its associated damage. This should be combined with a repeating script if you don't want the effect to immediately fade.
@@ -341,6 +357,8 @@ eliteScript:
 ```
 Gives direct targets the freezing visual for 1 second.
 </details> 
+
+***
 
 ### PLACE_BLOCK
 
@@ -368,6 +386,8 @@ Places lava down at the Direct Target's location for 1 second.
 </details>
 
 *Note: If no duration is defined, the block placement is permanent.*
+
+***
 
 ### RUN_COMMAND_AS_PLAYER
 
@@ -403,6 +423,8 @@ Runs a command as a player. Requires the target to be players.
   Makes the player run the say command with Hello world!, meaning they just say "Hello world!"
 </details> 
 
+***
+
 ### RUN_COMMAND_AS_CONSOLE
 
 Runs a command as console.
@@ -424,6 +446,8 @@ Runs a command as console.
 ```
 Makes console broadcast the message "Hello world!"
 </details> 
+
+***
 
 ### STRIKE_LIGHTNING
 
@@ -451,6 +475,8 @@ Spawns particles at the target.
 |-|:-:|:-:|
 | `target` | [More info here](https://github.com/MagmaGuy/EliteMobs/wiki/Elite-Script-Targets) | ✅ |
 | `particles` | Lists the particles that will be spawned | ✅ |
+
+***
 
 #### particles
 
@@ -497,6 +523,8 @@ eliteScript:
 This will spawn a flame particle and a smoke particle at the boss location.
 </details>
 
+***
+
 #### Moving a particle:
 
 It is possible to set a specific speed for a particle, and it works the same way the Spigot API does. This allows scripters to set a particle to go in a specific direction at a specific speed. It is not possible to make particles change direction midway. This effect is used in the flamethrower enchantment and boss power.
@@ -525,6 +553,8 @@ eliteScript:
 This will spawn a flame particle at the boss location that will go up.
 </details>
 
+***
+
 ### SET_MOB_AI
 
 Sets if the mob has AI. In Minecraft, mobs with no AI will not move and will not attack. They can still get damaged, but damaging them will not result in them getting knocked back.
@@ -549,6 +579,8 @@ eliteScript:
 ```
 Sets the boss to not have AI for 2 seconds.
 </details>
+
+***
 
 ### SET_MOB_AWARE
 
@@ -579,6 +611,8 @@ eliteScript:
 Sets the boss to not have awareness for 2 seconds.
 </details>
 
+***
+
 ### PLAY_SOUND
 
 Plays an in-game sound.
@@ -601,6 +635,8 @@ eliteScript:
 ```
 Sets the boss to not have AI for 2 seconds.
 </details>
+
+***
 
 ### PUSH
 
@@ -629,6 +665,8 @@ eliteScript:
 Sets the boss to jump indefinitely.
 </details>
 
+***
+
 ### SUMMON_REINFORCEMENT
 
 Summons reinforcements from EliteMobs Custom Bosses.
@@ -650,6 +688,8 @@ eliteScript:
 Spawns the reinforcement with the filename "my_boss.yml" at the boss location.
 </details>
 
+***
+
 ### SPAWN_FIREWORKS
 
 Spawns fireworks.
@@ -662,6 +702,8 @@ Spawns fireworks.
 | `withTrail` | Sets if the firework rocket will leave a trail | ❌ |
 | `power` | Sets the power of the fireworks | ❌ |
 | `fireworkEffects` | Sets the effects of the fireworks, relating to how long it will take before exploding | ✅ |
+
+***
 
 #### fireworkEffects
 
@@ -705,6 +747,8 @@ eliteScript:
 Spawns fireworks 3 blocks above the boss location with a speed of 0.1 vertically with flicker and trail, and an orange firework effect.
 </details>
 
+***
+
 ### MAKE_INVULNERABLE
 
 Makes a target invulnerable.
@@ -728,6 +772,8 @@ eliteScript:
 ```
   Makes a boss invulnerable for 60 ticks (3 seconds).
 </details>
+
+***
 
 ### TAG
 
@@ -756,6 +802,8 @@ eliteScript:
 Tags the boss with the string "very_sus", which can later be checked through script conditions.
 </details>
 
+***
+
 ### UNTAG
 
 Removes tags from the boss. Check `TAG` to see how tags work.
@@ -781,6 +829,8 @@ eliteScript:
 Removes the tag "very_sus" from the boss, which can later be checked through script conditions.
 </details>
 
+***
+
 ### SET_TIME
 
 Sets the in-game time of the world the target is in.
@@ -805,6 +855,8 @@ eliteScript:
 Sets the time of the world the boss is in to be 0 ticks.
 </details>
 
+***
+
 ### SET_WEATHER
 
 Sets the weather of the world the target is in for a set amount of time.
@@ -814,6 +866,8 @@ Sets the weather of the world the target is in for a set amount of time.
 | `target` | [More info here](https://github.com/MagmaGuy/EliteMobs/wiki/Elite-Script-Targets) | ✅ |
 | `weather` | Sets the weather type| ✅ |
 | `duration` | Sets the duration of the weather pattern | ✅ |
+
+***
 
 #### weather
 
@@ -837,6 +891,8 @@ eliteScript:
 ```
 Sets the weather of the world the boss is in to be thundering for the next minute.
 </details>
+
+***
 
 ### PLAY_ANIMATION
 
