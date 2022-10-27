@@ -6,7 +6,7 @@ Requirements:
 - `target`
 - `shape`
 - `radius`
-- `borderRadius`
+- `borderRadius` - only when using `ZONE_BORDER`
 - `height` - only when using `CYLINDER` for the shape
 
 ## shape
