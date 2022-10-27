@@ -468,6 +468,8 @@ eliteScript:
 Strikes lightning at every player in the same world as the boss.
 </details>
 
+***
+
 ### SPAWN_PARTICLE
 
 Spawns particles at the target.
