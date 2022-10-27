@@ -579,6 +579,20 @@ Pushes a target by a set vector.
 
 Vectors are defined by `vValue: x,y,z`. As an example, if you want the target to be pushed upwards, you can do `vValue: 0,0.3,0`.
 
+```yml
+eliteScript:
+  Example:
+    Actions:
+    - action: PUSH
+      wait: 3
+      target: SELF
+      vValue: 0,.3,0
+      times: 300
+      repeatEvery: 10
+```
+Sets the boss to jump indefinitely.
+</details>
+
 ### SUMMON_REINFORCEMENT
 
 Summons reinforcements from EliteMobs Custom Bosses.
@@ -588,6 +602,17 @@ Summons reinforcements from EliteMobs Custom Bosses.
 | `target` | [More info here](https://github.com/MagmaGuy/EliteMobs/wiki/Elite-Script-Targets) | ✅ |
 | `sValue` | Sets the filename of the Custom Boss reinforcement | ✅ |
 | `duration` | Sets the duration of the reinforcement (ticks) | ❌ |
+
+```yml
+eliteScript:
+  Example:
+    Actions:
+    - action: SUMMON_REINFORCEMENT
+      target: SELF
+      sValue: my_boss.yml
+```
+Spawns the reinforcement with the filename "my_boss.yml" at the boss location.
+</details>
 
 ### SPAWN_FIREWORKS
 
