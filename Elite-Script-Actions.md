@@ -415,6 +415,7 @@ Spawns particles at the target.
 | Values | Details | Mandatory |
 |-|:-:|:-:|
 | `target` | [More info here](https://github.com/MagmaGuy/EliteMobs/wiki/Elite-Script-Targets) | ✅ |
+| `particles` | Lists the particles that will be spawned | ✅ |
 
 #### particles
 
