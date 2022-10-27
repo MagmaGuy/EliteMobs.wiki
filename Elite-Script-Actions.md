@@ -702,8 +702,6 @@ Spawns fireworks.
 | `power` | Sets the power of the fireworks | ❌ |
 | `fireworkEffects` | Sets the effects of the fireworks, relating to how long it will take before exploding | ✅ |
 
-***
-
 #### fireworkEffects
 
 These are the effects the fireworks rocket will show. At least one effect is required. The following are valid effects:
