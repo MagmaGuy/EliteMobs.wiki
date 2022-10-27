@@ -73,9 +73,7 @@ location: world,0,64,0,0,0
 ```
 </details>
 
-
 ***
-
 
 This has a few special values:
 - If the world name is set to `same_as_boss`, it will replace the world name with the name of the world the boss is currently in:
@@ -102,6 +100,8 @@ eliteScript:
 
 This would teleport all players in the same world as the boss to the coordinates 0, 64, 0 of that world upon its death.
 
+***
+
 ### MESSAGE
 
 Sends a message to the target(s).
@@ -125,6 +125,8 @@ eliteScript:
 
 Will send a message to all online players.
 </details>
+
+***
 
 ### BOSS_BAR_MESSAGE
 
@@ -153,6 +155,7 @@ Will set a boss bar saying Hello World to a direct target for 1 second.
 </details>
 
 ***
+
 ### ACTION_BAR_MESSAGE
 
 Sets the action bar message for the targets.
