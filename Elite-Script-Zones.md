@@ -39,7 +39,7 @@ radius: 5.0
 
 ## borderRadius
 
-Sets the radius of the border. This is a special value for scripters wishing to use ZONE_BORDER. `borderRadius` creates a second shape which is subtracted to the original shape. This means that if you want a border with a thickness of 1 block and you have `radius: 10` then you should have `borderRadius: 9`. If you want a thickness of 2 blocks, use `borderRadius: 8`.
+Sets the radius of the border. This is a special value for scripters wishing to use ZONE_BORDER. `borderRadius` creates a second shape which is subtracted from the original shape. This means that if you want a border with a thickness of 1 block and you have `radius: 10` then you should have `borderRadius: 9`. If you want a thickness of 2 blocks, use `borderRadius: 8`.
 
 <details> 
   <summary>Example</summary>
