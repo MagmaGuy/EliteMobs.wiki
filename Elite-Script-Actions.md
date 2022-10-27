@@ -1,3 +1,38 @@
+- [Actions](#actions)
+  * [Shared attributes](#shared-attributes)
+  * [Action types](#action-types)
+    + [TELEPORT](#teleport)
+    + [MESSAGE](#message)
+    + [BOSS_BAR_MESSAGE](#boss-bar-message)
+    + [ACTION_BAR_MESSAGE](#action-bar-message)
+    + [TITLE_MESSAGE](#title-message)
+    + [POTION_EFFECT](#potion-effect)
+    + [DAMAGE](#damage)
+    + [RUN_SCRIPT](#run-script)
+    + [SET_ON_FIRE](#set-on-fire)
+    + [VISUAL_FREEZE](#visual-freeze)
+    + [PLACE_BLOCK](#place-block)
+    + [RUN_COMMAND_AS_PLAYER](#run-command-as-player)
+    + [RUN_COMMAND_AS_CONSOLE](#run-command-as-console)
+    + [STRIKE_LIGHTNING](#strike-lightning)
+    + [SPAWN_PARTICLE](#spawn-particle)
+    + [SET_MOB_AI](#set-mob-ai)
+    + [SET_MOB_AWARE](#set-mob-aware)
+    + [PLAY_SOUND](#play-sound)
+    + [PUSH](#push)
+    + [SUMMON_REINFORCEMENT](#summon-reinforcement)
+    + [SPAWN_FIREWORKS](#spawn-fireworks)
+    + [MAKE_INVULNERABLE](#make-invulnerable)
+    + [TAG](#tag)
+    + [UNTAG](#untag)
+    + [SET_TIME](#set-time)
+    + [SET_WEATHER](#set-weather)
+    + [PLAY_ANIMATION](#play-animation)
+- [Multiple actions](#multiple-actions)
+
+<small><i><a href='http://ecotrust-canada.github.io/markdown-toc/'>Table of contents generated with markdown-toc</a></i></small>
+
+
 # Actions
 
 Actions are at the core of the script. These determine what the script does and allows you to set custom intervals.
