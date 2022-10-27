@@ -73,8 +73,6 @@ location: world,0,64,0,0,0
 ```
 </details>
 
-***
-
 This has a few special values:
 - If the world name is set to `same_as_boss`, it will replace the world name with the name of the world the boss is currently in:
 
