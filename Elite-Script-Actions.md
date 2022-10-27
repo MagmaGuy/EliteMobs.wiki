@@ -653,6 +653,9 @@ Pushes a target by a set vector.
 
 Vectors are defined by `vValue: x,y,z`. As an example, if you want the target to be pushed upwards, you can do `vValue: 0,0.3,0`.
 
+<details> 
+  <summary>Example</summary>
+  
 ```yml
 eliteScript:
   Example:
@@ -679,6 +682,9 @@ Summons reinforcements from EliteMobs Custom Bosses.
 | `sValue` | Sets the filename of the Custom Boss reinforcement | ✅ |
 | `duration` | Sets the duration of the reinforcement (ticks) | ❌ |
 
+<details> 
+  <summary>Example</summary>
+  
 ```yml
 eliteScript:
   Example:
