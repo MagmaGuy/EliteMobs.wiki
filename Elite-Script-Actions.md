@@ -432,6 +432,54 @@ Particles have their own special settings, which go as follows:
 
 *(3) Only for the `DUST_COLOR_TRANSITION` `particle`*
 
+It is important to note that one SPAWN_PARTICLE script can spawn multiple particles. Each particle can then have its own configuration fields within the SPAWN_PARTICLE action. Here is an example:
+
+<details> 
+  <summary>Example</summary>
+  
+```yml
+eliteScript:
+  Example:
+    Actions:
+    - action: SPAWN_PARTICLE
+      target: SELF
+      particles:
+        - particle: FLAME
+          speed: 0.5
+        - particle: SMOKE_NORMAL
+          speed: 0.1
+```
+This will spawn a flame particle and a smoke particle at the boss location.
+</details>
+
+#### Moving a particle:
+
+It is possible to set a specific speed for a particle, and it works the same way the Spigot API does. This allows scripters to set a particle to go in a specific direction at a specific speed. It is not possible to make particles change direction midway. This effect is used in the flamethrower enchantment and boss power.
+
+To move a particle, set `amount: 0`. This will signal to Minecraft that the `x`, `y` and `z` values are actually a vector. This vector sets the direction toward which your particle will go.
+
+Let's say that you want a `FLAME` particle to go up. To do this, you want a positive `y` value, and nothing else. Finally, you will want to set the velocity to what you want the speed to be. Here is a full example:
+
+<details> 
+  <summary>Example</summary>
+  
+```yml
+eliteScript:
+  Example:
+    Actions:
+    - action: SPAWN_PARTICLE
+      target: SELF
+      particles:
+        -  particle: FLAME
+          amount: 0
+          x: 0
+          y: 1
+          z: 0
+          speed: 0.5
+```
+This will spawn a flame particle at the boss location that will go up.
+</details>
+
 ### SET_MOB_AI
 
 Sets if the mob has AI. In Minecraft, mobs with no AI will not move and will not attack. They can still get damaged, but damaging them will not result in them getting knocked back.
@@ -495,6 +543,50 @@ Spawns fireworks.
 | Values | Details | Mandatory |
 |-|:-:|:-:|
 | `target` | [More info here](https://github.com/MagmaGuy/EliteMobs/wiki/Elite-Script-Targets) | ✅ |
+| `vValue` | Sets the velocity of the fireworks rocket | ✅ |
+| `flicker` | Sets if the firework particles will flicker | ❌ |
+| `withTrail` | Sets if the firework rocket will leave a trail | ❌ |
+| `power` | Sets the power of the fireworks | ❌ |
+| `fireworkEffects` | Sets the effects of the fireworks, relating to how long it will take before exploding | ✅ |
+
+#### fireworkEffects
+
+These are the effects the fireworks rocket will show. At least one effect is required. The following are valid effects:
+
+- WHITE
+- SILVER
+- GRAY
+- BLACK
+- RED
+- MAROON
+- YELLOW
+- OLIVE
+- LIME
+- GREEN
+- AQUA
+- TEAL
+- BLUE
+- NAVY
+- FUCHSIA
+- PURPLE
+- ORANGE
+
+```yml
+eliteScript:
+  Example:
+    Actions:
+    - action: SPAWN_FIREWORKS
+      target: SELF
+      offset: 0,3,0
+      vValue: 0,.1,0
+      flicker: true
+      withTrail: true
+      power: 1
+      fireworkEffects:
+      - [ORANGE, RED]
+```
+Spawns fireworks 3 blocks above the boss location with a speed of 0.1 vertically with flicker and trail, and an orange firework effect.
+</details>
 
 ### MAKE_INVULNERABLE
 
@@ -535,7 +627,7 @@ Adds tags to the boss. Tags are just Strings, or words, that scripters can defin
 <details> 
   <summary>Example</summary>
   
-  ```yml
+```yml
 eliteScript:
   Example:
     Actions:
@@ -543,8 +635,8 @@ eliteScript:
       target: SELF
       tags:
       - very_sus
-  ```
-  Tags the boss with the string "very_sus", which can later be checked through script conditions.
+```
+Tags the boss with the string "very_sus", which can later be checked through script conditions.
 </details>
 
 ### UNTAG
@@ -560,7 +652,7 @@ Removes tags from the boss. Check `TAG` to see how tags work.
 <details> 
   <summary>Example</summary>
   
-  ```yml
+```yml
 eliteScript:
   Example:
     Actions:
@@ -568,8 +660,88 @@ eliteScript:
       target: SELF
       tags:
       - very_sus
-  ```
-  Removes the tag "very_sus" from the boss, which can later be checked through script conditions.
+```
+Removes the tag "very_sus" from the boss, which can later be checked through script conditions.
+</details>
+
+### SET_TIME
+
+Sets the in-game time of the world the target is in.
+
+| Values | Details | Mandatory |
+|-|:-:|:-:|
+| `target` | [More info here](https://github.com/MagmaGuy/EliteMobs/wiki/Elite-Script-Targets) | ✅ |
+| `time` | Sets the time | ✅ |
+
+
+<details> 
+  <summary>Example</summary>
+  
+```yml
+eliteScript:
+  Example:
+    Actions:
+    - action: SET_TIME
+      target: SELF
+      time: 0
+```
+Sets the time of the world the boss is in to be 0 ticks.
+</details>
+
+### SET_WEATHER
+
+Sets the weather of the world the target is in for a set amount of time.
+
+| Values | Details | Mandatory |
+|-|:-:|:-:|
+| `target` | [More info here](https://github.com/MagmaGuy/EliteMobs/wiki/Elite-Script-Targets) | ✅ |
+| `weather` | Sets the weather type| ✅ |
+| `duration` | Sets the duration of the weather pattern | ✅ |
+
+#### weather
+
+The following are valid weather patterns:
+
+- `CLEAR` - Sets the weather to be clear
+- `PRECIPITATION` - Sets the weather to rain / snow, depending on the biome, location height and other vanilla Minecraft considerations.
+- `THUNDER`- Sets the weather to thunderstorm
+
+<details> 
+  <summary>Example</summary>
+  
+```yml
+eliteScript:
+  Example:
+    Actions:
+    - action: SET_WEATHER
+      target: SELF
+      weather: THUNDER
+      duration: 1200
+```
+Sets the weather of the world the boss is in to be thundering for the next minute.
+</details>
+
+### PLAY_ANIMATION
+
+Plays the specified animation for a Custom Model using Model Engine. Requires Model Engine and a valid Custom Model to be on the target that runs the animation.
+
+| Values | Details | Mandatory |
+|-|:-:|:-:|
+| `target` | [More info here](https://github.com/MagmaGuy/EliteMobs/wiki/Elite-Script-Targets) | ✅ |
+| `sValue` | Sets the name of the animation| ✅ |
+
+<details> 
+  <summary>Example</summary>
+  
+```yml
+eliteScript:
+  Example:
+    Actions:
+    - action: PLAY_ANIMATION
+      target: SELF
+      sValue: "fortnite_dance"
+```
+Sets the boss to play the fortnite_dance animation. Requires the server to have Model Engine, the boss to have a custom disguise and the custom disguise to have an animation called "fortnite_dance".
 </details>
 
 # Multiple actions
