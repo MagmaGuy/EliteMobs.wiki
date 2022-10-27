@@ -203,7 +203,6 @@ This is how you can damage entities as other entities.
 | `target` | [More info here](https://github.com/MagmaGuy/EliteMobs/wiki/Elite-Script-Targets) | ✅ |
 | `multiplier` | Damage multiplier | ✅ |
 
-
 #### multiplier
 
 Sets the damage multiplier of the boss for the effect.
@@ -399,6 +398,16 @@ Strikes lightning. This is a visual effect, if you want damage you should add a 
 |-|:-:|:-:|
 | `target` | [More info here](https://github.com/MagmaGuy/EliteMobs/wiki/Elite-Script-Targets) | ✅ |
 
+```yml
+eliteScript:
+  Example:
+    Actions
+    - action: STRIKE_LIGHTNING
+      target: WORLD_PLAYERS
+```
+Strikes lightning at every player in the same world as the boss.
+</details>
+
 ### SPAWN_PARTICLE
 
 Spawns particles at the target.
@@ -490,6 +499,21 @@ Sets if the mob has AI. In Minecraft, mobs with no AI will not move and will not
 | `bValue` | Sets whether the boss has AI | ✅ |
 | `duration` | Sets the of the value set (ticks) | ❌ |
 
+<details> 
+  <summary>Example</summary>
+  
+```yml
+eliteScript:
+  Example:
+    Actions
+    - action: SET_MOB_AI
+      target: SELF
+      bValue: false
+      duration: 40
+```
+Sets the boss to not have AI for 2 seconds.
+</details>
+
 ### SET_MOB_AWARE
 
 Sets if the mob is aware. In Minecraft, mobs that are not aware will not move to new locations and will not attack. They can still get damaged, and they will get knocked back.
@@ -504,6 +528,21 @@ This means you can use unaware mobs to move to defined locations, unlike mobs wi
 | `bValue` | Sets whether the is aware | ✅ |
 | `duration` | Sets the of the value set (ticks) | ❌ |
 
+<details> 
+  <summary>Example</summary>
+  
+```yml
+eliteScript:
+  Example:
+    Actions
+    - action: SET_MOB_AWARE
+      target: SELF
+      bValue: false
+      duration: 40
+```
+Sets the boss to not have awareness for 2 seconds.
+</details>
+
 ### PLAY_SOUND
 
 Plays an in-game sound.
@@ -512,6 +551,20 @@ Plays an in-game sound.
 |-|:-:|:-:|
 | `target` | [More info here](https://github.com/MagmaGuy/EliteMobs/wiki/Elite-Script-Targets) | ✅ |
 | `sValue` | Sets the name of the sound to be played | ✅ |
+
+<details> 
+  <summary>Example</summary>
+  
+```yml
+eliteScript:
+  Example:
+    Actions
+    - action: PLAY_SOUND
+      target: SELF
+      sValue: minecraft:block.bell.resonate
+```
+Sets the boss to not have AI for 2 seconds.
+</details>
 
 ### PUSH
 
@@ -571,6 +624,9 @@ These are the effects the fireworks rocket will show. At least one effect is req
 - PURPLE
 - ORANGE
 
+<details> 
+  <summary>Example</summary>
+  
 ```yml
 eliteScript:
   Example:
