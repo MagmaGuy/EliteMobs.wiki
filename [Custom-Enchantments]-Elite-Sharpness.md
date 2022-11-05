@@ -1,3 +1,0 @@
-Elite Sharpness increases the damage dealt to Elite Mobs and only Elite Mobs. It also counts towards increasing a player's threat tier, meaning that it also increases the level of Elite Mobs spawned around a player.
-
-Items only start gaining Elite Sharpness once they've gone over the vanilla limits for the Sharpness enchantments (level 5). All subsequent levels are increased by 1, meaning that an item with sharpness 5 and elite sharpness 10 will count as a sharpness 15 weapon for Elite Mobs, but will only count as a sharpness 5 sword for any other mob.
