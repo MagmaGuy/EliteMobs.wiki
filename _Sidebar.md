@@ -25,7 +25,7 @@
     *   [Dungeons](https://github.com/MagmaGuy/EliteMobs/wiki/Dungeons)
     *   [How damage works](https://github.com/MagmaGuy/EliteMobs/wiki/Damage-System)
 *   Custom Enchantments
-    *   [List of Custom Enchantments](https://github.com/MagmaGuy/EliteMobs/wiki/Custom-Enchantments-List#Soulbind)
+    *   [List of Custom Enchantments](https://github.com/MagmaGuy/EliteMobs/wiki/Custom-Enchantments-List)
     *   [Soulbind](https://github.com/MagmaGuy/EliteMobs/wiki/%5BCustom-Enchantments%5D-Soulbind)
 *   Mechanics
     *   [Guild tier loot limiter](https://github.com/MagmaGuy/EliteMobs/wiki/%5BMechanic%5D-Guild-tier-loot-limiter)
