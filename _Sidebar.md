@@ -25,14 +25,7 @@
     *   [Dungeons](https://github.com/MagmaGuy/EliteMobs/wiki/Dungeons)
     *   [How damage works](https://github.com/MagmaGuy/EliteMobs/wiki/Damage-System)
 *   Custom Enchantments
-    *   [Critical Strikes](https://github.com/MagmaGuy/EliteMobs/wiki/%5BCustom-Enchantments%5D-Critical-Strikes)
-    *   [Drilling](https://github.com/MagmaGuy/EliteMobs/wiki/%5BCustom-Enchantments%5D-Drilling)
-    *   [Elite Protection](https://github.com/MagmaGuy/EliteMobs/wiki/%5BCustom-Enchantments%5D-Elite-Protection)
-    *   [Elite Sharpness](https://github.com/MagmaGuy/EliteMobs/wiki/%5BCustom-Enchantments%5D-Elite-Sharpness)
-    *   [Flamethrower](https://github.com/MagmaGuy/EliteMobs/wiki/%5BCustom-Enchantments%5D-Flamethrower)
-    *   [Hunter](https://github.com/MagmaGuy/EliteMobs/wiki/%5BCustom-Enchantments%5D-Hunter)
-    *   [Ice Breaker](https://github.com/MagmaGuy/EliteMobs/wiki/%5BCustom-Enchantments%5D-Ice-Breaker)
-    *   [Meteor Shower](https://github.com/MagmaGuy/EliteMobs/wiki/%5BCustom-Enchantments%5D-Meteor-Shower)
+    *   [List of Custom Enchantments](https://github.com/MagmaGuy/EliteMobs/wiki/Custom-Enchantments-List#Soulbind)
     *   [Soulbind](https://github.com/MagmaGuy/EliteMobs/wiki/%5BCustom-Enchantments%5D-Soulbind)
 *   Mechanics
     *   [Guild tier loot limiter](https://github.com/MagmaGuy/EliteMobs/wiki/%5BMechanic%5D-Guild-tier-loot-limiter)
