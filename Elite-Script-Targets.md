@@ -70,7 +70,8 @@ eliteScript:
       local: 1200
       global: 1200
     Zone:
-      target: SELF
+      Target:
+        targetType: SELF
       radius: 4.0
       shape: CYLINDER
       height: 1
@@ -78,7 +79,8 @@ eliteScript:
       borderRadius: 3.0
     Actions:
     - action: SPAWN_PARTICLE
-      target: ZONE_BORDER
+      Target:
+        targetType: ZONE_BORDER
       times: 48
       repeatevery: 10
       particles:
