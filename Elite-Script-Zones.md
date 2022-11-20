@@ -13,9 +13,14 @@ Requirements:
 
 Sets the shape of the zone. Valid shapes:
 
-- `CYLINDER`
-- `SPHERE`
-- `DOME`
+| Shape Type | Details | Animatable |
+|--------------|:-----------:|:-----------:|
+| `CYLINDER` | Cylindrical shape | ❌ |
+| `SPHERE` | Spherical shape | ❌ |
+| `DOME` | Dome shape (half sphere) | ❌ |
+| `STATIC_RAY` | A fixed line between two points | ❌ |
+| `ROTATING_RAY` | A rotating line between two points | ✅ |
+| `TRANSLATING_RAY` | A line that moves between two initial points to two final points | ✅ |
 
 <details> 
   <summary>Example</summary>
