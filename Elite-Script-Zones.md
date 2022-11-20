@@ -59,9 +59,6 @@ shape: CYLINDER
 |--------------|:-----------:|:-----------:|
 | `target`| Sets the location for the first point of the line | ✅ |
 | `shape` | Shape | ✅ |
-| `radius` | Radius | ❌ |
-| `borderRadius` | Border radius | ❌ |
-| `height` | Height | ❌ |
 | `finalTarget` | Final target | ❌ |
 | `target2` | Final target | ❌ |
 | `finalTarget2` | Final target 2 | ❌ |
@@ -72,9 +69,6 @@ shape: CYLINDER
 |--------------|:-----------:|:-----------:|
 | `target`| Sets the location for the first point of the line | ✅ |
 | `shape` | Shape | ✅ |
-| `radius` | Radius | ❌ |
-| `borderRadius` | Border radius | ❌ |
-| `height` | Height | ❌ |
 | `finalTarget` | Final target | ❌ |
 | `target2` | Final target | ❌ |
 | `finalTarget2` | Final target 2 | ❌ |
@@ -85,9 +79,6 @@ shape: CYLINDER
 |--------------|:-----------:|:-----------:|
 | `target`| Sets the location for the first point of the line | ✅ |
 | `shape` | Shape | ✅ |
-| `radius` | Radius | ❌ |
-| `borderRadius` | Border radius | ❌ |
-| `height` | Height | ❌ |
 | `finalTarget` | Final target | ❌ |
 | `target2` | Final target | ❌ |
 | `finalTarget2` | Final target 2 | ❌ |
