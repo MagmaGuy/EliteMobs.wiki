@@ -8,12 +8,12 @@ Sets the shape of the zone. Valid shapes:
 
 | Shape Type | Details | Animatable |
 |--------------|:-----------:|:-----------:|
-| `CYLINDER` | Cylindrical shape | ❌ |
-| `SPHERE` | Spherical shape | ❌ |
-| `DOME` | Dome shape (half sphere) | ❌ |
-| `STATIC_RAY` | A fixed line between two points | ❌ |
-| `ROTATING_RAY` | A rotating line between two points | ✅ |
-| `TRANSLATING_RAY` | A line that moves between two initial points to two final points | ✅ |
+| [`CYLINDER`](#CYLINDER) | Cylindrical shape | ❌ |
+| [`SPHERE`](#SPHERE) | Spherical shape | ❌ |
+| [`DOME`](#DOME) | Dome shape (half sphere) | ❌ |
+| [`STATIC_RAY`](#STATIC_RAY) | A fixed line between two points | ❌ |
+| [`ROTATING_RAY`](#ROTATING_RAY) | A rotating line between two points | ✅ |
+| [`TRANSLATING_RAY`](#TRANSLATING_RAY) | A line that moves between two initial points to two final points | ✅ |
 
 <details> 
   <summary>Example</summary>
@@ -28,17 +28,17 @@ shape: CYLINDER
 | Key | Details | Always mandatory |
 |--------------|:-----------:|:-----------:|
 | `target`| Sets the location for the center of the sphere | ✅ |
-| `shape` | Shape | ✅ |
+| `shape` | Sets the shape of the zone. Should be `SPHERE` | ✅ |
 | `radius` | Radius | ❌ |
 | `borderRadius` | Border radius | ❌ |
 | `height` | Height | ❌ |
 
 ### CYLINDER
 
-| Key | Details | Always mandatory |
+| Key | Details | Mandatory |
 |--------------|:-----------:|:-----------:|
-| `target`| Sets the location for the center of the cylinder| ✅ |
-| `shape` | Shape | ✅ |
+| `target`| Sets the location for the center of the cylinder | ✅ |
+| `shape` | Sets the shape of the zone. Should be `CYLINDER` | ✅ |
 | `radius` | Radius | ❌ |
 | `borderRadius` | Border radius | ❌ |
 | `height` | Height | ❌ |
@@ -48,7 +48,7 @@ shape: CYLINDER
 | Key | Details | Always mandatory |
 |--------------|:-----------:|:-----------:|
 | `target`| Sets the location for the center of the dome| ✅ |
-| `shape` | Shape | ✅ |
+| `shape` | Sets the shape of the zone. Should be `DOME` | ✅ |
 | `radius` | Radius | ❌ |
 | `borderRadius` | Border radius | ❌ |
 | `height` | Height | ❌ |
@@ -58,27 +58,28 @@ shape: CYLINDER
 | Key | Details | Always mandatory |
 |--------------|:-----------:|:-----------:|
 | `target`| Sets the location for the first point of the line | ✅ |
-| `shape` | Shape | ✅ |
-| `finalTarget` | Final target | ❌ |
-| `target2` | Final target | ❌ |
-| `finalTarget2` | Final target 2 | ❌ |
+| `target2` | Sets the location for the last point of the line | ✅ |
+| `shape` | Sets the shape of the zone. Should be `STATIC_RAY` | ✅ |
 
 ### ROTATING_RAY
 
 | Key | Details | Always mandatory |
 |--------------|:-----------:|:-----------:|
 | `target`| Sets the location for the first point of the line | ✅ |
-| `shape` | Shape | ✅ |
-| `finalTarget` | Final target | ❌ |
-| `target2` | Final target | ❌ |
-| `finalTarget2` | Final target 2 | ❌ |
+| `target2` | Sets the location for the last point of the line | ✅ |
+| `shape` | Sets the shape of the zone. Should be `ROTATING_RAY` | ✅ |
+| `animationDuration` | Sets, in ticks, the amount of time for the rotation | ✅ |
+| `pitchPreRotation` | Applies an initial rotation to the pitch before the animation | ❌ |
+| `yawPreRotation` | Applies an initial rotation to the yaw before the animation | ❌ |
+| `pitchRotation` | Sets the pitch rotation for the animation | ❌ |
+| `yawRotation` | Sets the yaw rotation for the animation | ❌ |
 
 ### TRANSLATING_RAY
 
 | Key | Details | Always mandatory |
 |--------------|:-----------:|:-----------:|
 | `target`| Sets the location for the first point of the line | ✅ |
-| `shape` | Shape | ✅ |
+| `shape` | Sets the shape of the zone. Should be `TRANSLATING_RAY` | ✅ |
 | `finalTarget` | Final target | ❌ |
 | `target2` | Final target | ❌ |
 | `finalTarget2` | Final target 2 | ❌ |
