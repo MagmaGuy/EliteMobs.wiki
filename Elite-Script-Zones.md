@@ -25,10 +25,10 @@ shape: CYLINDER
 
 ### SPHERE
 
-| Key | Details | Always mandatory |
+| Key | Details | Mandatory |
 |--------------|:-----------:|:-----------:|
-| `target`| Sets the location for the center of the sphere | ✅ |
 | `shape` | Sets the shape of the zone. Should be `SPHERE` | ✅ |
+| `target`| Sets the location for the center of the sphere | ✅ |
 | `radius` | Radius | ❌ |
 | `borderRadius` | Border radius | ❌ |
 | `height` | Height | ❌ |
@@ -37,37 +37,37 @@ shape: CYLINDER
 
 | Key | Details | Mandatory |
 |--------------|:-----------:|:-----------:|
-| `target`| Sets the location for the center of the cylinder | ✅ |
 | `shape` | Sets the shape of the zone. Should be `CYLINDER` | ✅ |
+| `target`| Sets the location for the center of the cylinder | ✅ |
 | `radius` | Radius | ❌ |
 | `borderRadius` | Border radius | ❌ |
 | `height` | Height | ❌ |
 
 ### DOME
 
-| Key | Details | Always mandatory |
+| Key | Details | Mandatory |
 |--------------|:-----------:|:-----------:|
-| `target`| Sets the location for the center of the dome| ✅ |
 | `shape` | Sets the shape of the zone. Should be `DOME` | ✅ |
+| `target`| Sets the location for the center of the dome| ✅ |
 | `radius` | Radius | ❌ |
 | `borderRadius` | Border radius | ❌ |
 | `height` | Height | ❌ |
 
 ### STATIC_RAY
 
-| Key | Details | Always mandatory |
+| Key | Details | Mandatory |
 |--------------|:-----------:|:-----------:|
+| `shape` | Sets the shape of the zone. Should be `STATIC_RAY` | ✅ |
 | `target`| Sets the location for the first point of the line | ✅ |
 | `target2` | Sets the location for the last point of the line | ✅ |
-| `shape` | Sets the shape of the zone. Should be `STATIC_RAY` | ✅ |
 
 ### ROTATING_RAY
 
-| Key | Details | Always mandatory |
+| Key | Details | Mandatory |
 |--------------|:-----------:|:-----------:|
+| `shape` | Sets the shape of the zone. Should be `ROTATING_RAY` | ✅ |
 | `target`| Sets the location for the first point of the line | ✅ |
 | `target2` | Sets the location for the last point of the line | ✅ |
-| `shape` | Sets the shape of the zone. Should be `ROTATING_RAY` | ✅ |
 | `animationDuration` | Sets, in ticks, the amount of time for the rotation | ✅ |
 | `pitchPreRotation` | Applies an initial rotation to the pitch before the animation | ❌ |
 | `yawPreRotation` | Applies an initial rotation to the yaw before the animation | ❌ |
@@ -76,13 +76,13 @@ shape: CYLINDER
 
 ### TRANSLATING_RAY
 
-| Key | Details | Always mandatory |
+| Key | Details | Mandatory |
 |--------------|:-----------:|:-----------:|
-| `target`| Sets the location for the first point of the line | ✅ |
 | `shape` | Sets the shape of the zone. Should be `TRANSLATING_RAY` | ✅ |
-| `finalTarget` | Final target | ❌ |
-| `target2` | Final target | ❌ |
-| `finalTarget2` | Final target 2 | ❌ |
+| `target`| Sets the location for the first point of the line | ✅ |
+| `finalTarget` | Sets the location of the destination for the first point of the line | ✅ |
+| `target2` | Sets the location for the second point of the line | ✅ |
+| `finalTarget2` | Sets the location of the destination for the second point of the line | ✅ |
 
 ## radius
 
