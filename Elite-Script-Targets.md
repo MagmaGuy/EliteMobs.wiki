@@ -11,6 +11,7 @@ The following are all the valid targets:
 | `ALL_PLAYERS` | Players in the server | ❌ |
 | `DIRECT_TARGET` | Players in event | [Requires compatible event](https://github.com/MagmaGuy/EliteMobs/wiki/Elite-Script-Events) |
 | `SELF` | Elite using power | ❌ |
+| `SELF_SPAWN` | Targets the spawn location of a boss| ❌ |
 | `LOCATION` | Specific location | Requires `location` |
 | `LOCATIONS` | Several specific locations | Requires `locations`|
 | `ZONE_FULL` | Targets inside of zone | [Requires `Zone`](https://github.com/MagmaGuy/EliteMobs/wiki/Elite-Script-Zones) |
