@@ -1,13 +1,18 @@
 # Zone
 
-Zones are a little bit more complex to understand allow admins to create far more complex powers. Zones are set on each individual script, and there can only be one zone per script. Zones use targets to set where the zone will appear (usually `SELF` or `NEARBY_PLAYERS`) and allow actions to target the zone through `ZONE_FULL` and `ZONE_BORDER`. Let's go over how this works:
+Zones are locations defined by a shape that can be used as targets by scripters to run any kind of action. Only one zone can be set per script. To target zones, the target type `ZONE_FULL` or `ZONE_BORDER` can be used. Zones themselves also use [Script Targets](https://github.com/MagmaGuy/EliteMobs/wiki/Elite-Script-Targets) to define were the zone will appear. Let's go over how this works:
 
-Requirements:
-- `target`
-- `shape`
-- `radius`
-- `borderRadius` - only when using `ZONE_BORDER`
-- `height` - only when using `CYLINDER` for the shape
+
+| Key | Details | Always mandatory |
+|--------------|:-----------:|:-----------:|
+| `target`| Target | ✅ |
+| `shape` | Shape | ✅ |
+| `radius` | Radius | ❌ |
+| `borderRadius` | Border radius | ❌ |
+| `height` | Height | ❌ |
+| `finalTarget` | Final target | ❌ |
+| `target2` | Final target | ❌ |
+| `finalTarget2` | Final target 2 | ❌ |
 
 ## shape
 
