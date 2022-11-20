@@ -1,18 +1,6 @@
 # Zone
 
-Zones are locations defined by a shape that can be used as targets by scripters to run any kind of action. Only one zone can be set per script. To target zones, the target type `ZONE_FULL` or `ZONE_BORDER` can be used. Zones themselves also use [Script Targets](https://github.com/MagmaGuy/EliteMobs/wiki/Elite-Script-Targets) to define were the zone will appear. Let's go over how this works:
-
-
-| Key | Details | Always mandatory |
-|--------------|:-----------:|:-----------:|
-| `target`| Target | ✅ |
-| `shape` | Shape | ✅ |
-| `radius` | Radius | ❌ |
-| `borderRadius` | Border radius | ❌ |
-| `height` | Height | ❌ |
-| `finalTarget` | Final target | ❌ |
-| `target2` | Final target | ❌ |
-| `finalTarget2` | Final target 2 | ❌ |
+Zones are locations defined by a shape that can be used as targets by scripters to run any kind of action. Only one zone can be set per script. To target zones, the target type `ZONE_FULL` or `ZONE_BORDER` can be used. Zones themselves also use [Script Targets](https://github.com/MagmaGuy/EliteMobs/wiki/Elite-Script-Targets) to define were the zone will appear.
 
 ## shape
 
@@ -34,6 +22,75 @@ Sets the shape of the zone. Valid shapes:
 shape: CYLINDER
 ```
 </details>
+
+### SPHERE
+
+| Key | Details | Always mandatory |
+|--------------|:-----------:|:-----------:|
+| `target`| Sets the location for the center of the sphere | ✅ |
+| `shape` | Shape | ✅ |
+| `radius` | Radius | ❌ |
+| `borderRadius` | Border radius | ❌ |
+| `height` | Height | ❌ |
+
+### CYLINDER
+
+| Key | Details | Always mandatory |
+|--------------|:-----------:|:-----------:|
+| `target`| Sets the location for the center of the cylinder| ✅ |
+| `shape` | Shape | ✅ |
+| `radius` | Radius | ❌ |
+| `borderRadius` | Border radius | ❌ |
+| `height` | Height | ❌ |
+
+### DOME
+
+| Key | Details | Always mandatory |
+|--------------|:-----------:|:-----------:|
+| `target`| Sets the location for the center of the dome| ✅ |
+| `shape` | Shape | ✅ |
+| `radius` | Radius | ❌ |
+| `borderRadius` | Border radius | ❌ |
+| `height` | Height | ❌ |
+
+### STATIC_RAY
+
+| Key | Details | Always mandatory |
+|--------------|:-----------:|:-----------:|
+| `target`| Sets the location for the first point of the line | ✅ |
+| `shape` | Shape | ✅ |
+| `radius` | Radius | ❌ |
+| `borderRadius` | Border radius | ❌ |
+| `height` | Height | ❌ |
+| `finalTarget` | Final target | ❌ |
+| `target2` | Final target | ❌ |
+| `finalTarget2` | Final target 2 | ❌ |
+
+### ROTATING_RAY
+
+| Key | Details | Always mandatory |
+|--------------|:-----------:|:-----------:|
+| `target`| Sets the location for the first point of the line | ✅ |
+| `shape` | Shape | ✅ |
+| `radius` | Radius | ❌ |
+| `borderRadius` | Border radius | ❌ |
+| `height` | Height | ❌ |
+| `finalTarget` | Final target | ❌ |
+| `target2` | Final target | ❌ |
+| `finalTarget2` | Final target 2 | ❌ |
+
+### TRANSLATING_RAY
+
+| Key | Details | Always mandatory |
+|--------------|:-----------:|:-----------:|
+| `target`| Sets the location for the first point of the line | ✅ |
+| `shape` | Shape | ✅ |
+| `radius` | Radius | ❌ |
+| `borderRadius` | Border radius | ❌ |
+| `height` | Height | ❌ |
+| `finalTarget` | Final target | ❌ |
+| `target2` | Final target | ❌ |
+| `finalTarget2` | Final target 2 | ❌ |
 
 ## radius
 
