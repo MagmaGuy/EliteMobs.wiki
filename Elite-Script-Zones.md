@@ -87,7 +87,7 @@ Certain zones can have borders. Borders mean that `ZONE_BORDER` can be used as t
 | `shape` | Sets the shape of the zone. Should be `DOME` | ✅ |
 |  [`target`](https://github.com/MagmaGuy/EliteMobs/wiki/Elite-Script-Targets)| Sets the location for the center of the dome| ✅ |
 | [`filter`](#filter) | Sets which types of entities get targeted | ❌ |
-| `radius` | Radius | ✅ |
+| `radius` | Radius of the dome | ✅ |
 | `borderRadius` | Radius of the inner dome | ❌ |
 
 </div>
