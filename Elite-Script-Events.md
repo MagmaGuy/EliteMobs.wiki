@@ -3,6 +3,7 @@
 EliteScripts are event-based. This means that they are launched when a specific event is triggered. The following are the currently valid events:
 
 <div align="center">
+
 | Event | Details | Direct Target |
 |--------------|:-----:|:-----------:|
 | EliteMobDamagedByEliteMobEvent | Elite damaged by another elite | ❌ |
