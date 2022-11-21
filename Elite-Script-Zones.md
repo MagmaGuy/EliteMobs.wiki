@@ -176,9 +176,9 @@ Certain zones can have borders. Borders mean that `ZONE_BORDER` can be used as t
 
 ***
 
-### filter
+## filter
 
-Before going over the shapes, let's talk about the filter. The filter property can be used to only target specific entities inside of the zone. These entities can be:
+The filter property can be used to only target specific entities inside of the zone. These entities can be:
 
 <div align="center">
 
