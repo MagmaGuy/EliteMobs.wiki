@@ -1141,6 +1141,8 @@ eliteScript:
       duration: 1200
 ```
 
+</div>
+
 Sets the weather of the world the boss is in to be thundering for the next minute.
 </details>
 
