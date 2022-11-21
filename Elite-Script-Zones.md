@@ -1,7 +1,5 @@
 - [Zone](#zone)
   * [shape](#shape)
-      - [Animatable](#animatable)
-      - [Can have border](#can-have-border)
     + [SPHERE](#sphere)
     + [DOME](#dome)
     + [CYLINDER](#cylinder)
