@@ -8,7 +8,7 @@ The following are all the valid targets:
 
 | Target Type | Details | Special |
 |--------------|:-----------:|:-----------:|
-| `NEARBY_PLAYERS` | Players in range | Requires `range` |
+| `NEARBY_PLAYERS` | Players in range | Requires [`range`](#range) |
 | `WORLD_PLAYERS` | Players in world | ❌ |
 | `ALL_PLAYERS` | Players in the server | ❌ |
 | `DIRECT_TARGET` | Players in event | [Requires compatible event](https://github.com/MagmaGuy/EliteMobs/wiki/Elite-Script-Events) |
