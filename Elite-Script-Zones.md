@@ -13,6 +13,7 @@ Sets the shape of the zone. Valid shapes:
 | [`CYLINDER`](#CYLINDER) | Cylindrical shape | ❌ | ✅ |
 | [`SPHERE`](#SPHERE) | Spherical shape | ❌ | ✅ |
 | [`DOME`](#DOME) | Dome shape (half sphere) | ❌ | ✅ |
+| [`CUBOID`](#CUBOID) | Cuboid shape (cube-like) | ❌ | ✅ |
 | [`STATIC_RAY`](#STATIC_RAY) | A fixed line between two points | ❌ | ❌ |
 | [`ROTATING_RAY`](#ROTATING_RAY) | A rotating line between two points | ✅ | ❌ |
 | [`TRANSLATING_RAY`](#TRANSLATING_RAY) | A line that moves between two initial points to two final points | ✅ | ❌ |
@@ -90,6 +91,26 @@ Certain zones can have borders. Borders mean that `ZONE_BORDER` can be used as t
 | `radius` | Radius of the cylinder| ✅ |
 | `borderRadius` | Radius of the inner cylinder | ❌ |
 | `height` | Height of the cylinder | ❌ |
+
+</div>
+
+***
+
+<div align="center">
+
+### CUBOID
+
+| Key | Details | Mandatory |
+|--------------|:-----------:|:-----------:|
+| `shape` | Sets the shape of the zone. Should be `CUBOID` | ✅ |
+|  [`target`](https://github.com/MagmaGuy/EliteMobs/wiki/Elite-Script-Targets)| Sets the location for the center of the cuboid | ✅ |
+| [`filter`](#filter) | Sets which types of entities get targeted | ❌ |
+| `x` | Sets the length of the cuboid | ✅ |
+| `y` | Sets the height of the cuboid | ✅ |
+| `z` | Sets the width of the cuboid, defaults to `x` | ✅ |
+| `xBorder` | Sets the length of the inner cuboid | ✅ |
+| `yBorder` | Sets the height of the inner cuboid | ✅ |
+| `zBorder` | Sets the width of the inner cuboid, defaults to `x` | ✅ |
 
 </div>
 
