@@ -164,6 +164,12 @@ Certain zones can have borders. Borders mean that `ZONE_BORDER` can be used as t
 
 Before going over the shapes, let's talk about the filter. The filter property can be used to only target specific entities inside of the zone. These entities can be:
 
-- `PLAYER` - Only targets players in the zone
-- `ELITE` - Only targets elites in the zone
-- `LIVING` - Targets all living entities in the zone (default)
+<div align="center">
+
+| Value | Details |
+|--------------|:-----------:|
+| `PLAYER` | Only targets players in the zone |
+| `ELITE` | Only targets elites in the zone |
+| `LIVING` | Targets all living entities in the zone (default) |
+
+</div>
