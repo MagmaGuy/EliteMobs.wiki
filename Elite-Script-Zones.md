@@ -35,14 +35,6 @@ Zones will stay at the final location once they are done animating.
 
 Certain zones can have borders. Borders mean that `ZONE_BORDER` can be used as the target of the zone. Borders are defined by creating a second, smaller shape inside the first, larger shape. The area between the smaller zone and the larger zone is the border.
 
-### filter
-
-Before going over the shapes, let's talk about the filter. The filter property can be used to only target specific entities inside of the zone. These entities can be:
-
-- `PLAYER` - Only targets players in the zone
-- `ELITE` - Only targets elites in the zone
-- `LIVING` - Targets all living entities in the zone (default)
-
 <details> 
   <summary>Example</summary>
   
@@ -60,6 +52,7 @@ Before going over the shapes, let's talk about the filter. The filter property c
 |--------------|:-----------:|:-----------:|
 | `shape` | Sets the shape of the zone. Should be `SPHERE` | ✅ |
 |  [`target`](https://github.com/MagmaGuy/EliteMobs/wiki/Elite-Script-Targets)| Sets the location for the center of the sphere | ✅ |
+| [`filter`](#filter) | Sets which types of entities get targeted | ❌ |
 | `radius` | Radius of the sphere| ✅ |
 | `borderRadius` | Radius of the inner sphere | ❌ |
 
@@ -73,6 +66,7 @@ Before going over the shapes, let's talk about the filter. The filter property c
 |--------------|:-----------:|:-----------:|
 | `shape` | Sets the shape of the zone. Should be `DOME` | ✅ |
 |  [`target`](https://github.com/MagmaGuy/EliteMobs/wiki/Elite-Script-Targets)| Sets the location for the center of the dome| ✅ |
+| [`filter`](#filter) | Sets which types of entities get targeted | ❌ |
 | `radius` | Radius | ✅ |
 | `borderRadius` | Radius of the inner dome | ❌ |
 
@@ -86,6 +80,7 @@ Before going over the shapes, let's talk about the filter. The filter property c
 |--------------|:-----------:|:-----------:|
 | `shape` | Sets the shape of the zone. Should be `CYLINDER` | ✅ |
 |  [`target`](https://github.com/MagmaGuy/EliteMobs/wiki/Elite-Script-Targets)| Sets the location for the center of the cylinder | ✅ |
+| [`filter`](#filter) | Sets which types of entities get targeted | ❌ |
 | `radius` | Radius of the cylinder| ✅ |
 | `borderRadius` | Radius of the inner cylinder | ❌ |
 | `height` | Height of the cylinder | ❌ |
@@ -101,6 +96,7 @@ Before going over the shapes, let's talk about the filter. The filter property c
 | `shape` | Sets the shape of the zone. Should be `STATIC_RAY` | ✅ |
 |  [`target`](https://github.com/MagmaGuy/EliteMobs/wiki/Elite-Script-Targets)| Sets the location for the first point of the line | ✅ |
 |  [`target2`](https://github.com/MagmaGuy/EliteMobs/wiki/Elite-Script-Targets) | Sets the location for the last point of the line | ✅ |
+| [`filter`](#filter) | Sets which types of entities get targeted | ❌ |
 
 </div>
 
@@ -111,6 +107,7 @@ Before going over the shapes, let's talk about the filter. The filter property c
 | Key | Details | Mandatory |
 |--------------|:-----------:|:-----------:|
 | `shape` | Sets the shape of the zone. Should be `ROTATING_RAY` | ✅ |
+| [`filter`](#filter) | Sets which types of entities get targeted | ❌ |
 | [`target`](https://github.com/MagmaGuy/EliteMobs/wiki/Elite-Script-Targets) | Sets the location for the first point of the line | ✅ |
 | [`target2`](https://github.com/MagmaGuy/EliteMobs/wiki/Elite-Script-Targets) | Sets the location for the last point of the line | ✅ |
 | `animationDuration` | Sets, in ticks, the amount of time for the rotation | ✅ |
@@ -128,6 +125,7 @@ Before going over the shapes, let's talk about the filter. The filter property c
 | Key | Details | Mandatory |
 |--------------|:-----------:|:-----------:|
 | `shape` | Sets the shape of the zone. Should be `TRANSLATING_RAY` | ✅ |
+| [`filter`](#filter) | Sets which types of entities get targeted | ❌ |
 | `animationDuration` | Sets, in ticks, the amount of time for the translation | ✅ |
 |  [`target`](https://github.com/MagmaGuy/EliteMobs/wiki/Elite-Script-Targets)| Sets the location for the first point of the line | ✅ |
 |  [`finalTarget`](https://github.com/MagmaGuy/EliteMobs/wiki/Elite-Script-Targets) | Sets the location of the destination for the first point of the line | ✅ |
@@ -135,3 +133,11 @@ Before going over the shapes, let's talk about the filter. The filter property c
 |  [`finalTarget2`](https://github.com/MagmaGuy/EliteMobs/wiki/Elite-Script-Targets) | Sets the location of the destination for the second point of the line | ✅ |
 
 </div>
+
+### filter
+
+Before going over the shapes, let's talk about the filter. The filter property can be used to only target specific entities inside of the zone. These entities can be:
+
+- `PLAYER` - Only targets players in the zone
+- `ELITE` - Only targets elites in the zone
+- `LIVING` - Targets all living entities in the zone (default)
