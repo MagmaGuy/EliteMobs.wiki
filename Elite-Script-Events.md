@@ -4,7 +4,7 @@ EliteScripts are event-based. This means that they are launched when a specific 
 
 <div align="center">
 
-| Event | Details | Direct Target [?](https://github.com/MagmaGuy/EliteMobs/wiki/Elite-Script-Targets#targets) |
+| Event | Details | Direct Target [[?](https://github.com/MagmaGuy/EliteMobs/wiki/Elite-Script-Targets#targets)] |
 |--------------|:-----:|:-----------:|
 | EliteMobDamagedByEliteMobEvent | Elite damaged by another elite | ❌ |
 | EliteMobDamagedByPlayerEvent | Elite damaged by a player | ✅ |
