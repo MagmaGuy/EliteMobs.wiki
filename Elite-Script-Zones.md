@@ -83,6 +83,7 @@ Zones will stay at the final location once they are done animating.
 | Key | Details | Mandatory |
 |--------------|:-----------:|:-----------:|
 | `shape` | Sets the shape of the zone. Should be `TRANSLATING_RAY` | ✅ |
+| `animationDuration` | Sets, in ticks, the amount of time for the translation | ✅ |
 | `target`| Sets the location for the first point of the line | ✅ |
 | `finalTarget` | Sets the location of the destination for the first point of the line | ✅ |
 | `target2` | Sets the location for the second point of the line | ✅ |
