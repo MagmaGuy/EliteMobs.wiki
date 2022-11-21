@@ -16,8 +16,8 @@ The following are all the valid targets:
 | `SELF_SPAWN` | Targets the spawn location of a boss| ❌ |
 | `LOCATION` | Specific location | Requires [`location`](#location) |
 | `LOCATIONS` | Several specific locations | Requires [`locations`](#locations) |
-| `ZONE_FULL` | Targets inside of zone | [Requires `Zone`](https://github.com/MagmaGuy/EliteMobs/wiki/Elite-Script-Zones) |
-| `ZONE_BORDER` | Targets border of zone | [Requires `Zone`](https://github.com/MagmaGuy/EliteMobs/wiki/Elite-Script-Zones) |
+| `ZONE_FULL` | Targets inside of zone | Requires [`Zone`](https://github.com/MagmaGuy/EliteMobs/wiki/Elite-Script-Zones) |
+| `ZONE_BORDER` | Targets border of zone | Requires [`Zone`](https://github.com/MagmaGuy/EliteMobs/wiki/Elite-Script-Zones) |
 
 </div>
 
