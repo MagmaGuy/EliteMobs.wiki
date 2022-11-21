@@ -172,10 +172,24 @@ Certain zones can have borders. Borders mean that `ZONE_BORDER` can be used as t
 
 ### TRANSLATING_RAY
 
+| Key | Details | Mandatory |
+|--------------|:-----------:|:-----------:|
+| `shape` | Sets the shape of the zone. Should be `TRANSLATING_RAY` | ✅ |
+| [`filter`](#filter) | Sets which types of entities get targeted | ❌ |
+| `animationDuration` | Sets, in ticks, the amount of time for the translation | ✅ |
+|  [`target`](https://github.com/MagmaGuy/EliteMobs/wiki/Elite-Script-Targets)| Sets the location for the first point of the line | ✅ |
+|  [`finalTarget`](https://github.com/MagmaGuy/EliteMobs/wiki/Elite-Script-Targets) | Sets the location of the destination for the first point of the line | ✅ |
+|  [`target2`](https://github.com/MagmaGuy/EliteMobs/wiki/Elite-Script-Targets) | Sets the location for the second point of the line | ✅ |
+|  [`finalTarget2`](https://github.com/MagmaGuy/EliteMobs/wiki/Elite-Script-Targets) | Sets the location of the destination for the second point of the line | ✅ |
+| `ignoresSolidBlocks` | Sets if the ray will pass through solid blocks | ❌ |
+
 </div>
 
+<div align="center">
 <details> 
   <summary>Example</summary>
+
+<div align="left">
 
 ```yml
 eliteScript:
@@ -209,20 +223,9 @@ eliteScript:
           z: 1
           speed: 0.1
 ```
+</div>
+
 </details>
-
-<div align="center">
-
-| Key | Details | Mandatory |
-|--------------|:-----------:|:-----------:|
-| `shape` | Sets the shape of the zone. Should be `TRANSLATING_RAY` | ✅ |
-| [`filter`](#filter) | Sets which types of entities get targeted | ❌ |
-| `animationDuration` | Sets, in ticks, the amount of time for the translation | ✅ |
-|  [`target`](https://github.com/MagmaGuy/EliteMobs/wiki/Elite-Script-Targets)| Sets the location for the first point of the line | ✅ |
-|  [`finalTarget`](https://github.com/MagmaGuy/EliteMobs/wiki/Elite-Script-Targets) | Sets the location of the destination for the first point of the line | ✅ |
-|  [`target2`](https://github.com/MagmaGuy/EliteMobs/wiki/Elite-Script-Targets) | Sets the location for the second point of the line | ✅ |
-|  [`finalTarget2`](https://github.com/MagmaGuy/EliteMobs/wiki/Elite-Script-Targets) | Sets the location of the destination for the second point of the line | ✅ |
-| `ignoresSolidBlocks` | Sets if the ray will pass through solid blocks | ❌ |
 
 </div>
 
