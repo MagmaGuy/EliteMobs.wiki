@@ -172,6 +172,42 @@ Certain zones can have borders. Borders mean that `ZONE_BORDER` can be used as t
 
 ### TRANSLATING_RAY
 
+</div>
+
+<details> 
+  <summary>Example</summary>
+
+```yml
+eliteScript:
+  TranslatingRay:
+    Events:
+    - EliteMobDamagedEvent
+    Zone:
+      shape: CUBOID
+      animationDuration: 120
+      Target:
+        targetType: SELF_SPAWN
+        track: false
+      x: 10
+      y: 10
+      z: 10
+      xBorder: 9
+      yBorder: 9
+    Actions:
+    - action: SPAWN_PARTICLE
+      amount: 1
+      repeatevery: 1
+      times: 120
+      particles:
+      - particle: SOUL_FIRE_FLAME
+      Target:
+        targetType: ZONE_FULL
+        track: false
+```
+</details>
+
+<div align="center">
+
 | Key | Details | Mandatory |
 |--------------|:-----------:|:-----------:|
 | `shape` | Sets the shape of the zone. Should be `TRANSLATING_RAY` | ✅ |
