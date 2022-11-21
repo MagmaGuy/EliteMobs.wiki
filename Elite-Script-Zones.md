@@ -37,6 +37,23 @@ Certain zones can have borders. Borders mean that `ZONE_BORDER` can be used as t
 
 <div align="center">
 
+### filter
+
+Before going over the shapes, let's talk about the filter. The filter property can be used to only target specific entities inside of the zone. These entities can be:
+
+- `PLAYER` - Only targets players in the zone
+- `ELITE` - Only targets elites in the zone
+- `LIVING` - Targets all living entities in the zone (default)
+
+<details> 
+  <summary>Example</summary>
+  
+  ```yml
+  filter: PLAYER
+  ```
+  Will only include players as `DIRECT_TARGET` for the `behavior` scripts.
+</details>
+
 ### SPHERE
 
 | Key | Details | Mandatory |
@@ -118,61 +135,3 @@ Certain zones can have borders. Borders mean that `ZONE_BORDER` can be used as t
 |  [`finalTarget2`](https://github.com/MagmaGuy/EliteMobs/wiki/Elite-Script-Targets) | Sets the location of the destination for the second point of the line | ✅ |
 
 </div>
-
-## radius
-
-Sets the radius of the zone. 
-
-<details> 
-  <summary>Example</summary>
-  
-```yml
-radius: 5.0
-```
-</details>
-
-## borderRadius
-
-Sets the radius of the border. This is a special value for scripters wishing to use ZONE_BORDER. `borderRadius` creates a second shape which is subtracted from the original shape. This means that if you want a border with a thickness of 1 block and you have `radius: 10` then you should have `borderRadius: 9`. If you want a thickness of 2 blocks, use `borderRadius: 8`.
-
-<details> 
-  <summary>Example</summary>
-  
-```yml
-radius: 5.0
-borderRadius: 4.0
-```
-
-Creates a zone that is 5 blocks in radius and whose ZONE_BORDER is 1 block thick.
-</details>
-
-## height
-
-Sets the height of the zone.
-
-<details> 
-  <summary>Example</summary>
-  
-```yml
-height: 3.0
-```
-</details>
-
-**Important!** This sets the `DIRECT_TARGET` to be the entity in the zone! Use `DIRECT_TARGET` in scripts linked through behavior to target the entity correctly!
-
-## filter
-
-Sets the entity type to filter in the zone. Valid values:
-
-- `PLAYER` - Only targets players in the zone
-- `ELITE` - Only targets elites in the zone
-- `LIVING` - Targets all living entities in the zone
-
-<details> 
-  <summary>Example</summary>
-  
-  ```yml
-  filter: PLAYER
-  ```
-  Will only include players as `DIRECT_TARGET` for the `behavior` scripts.
-</details>
