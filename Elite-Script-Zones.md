@@ -50,7 +50,7 @@ Zones with animations start the zone animation when the script is first called.
 
 This means that if an action has a wait time, when the action starts the zone has already been moving around while the action was waiting.
 
-Zones are always animated on every tick. This means that if you use the SPAWN_PARTICLES action, you can set it to run every tick as the zone will be moving every tick. If you run every second, you will see the particles jumping around as the zone kept moving even on ticks where particles were not spawned.
+Zones are always animated on every tick. This means that if you use the `SPAWN_PARTICLES` action, you can set it to run every tick as the zone will be moving every tick. If you run every second, you will see the particles jumping around as the zone kept moving even on ticks where particles were not spawned.
 
 If you want to make a rotating zone action but want to wait for a set amount of ticks before starting the action, make that a different script and call that script through `RUN_SCRIPT`. Make sure the `RUN_SCRIPT` has the wait time you want.
 
