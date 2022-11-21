@@ -43,23 +43,8 @@ Certain zones can have borders. Borders mean that `ZONE_BORDER` can be used as t
 |--------------|:-----------:|:-----------:|
 | `shape` | Sets the shape of the zone. Should be `SPHERE` | ✅ |
 |  [`target`](https://github.com/MagmaGuy/EliteMobs/wiki/Elite-Script-Targets)| Sets the location for the center of the sphere | ✅ |
-| `radius` | Radius | ❌ |
-| `borderRadius` | Border radius | ❌ |
-| `height` | Height | ❌ |
-
-</div>
-
-<div align="center">
-
-### CYLINDER
-
-| Key | Details | Mandatory |
-|--------------|:-----------:|:-----------:|
-| `shape` | Sets the shape of the zone. Should be `CYLINDER` | ✅ |
-|  [`target`](https://github.com/MagmaGuy/EliteMobs/wiki/Elite-Script-Targets)| Sets the location for the center of the cylinder | ✅ |
-| `radius` | Radius of the cylinder| ❌ |
-| `borderRadius` | Radius of the inner cylinder | ❌ |
-| `height` | Height of the cylinder | ❌ |
+| `radius` | Radius of the sphere| ✅ |
+| `borderRadius` | Radius of the inner sphere | ❌ |
 
 </div>
 
@@ -71,9 +56,22 @@ Certain zones can have borders. Borders mean that `ZONE_BORDER` can be used as t
 |--------------|:-----------:|:-----------:|
 | `shape` | Sets the shape of the zone. Should be `DOME` | ✅ |
 |  [`target`](https://github.com/MagmaGuy/EliteMobs/wiki/Elite-Script-Targets)| Sets the location for the center of the dome| ✅ |
-| `radius` | Radius | ❌ |
-| `borderRadius` | Border radius | ❌ |
-| `height` | Height | ❌ |
+| `radius` | Radius | ✅ |
+| `borderRadius` | Radius of the inner dome | ❌ |
+
+</div>
+
+<div align="center">
+
+### CYLINDER
+
+| Key | Details | Mandatory |
+|--------------|:-----------:|:-----------:|
+| `shape` | Sets the shape of the zone. Should be `CYLINDER` | ✅ |
+|  [`target`](https://github.com/MagmaGuy/EliteMobs/wiki/Elite-Script-Targets)| Sets the location for the center of the cylinder | ✅ |
+| `radius` | Radius of the cylinder| ✅ |
+| `borderRadius` | Radius of the inner cylinder | ❌ |
+| `height` | Height of the cylinder | ❌ |
 
 </div>
 
