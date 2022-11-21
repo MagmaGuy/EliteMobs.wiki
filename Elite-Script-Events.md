@@ -7,15 +7,15 @@ EliteScripts are event-based. This means that they are launched when a specific 
 | Event | Details | Direct Target [[?](https://github.com/MagmaGuy/EliteMobs/wiki/Elite-Script-Targets#targets)] |
 |--------------|:-----:|:-----------:|
 | EliteMobDamagedByEliteMobEvent | Elite damaged by another elite | ❌ |
-| EliteMobDamagedByPlayerEvent | Elite damaged by a player | ✅ |
+| EliteMobDamagedByPlayerEvent | Elite damaged by a player | Damaging player |
 | EliteMobDamagedEvent | Elite damaged by anything | ❌ |
 | EliteMobDeathEvent | Elite death | ❌ |
-| EliteMobEnterCombatEvent | Elite enter combat with player | ✅ |
+| EliteMobEnterCombatEvent | Elite enter combat with player | Engaging player |
 | EliteMobExitCombatEvent | Elite exit combat | ❌ |
 | EliteMobHealEvent | Elite full heal | ❌  |
 | EliteMobSpawnEvent | Elite spawn | ❌ |
-| EliteMobTargetPlayerEvent| Elite target player | ✅ |
-| PlayerDamagedByEliteMobEvent| Elite damage player | ✅ |
+| EliteMobTargetPlayerEvent| Elite target player | Targeted player |
+| PlayerDamagedByEliteMobEvent| Elite damage player | Damaged player|
 | ElitePhaseSwitchEvent | Boss spawn from phase switch | ❌ |
 
 </div>
