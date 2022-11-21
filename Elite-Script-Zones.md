@@ -6,6 +6,8 @@ Zones are locations defined by a shape that can be used as targets by scripters 
 
 Sets the shape of the zone. Valid shapes:
 
+<div align="center">
+
 | Shape Type | Details | Animatable |
 |--------------|:-----------:|:-----------:|
 | [`CYLINDER`](#CYLINDER) | Cylindrical shape | ❌ |
@@ -14,6 +16,8 @@ Sets the shape of the zone. Valid shapes:
 | [`STATIC_RAY`](#STATIC_RAY) | A fixed line between two points | ❌ |
 | [`ROTATING_RAY`](#ROTATING_RAY) | A rotating line between two points | ✅ |
 | [`TRANSLATING_RAY`](#TRANSLATING_RAY) | A line that moves between two initial points to two final points | ✅ |
+
+</div>
 
 **Important note on animatable zones:**
 
@@ -27,56 +31,78 @@ If you want to make a rotating zone action but want to wait for a set amount of 
 
 Zones will stay at the final location once they are done animating.
 
+<div align="center">
+
 ### SPHERE
 
 | Key | Details | Mandatory |
 |--------------|:-----------:|:-----------:|
 | `shape` | Sets the shape of the zone. Should be `SPHERE` | ✅ |
-| `target`| Sets the location for the center of the sphere | ✅ |
+|  [`target`](https://github.com/MagmaGuy/EliteMobs/wiki/Elite-Script-Targets)| Sets the location for the center of the sphere | ✅ |
 | `radius` | Radius | ❌ |
 | `borderRadius` | Border radius | ❌ |
 | `height` | Height | ❌ |
+
+</div>
+
+<div align="center">
 
 ### CYLINDER
 
 | Key | Details | Mandatory |
 |--------------|:-----------:|:-----------:|
 | `shape` | Sets the shape of the zone. Should be `CYLINDER` | ✅ |
-| `target`| Sets the location for the center of the cylinder | ✅ |
+|  [`target`](https://github.com/MagmaGuy/EliteMobs/wiki/Elite-Script-Targets)| Sets the location for the center of the cylinder | ✅ |
 | `radius` | Radius | ❌ |
 | `borderRadius` | Border radius | ❌ |
 | `height` | Height | ❌ |
+
+</div>
+
+<div align="center">
 
 ### DOME
 
 | Key | Details | Mandatory |
 |--------------|:-----------:|:-----------:|
 | `shape` | Sets the shape of the zone. Should be `DOME` | ✅ |
-| `target`| Sets the location for the center of the dome| ✅ |
+|  [`target`](https://github.com/MagmaGuy/EliteMobs/wiki/Elite-Script-Targets)| Sets the location for the center of the dome| ✅ |
 | `radius` | Radius | ❌ |
 | `borderRadius` | Border radius | ❌ |
 | `height` | Height | ❌ |
+
+</div>
+
+<div align="center">
 
 ### STATIC_RAY
 
 | Key | Details | Mandatory |
 |--------------|:-----------:|:-----------:|
 | `shape` | Sets the shape of the zone. Should be `STATIC_RAY` | ✅ |
-| `target`| Sets the location for the first point of the line | ✅ |
-| `target2` | Sets the location for the last point of the line | ✅ |
+|  [`target`](https://github.com/MagmaGuy/EliteMobs/wiki/Elite-Script-Targets)| Sets the location for the first point of the line | ✅ |
+|  [`target2`](https://github.com/MagmaGuy/EliteMobs/wiki/Elite-Script-Targets) | Sets the location for the last point of the line | ✅ |
+
+</div>
+
+<div align="center">
 
 ### ROTATING_RAY
 
 | Key | Details | Mandatory |
 |--------------|:-----------:|:-----------:|
 | `shape` | Sets the shape of the zone. Should be `ROTATING_RAY` | ✅ |
-| `target`| Sets the location for the first point of the line | ✅ |
-| `target2` | Sets the location for the last point of the line | ✅ |
+| [`target`](https://github.com/MagmaGuy/EliteMobs/wiki/Elite-Script-Targets) | Sets the location for the first point of the line | ✅ |
+| [`target2`](https://github.com/MagmaGuy/EliteMobs/wiki/Elite-Script-Targets) | Sets the location for the last point of the line | ✅ |
 | `animationDuration` | Sets, in ticks, the amount of time for the rotation | ✅ |
 | `pitchPreRotation` | Applies an initial rotation to the pitch before the animation | ❌ |
 | `yawPreRotation` | Applies an initial rotation to the yaw before the animation | ❌ |
 | `pitchRotation` | Sets the pitch rotation for the animation | ❌ |
 | `yawRotation` | Sets the yaw rotation for the animation | ❌ |
+
+</div>
+
+<div align="center">
 
 ### TRANSLATING_RAY
 
@@ -84,10 +110,12 @@ Zones will stay at the final location once they are done animating.
 |--------------|:-----------:|:-----------:|
 | `shape` | Sets the shape of the zone. Should be `TRANSLATING_RAY` | ✅ |
 | `animationDuration` | Sets, in ticks, the amount of time for the translation | ✅ |
-| `target`| Sets the location for the first point of the line | ✅ |
-| `finalTarget` | Sets the location of the destination for the first point of the line | ✅ |
-| `target2` | Sets the location for the second point of the line | ✅ |
-| `finalTarget2` | Sets the location of the destination for the second point of the line | ✅ |
+|  [`target`](https://github.com/MagmaGuy/EliteMobs/wiki/Elite-Script-Targets)| Sets the location for the first point of the line | ✅ |
+|  [`finalTarget`](https://github.com/MagmaGuy/EliteMobs/wiki/Elite-Script-Targets) | Sets the location of the destination for the first point of the line | ✅ |
+|  [`target2`](https://github.com/MagmaGuy/EliteMobs/wiki/Elite-Script-Targets) | Sets the location for the second point of the line | ✅ |
+|  [`finalTarget2`](https://github.com/MagmaGuy/EliteMobs/wiki/Elite-Script-Targets) | Sets the location of the destination for the second point of the line | ✅ |
+
+</div>
 
 ## radius
 
