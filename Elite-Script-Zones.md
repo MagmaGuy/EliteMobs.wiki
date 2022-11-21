@@ -179,30 +179,35 @@ Certain zones can have borders. Borders mean that `ZONE_BORDER` can be used as t
 
 ```yml
 eliteScript:
-  TranslatingRay:
-    Events:
-    - EliteMobDamagedEvent
     Zone:
-      shape: CUBOID
-      animationDuration: 120
+      Shape: TRANSLATING_RAY
+      animationDuration: 160
       Target:
+        targetType: SELF_SPAWN     
+        offset: 24,1,24
+      Target2:
         targetType: SELF_SPAWN
-        track: false
-      x: 10
-      y: 10
-      z: 10
-      xBorder: 9
-      yBorder: 9
+        offset: -24,1,24
+      FinalTarget:
+        targetType: SELF_SPAWN
+        offset: 24,1,-24
+      FinalTarget2:
+        targetType: SELF_SPAWN
+        offset: -24,1,-24
     Actions:
     - action: SPAWN_PARTICLE
-      amount: 1
-      repeatevery: 1
-      times: 120
-      particles:
-      - particle: SOUL_FIRE_FLAME
-      Target:
+      repeatEvery: 2
+      times: 80
+      Target: 
         targetType: ZONE_FULL
         track: false
+      particles:
+        - particle: REDSTONE
+          amount: 0
+          x: 0
+          y: 0
+          z: 1
+          speed: 0.1
 ```
 </details>
 
