@@ -107,10 +107,10 @@ Certain zones can have borders. Borders mean that `ZONE_BORDER` can be used as t
 | [`filter`](#filter) | Sets which types of entities get targeted | ❌ |
 | `x` | Sets the length of the cuboid | ✅ |
 | `y` | Sets the height of the cuboid | ✅ |
-| `z` | Sets the width of the cuboid, defaults to `x` | ✅ |
-| `xBorder` | Sets the length of the inner cuboid | ✅ |
-| `yBorder` | Sets the height of the inner cuboid | ✅ |
-| `zBorder` | Sets the width of the inner cuboid, defaults to `x` | ✅ |
+| `z` | Sets the width of the cuboid, defaults to `x` | ❌ |
+| `xBorder` | Sets the length of the inner cuboid | ❌ |
+| `yBorder` | Sets the height of the inner cuboid | ❌ |
+| `zBorder` | Sets the width of the inner cuboid, defaults to `x` | ❌ |
 
 </div>
 
