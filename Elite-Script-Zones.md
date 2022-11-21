@@ -42,6 +42,8 @@ Sets the shape of the zone. Valid shapes:
 
 </div>
 
+***
+
 #### Animatable
 
 Zones with animations start the zone animation when the script is first called. 
@@ -53,6 +55,8 @@ Zones are always animated on every tick. This means that if you use the SPAWN_PA
 If you want to make a rotating zone action but want to wait for a set amount of ticks before starting the action, make that a different script and call that script through `RUN_SCRIPT`. Make sure the `RUN_SCRIPT` has the wait time you want.
 
 Zones will stay at the final location once they are done animating.
+
+***
 
 #### Can have border
 
