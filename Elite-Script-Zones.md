@@ -1,3 +1,19 @@
+- [Zone](#zone)
+  * [shape](#shape)
+      - [Animatable](#animatable)
+      - [Can have border](#can-have-border)
+    + [SPHERE](#sphere)
+    + [DOME](#dome)
+    + [CYLINDER](#cylinder)
+    + [CUBOID](#cuboid)
+    + [STATIC_RAY](#static-ray)
+    + [ROTATING_RAY](#rotating-ray)
+    + [TRANSLATING_RAY](#translating-ray)
+    + [filter](#filter)
+
+<small><i><a href='http://ecotrust-canada.github.io/markdown-toc/'>Table of contents generated with markdown-toc</a></i></small>
+
+
 # Zone
 
 Zones are locations defined by a shape that can be used as targets by scripters to run any kind of action. Only one zone can be set per script. To target zones, the target type `ZONE_FULL` or `ZONE_BORDER` can be used. Zones themselves also use [Script Targets](https://github.com/MagmaGuy/EliteMobs/wiki/Elite-Script-Targets) to define were the zone will appear.
@@ -20,7 +36,7 @@ Sets the shape of the zone. Valid shapes:
 
 </div>
 
-### Animatable
+#### Animatable
 
 Zones with animations start the zone animation when the script is first called. 
 
@@ -32,7 +48,7 @@ If you want to make a rotating zone action but want to wait for a set amount of 
 
 Zones will stay at the final location once they are done animating.
 
-### Can have border
+#### Can have border
 
 Certain zones can have borders. Borders mean that `ZONE_BORDER` can be used as the target of the zone. Borders are defined by creating a second, smaller shape inside the first, larger shape. The area between the smaller zone and the larger zone is the border.
 
