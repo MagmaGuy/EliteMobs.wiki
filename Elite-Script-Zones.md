@@ -44,6 +44,8 @@ Certain zones can have borders. Borders mean that `ZONE_BORDER` can be used as t
   Will only include players as `DIRECT_TARGET` for the `behavior` scripts.
 </details>
 
+***
+
 <div align="center">
 
 ### SPHERE
@@ -58,6 +60,8 @@ Certain zones can have borders. Borders mean that `ZONE_BORDER` can be used as t
 
 </div>
 
+***
+
 <div align="center">
 
 ### DOME
@@ -71,6 +75,8 @@ Certain zones can have borders. Borders mean that `ZONE_BORDER` can be used as t
 | `borderRadius` | Radius of the inner dome | ❌ |
 
 </div>
+
+***
 
 <div align="center">
 
@@ -87,6 +93,8 @@ Certain zones can have borders. Borders mean that `ZONE_BORDER` can be used as t
 
 </div>
 
+***
+
 <div align="center">
 
 ### STATIC_RAY
@@ -99,6 +107,8 @@ Certain zones can have borders. Borders mean that `ZONE_BORDER` can be used as t
 | [`filter`](#filter) | Sets which types of entities get targeted | ❌ |
 
 </div>
+
+***
 
 <div align="center">
 
@@ -118,6 +128,8 @@ Certain zones can have borders. Borders mean that `ZONE_BORDER` can be used as t
 
 </div>
 
+***
+
 <div align="center">
 
 ### TRANSLATING_RAY
@@ -133,6 +145,8 @@ Certain zones can have borders. Borders mean that `ZONE_BORDER` can be used as t
 |  [`finalTarget2`](https://github.com/MagmaGuy/EliteMobs/wiki/Elite-Script-Targets) | Sets the location of the destination for the second point of the line | ✅ |
 
 </div>
+
+***
 
 ### filter
 
