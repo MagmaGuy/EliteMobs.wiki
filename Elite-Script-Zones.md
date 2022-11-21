@@ -187,7 +187,7 @@ Certain zones can have borders. Borders mean that `ZONE_BORDER` can be used as t
 
 <div align="center">
 <details> 
-  <summary>Example</summary>
+  <summary><b>Example</b></summary>
 
 <div align="left">
 
