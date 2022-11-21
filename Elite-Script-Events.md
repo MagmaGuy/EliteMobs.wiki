@@ -1,6 +1,8 @@
 # Events
 
 EliteScripts are event-based. This means that they are launched when a specific event is triggered. The following are the currently valid events:
+
+<div align="center">
 | Event | Details | Direct Target |
 |--------------|:-----:|:-----------:|
 | EliteMobDamagedByEliteMobEvent | Elite damaged by another elite | ❌ |
@@ -14,6 +16,7 @@ EliteScripts are event-based. This means that they are launched when a specific 
 | EliteMobTargetPlayerEvent| Elite target player | ✅ |
 | PlayerDamagedByEliteMobEvent| Elite damage player | ✅ |
 | ElitePhaseSwitchEvent | Boss spawn from phase switch | ❌ |
+</div>
 
 **Note: "Elite" refers to any aggressive entity spawned by the plugin, no matter if they're a reinforcement, a boss or anything else.**
 
