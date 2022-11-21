@@ -16,7 +16,13 @@
 
 # Zone
 
-Zones are locations defined by a shape that can be used as targets by scripters to run any kind of action. Only one zone can be set per script. To target zones, the target type `ZONE_FULL` or `ZONE_BORDER` can be used. Zones themselves also use [Script Targets](https://github.com/MagmaGuy/EliteMobs/wiki/Elite-Script-Targets) to define were the zone will appear.
+Zones are locations defined by a shape that can be used as targets by scripters to run any kind of action.
+
+ Only one zone can be set per script.
+
+ To target zones, the target type `ZONE_FULL` or `ZONE_BORDER` can be used.
+
+ Zones themselves also use [Script Targets](https://github.com/MagmaGuy/EliteMobs/wiki/Elite-Script-Targets) to define were the zone will appear.
 
 ## shape
 
