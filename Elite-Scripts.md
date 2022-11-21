@@ -34,7 +34,8 @@ eliteScript:
     - EliteMobDamagedByPlayerEvent
     Actions:
     - action: PUSH
-      target: SELF
+      Target:
+        targetType: SELF
       vValue: 0,.3,0
     Cooldowns:
       local: 60
