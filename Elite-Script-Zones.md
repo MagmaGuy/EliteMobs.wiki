@@ -36,15 +36,6 @@ Zones will stay at the final location once they are done animating.
 
 Certain zones can have borders. Borders mean that `ZONE_BORDER` can be used as the target of the zone. Borders are defined by creating a second, smaller shape inside the first, larger shape. The area between the smaller zone and the larger zone is the border.
 
-<details> 
-  <summary>Example</summary>
-  
-  ```yml
-  filter: PLAYER
-  ```
-  Will only include players as `DIRECT_TARGET` for the `behavior` scripts.
-</details>
-
 ***
 
 <div align="center">
