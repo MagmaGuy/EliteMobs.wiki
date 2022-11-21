@@ -4,6 +4,8 @@ Targets are a central part of Elite Scripts, and are required for Actions and Zo
 
 The following are all the valid targets:
 
+<div align="center">
+
 | Target Type | Details | Special |
 |--------------|:-----------:|:-----------:|
 | `NEARBY_PLAYERS` | Players in range | Requires `range` |
@@ -16,6 +18,8 @@ The following are all the valid targets:
 | `LOCATIONS` | Several specific locations | Requires `locations`|
 | `ZONE_FULL` | Targets inside of zone | [Requires `Zone`](https://github.com/MagmaGuy/EliteMobs/wiki/Elite-Script-Zones) |
 | `ZONE_BORDER` | Targets border of zone | [Requires `Zone`](https://github.com/MagmaGuy/EliteMobs/wiki/Elite-Script-Zones) |
+
+</div>
 
 **Important note: Offsets**
 
