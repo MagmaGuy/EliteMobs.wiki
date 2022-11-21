@@ -193,6 +193,9 @@ Certain zones can have borders. Borders mean that `ZONE_BORDER` can be used as t
 
 ```yml
 eliteScript:
+  TranslatingRay:
+    Events:
+    - EliteMobDamagedEvent
     Zone:
       Shape: TRANSLATING_RAY
       animationDuration: 160
