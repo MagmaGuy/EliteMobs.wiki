@@ -39,18 +39,23 @@ Actions are at the core of the script. These determine what the script does and 
 
 Actions always start with the type of action you are going to do. Different action types serve different functions. Additionally, all actions have a target or targets. Actions can also have a wait timer, to make sure that they things happen at customizable delays. Finally, actions can also have several other fields specific to the action type.
 
+<div align="center">
 
 ## Shared attributes
 
 | Values | Details | Special |
 |-|:-:|:-:|
-| `target` | [More info here](https://github.com/MagmaGuy/EliteMobs/wiki/Elite-Script-Targets) | ❌ |
+| `Target` | [More info here](https://github.com/MagmaGuy/EliteMobs/wiki/Elite-Script-Targets) | ❌ |
 | `wait` | Sets the amount of time to wait (ticks) before running actions | ❌ |
 | `repeatEvery` | Sets the actions to repeat every set amount of ticks | ❌ |
 | `times` | Sets the amount of times an action will happen for | Requires `repeatEvery` |
 | `scripts` | Sets the scripts that will run at the end of the action | ❌ |
 
+</div>
+
 ## Action types
+
+<div align="center">
 
 ### TELEPORT
 
@@ -58,8 +63,32 @@ Teleports the target(s) to the defined location.
 
 | Values | Details | Mandatory |
 |-|:-:|:-:|
-| `target` | [More info here](https://github.com/MagmaGuy/EliteMobs/wiki/Elite-Script-Targets) | ✅ |
+| `Target` | [More info here](https://github.com/MagmaGuy/EliteMobs/wiki/Elite-Script-Targets) | ✅ |
 | `location` | Teleport location | ✅ |
+
+<details> 
+  <summary>Example</summary>
+
+<div align="left">
+
+```yml
+eliteScript:
+  Events:
+  - EliteMobDeathEvent
+  Example:
+    Actions
+    - action: TELEPORT
+      target: WORLD_PLAYERS
+      location: same_as_boss,0,64,0,0,0
+```
+
+</div>
+
+This would teleport all players in the same world as the boss to the coordinates 0, 64, 0 of that world upon its death.
+
+</details>
+
+</div>
 
 #### location
 
@@ -67,7 +96,7 @@ Sets the location where the player will be teleported. The format is the standar
 
 <details> 
   <summary>Example</summary>
-  
+
 ```yml
 location: world,0,64,0,0,0
 ```
@@ -81,24 +110,11 @@ location: same_as_boss,0,64,0,0,0
 ``` 
 - If there are only three values matching x, y and z the teleport will be done to a location relative to the boss location. If the boss is a regional boss, the location will be relative to the boss' spawn point.
 
-<details> 
-  <summary>Example</summary>
 
-```yml
-eliteScript:
-  Events:
-  - EliteMobDeathEvent
-  Example:
-    Actions
-    - action: TELEPORT
-      target: WORLD_PLAYERS
-      location: same_as_boss,0,64,0,0,0
-```
-</details>
-
-This would teleport all players in the same world as the boss to the coordinates 0, 64, 0 of that world upon its death.
 
 ***
+
+<div align="center">
 
 ### MESSAGE
 
@@ -112,19 +128,29 @@ Sends a message to the target(s).
 <details> 
   <summary>Example</summary>
   
+<div align="left">
+
 ```yml
 eliteScript:
   Example:
     Actions:
       - action: MESSAGE
-      target: ALL_PLAYERS
-      sValue: "&2Hello World!"
+        Target:
+          targetType: ALL_PLAYERS
+        sValue: "&2Hello World!"
 ```
 
+</div>
+
 Will send a message to all online players.
+
 </details>
 
+</div>
+
 ***
+
+<div align="center">
 
 ### BOSS_BAR_MESSAGE
 
@@ -138,7 +164,9 @@ Adds a bossbar to the target(s).
 
 <details> 
   <summary>Example</summary>
-  
+
+<div align="left">
+
 ```yml
 eliteScript:
   Example:
@@ -149,10 +177,17 @@ eliteScript:
       sValue: "&2Hello World!"
 ```
 
+</div>
+
 Will set a boss bar saying Hello World to a direct target for 1 second.
+
 </details>
 
+</div>
+
 ***
+
+<div align="center">
 
 ### ACTION_BAR_MESSAGE
 
@@ -165,7 +200,9 @@ Sets the action bar message for the targets.
 
 <details> 
   <summary>Example</summary>
-  
+
+<div align="left">
+
 ```yml
 eliteScript:
   Example:
@@ -175,10 +212,16 @@ eliteScript:
       sValue: "&2Hello World!"
 ```
 
+</div>
+
 Will set the action bar to say Hello World to a direct target.
 </details>
 
+</div>
+
 ***
+
+<div align="center">
 
 ### TITLE_MESSAGE
 
@@ -195,7 +238,9 @@ Sets the action bar message for the targets.
 
 <details> 
   <summary>Example</summary>
-  
+
+<div align="left">
+
 ```yml
 eliteScript:
   Example:
@@ -205,10 +250,16 @@ eliteScript:
       sValue: "&2Hello World!"
 ```
 
+</div>
+
 Will set the action bar to say Hello World to a direct target.
 </details>
 
+</div>
+
 ***
+
+<div align="center">
 
 ### POTION_EFFECT
 
@@ -224,6 +275,8 @@ Applies a specific potion effect to the target(s).
 <details> 
   <summary>Example</summary>
 
+<div align="left">
+
 ```yml
 eliteScript:
   Example:
@@ -233,10 +286,17 @@ eliteScript:
     amplifier: 0
     duration: 20
 ```
+
+</div>
+
 This adds a level 1 slowness potion effect to a direct entity for 1 second (20 ticks).
 </details>
 
+</div>
+
 ***
+
+<div align="center">
 
 ### DAMAGE
 
@@ -249,29 +309,39 @@ This is how you can damage entities as other entities.
 | `target` | [More info here](https://github.com/MagmaGuy/EliteMobs/wiki/Elite-Script-Targets) | ✅ |
 | `multiplier` | Damage multiplier | ✅ |
 
-#### multiplier
-
-Sets the damage multiplier of the boss for the effect.
-
-**Important** in order to make powers scale easily and automatically, damage is applied by having the boss hit the player once and multiplying the base damage of the boss with the multiplier.
-
-This means that a multiplier of 1.0 is the same as a normal hit from the boss. 2.0 is a hit 2x the normal strength, and 0.5 is 50% as hard.
-
 <details> 
   <summary>Example</summary>
-  
-  ```yml
+
+<div align="left">
+
+```yml
 eliteScript:
   Example:
     Actions:
     - action: DAMAGE
       target: DIRECT_TARGET
       multiplier: 0.5
-  ```
+```
+
+</div>
+
   Sets the damage to be half the amount of base damage the boss would deal to the player, taking damage reductions into account.
 </details>
 
+</div>
+
+#### multiplier
+
+Sets the damage multiplier of the boss for the effect.
+
+**Important**: in order to make powers scale easily and automatically, damage is applied by having the boss hit the player once and multiplying the base damage of the boss with the multiplier.
+
+This means that a multiplier of 1.0 is the same as a normal hit from the boss. 2.0 is a hit 2x the normal strength, and 0.5 is 50% as hard.
+
+
 ***
+
+<div align="center">
 
 ### RUN_SCRIPT
 
@@ -284,7 +354,9 @@ This simply runs the scripts defined in `scripts`. Any action can do this, this 
 
 <details> 
   <summary>Example</summary>
-  
+
+<div align="left">
+
 ```yml
 eliteScript:
   ScriptRunner:
@@ -306,10 +378,17 @@ eliteScript:
       target: DIRECT_TARGET
       multiplier: "&2Gotcha back!"
 ```
+
+</div>
+
 When an elite gets damaged, runs ScriptRunner, which runs Example1 and Example2.
 </details>
 
+</div>
+
 ***
+
+<div align="center">
 
 ### SET_ON_FIRE
 
@@ -322,7 +401,9 @@ Sets a player on fire for the duration.
 
 <details> 
   <summary>Example</summary>
-  
+
+<div align="left">
+
 ```yml
 eliteScript:
   Example:
@@ -331,10 +412,16 @@ eliteScript:
       target: DIRECT_TARGET
       duration: 20
 ```
+</div>
+
 Sets a direct target on fire for 1 second.
 </details> 
 
+</div>
+
 ***
+
+<div align="center">
 
 ### VISUAL_FREEZE
 
@@ -347,7 +434,9 @@ Gives the frozen visual effect to the player & does its associated damage. This 
 
 <details> 
   <summary>Example</summary>
-  
+
+<div align="left">
+
 ```yml
 eliteScript:
   Example:
@@ -356,10 +445,17 @@ eliteScript:
       target: DIRECT_TARGET
       duration: 20
 ```
+
+</div>
+
 Gives direct targets the freezing visual for 1 second.
 </details> 
 
+</div>
+
 ***
+
+<div align="center">
 
 ### PLACE_BLOCK
 
@@ -373,7 +469,9 @@ Places a block at the target location(s) for the duration.
 
 <details> 
   <summary>Example</summary>
-  
+
+<div align="left">
+
 ```yml
 eliteScript:
   Example:
@@ -383,12 +481,19 @@ eliteScript:
       duration: 20
       material: LAVA
 ```
+
+</div>
+
 Places lava down at the Direct Target's location for 1 second.
 </details>
+
+</div>
 
 *Note: If no duration is defined, the block placement is permanent.*
 
 ***
+
+<div align="center">
 
 ### RUN_COMMAND_AS_PLAYER
 
@@ -415,16 +520,26 @@ Runs a command as a player. Requires the target to be players.
 
 <details> 
   <summary>Example</summary>
-  
+
+<div align="left">
+
   ```yml
   - action: RUN_COMMAND_AS_PLAYER
     target: DIRECT_TARGET
 	command: say Hello world!
   ```
-  Makes the player run the say command with Hello world!, meaning they just say "Hello world!"
-</details> 
+
+</div>
+
+Makes the player run the say command with Hello world!, meaning they just say "Hello world!"
+
+</details>
+
+</div>
 
 ***
+
+<div align="center">
 
 ### RUN_COMMAND_AS_CONSOLE
 
@@ -440,15 +555,24 @@ Runs a command as console.
 <details> 
   <summary>Example</summary>
   
-  ```yml
+<div align="left">
+
+```yml
   - action: RUN_COMMAND_AS_CONSOLE
     target: DIRECT_TARGET
     command: broadcast Hello world!
 ```
+
+</div>
+
 Makes console broadcast the message "Hello world!"
 </details> 
 
+</div>
+
 ***
+
+<div align="center">
 
 ### STRIKE_LIGHTNING
 
@@ -460,7 +584,9 @@ Strikes lightning. This is a visual effect, if you want damage you should add a 
 
 <details> 
   <summary>Example</summary>
-  
+
+<div align="left">
+
 ```yml
 eliteScript:
   Example:
@@ -468,10 +594,16 @@ eliteScript:
     - action: STRIKE_LIGHTNING
       target: WORLD_PLAYERS
 ```
+</div>
+
 Strikes lightning at every player in the same world as the boss.
 </details>
 
+</div>
+
 ***
+
+<div align="center">
 
 ### SPAWN_PARTICLE
 
@@ -501,17 +633,23 @@ Particles have their own special settings, which go as follows:
 | `toGreen` | Sets final green value | `255` | (3) |
 | `toBlue` | Sets final blue value | `255` | (3) |
 
+<div align="left">
+
 *(1) If the `amount` is set to 0, `x`, `y` and `z` will set the particle's velocity instead.*
 
 *(2) Only for the `REDSTONE`, `DUST_COLOR_TRANSITION`, `SPELL_MOB` and `SPELL_MOB_AMBIENT` `particle`s*
 
 *(3) Only for the `DUST_COLOR_TRANSITION` `particle`*
 
+</div>
+
 It is important to note that one SPAWN_PARTICLE script can spawn multiple particles. Each particle can then have its own configuration fields within the SPAWN_PARTICLE action. Here is an example:
 
 <details> 
   <summary>Example</summary>
-  
+
+<div align="left">
+
 ```yml
 eliteScript:
   Example:
@@ -524,8 +662,13 @@ eliteScript:
         - particle: SMOKE_NORMAL
           speed: 0.1
 ```
+
+</div>
+
 This will spawn a flame particle and a smoke particle at the boss location.
 </details>
+
+</div>
 
 #### Moving a particle:
 
@@ -535,9 +678,13 @@ To move a particle, set `amount: 0`. This will signal to Minecraft that the `x`,
 
 Let's say that you want a `FLAME` particle to go up. To do this, you want a positive `y` value, and nothing else. Finally, you will want to set the velocity to what you want the speed to be. Here is a full example:
 
+<div align="center">
+
 <details> 
   <summary>Example</summary>
-  
+
+<div align="left">
+
 ```yml
 eliteScript:
   Example:
@@ -552,10 +699,17 @@ eliteScript:
           z: 0
           speed: 0.5
 ```
+
+</div>
+
 This will spawn a flame particle at the boss location that will go up.
 </details>
 
+</div>
+
 ***
+
+<div align="center">
 
 ### SET_MOB_AI
 
@@ -569,7 +723,9 @@ Sets if the mob has AI. In Minecraft, mobs with no AI will not move and will not
 
 <details> 
   <summary>Example</summary>
-  
+
+<div align="left">
+
 ```yml
 eliteScript:
   Example:
@@ -579,10 +735,17 @@ eliteScript:
       bValue: false
       duration: 40
 ```
+
+</div>
+
 Sets the boss to not have AI for 2 seconds.
 </details>
 
+</div>
+
 ***
+
+<div align="center">
 
 ### SET_MOB_AWARE
 
@@ -600,7 +763,9 @@ This means you can use unaware mobs to move to defined locations, unlike mobs wi
 
 <details> 
   <summary>Example</summary>
-  
+
+<div align="left">
+
 ```yml
 eliteScript:
   Example:
@@ -610,10 +775,17 @@ eliteScript:
       bValue: false
       duration: 40
 ```
+
+</div>
+
 Sets the boss to not have awareness for 2 seconds.
 </details>
 
+</div>
+
 ***
+
+<div align="center">
 
 ### PLAY_SOUND
 
@@ -626,7 +798,9 @@ Plays an in-game sound.
 
 <details> 
   <summary>Example</summary>
-  
+
+<div align="left">
+
 ```yml
 eliteScript:
   Example:
@@ -635,10 +809,17 @@ eliteScript:
       target: SELF
       sValue: minecraft:block.bell.resonate
 ```
+
+</div>
+
 Sets the boss to not have AI for 2 seconds.
 </details>
 
+</div>
+
 ***
+
+<div align="center">
 
 ### PUSH
 
@@ -649,13 +830,11 @@ Pushes a target by a set vector.
 | `target` | [More info here](https://github.com/MagmaGuy/EliteMobs/wiki/Elite-Script-Targets) | ✅ |
 | `vValue` | Sets vector of the velocity that will be applied | ✅ |
 
-#### vector
-
-Vectors are defined by `vValue: x,y,z`. As an example, if you want the target to be pushed upwards, you can do `vValue: 0,0.3,0`.
-
 <details> 
   <summary>Example</summary>
-  
+
+<div align="left">
+
 ```yml
 eliteScript:
   Example:
@@ -667,10 +846,21 @@ eliteScript:
       times: 300
       repeatEvery: 10
 ```
+
+</div>
+
 Sets the boss to jump indefinitely.
 </details>
 
+</div>
+
+#### vector
+
+Vectors are defined by `vValue: x,y,z`. As an example, if you want the target to be pushed upwards, you can do `vValue: 0,0.3,0`.
+
 ***
+
+<div align="center">
 
 ### SUMMON_REINFORCEMENT
 
@@ -684,7 +874,9 @@ Summons reinforcements from EliteMobs Custom Bosses.
 
 <details> 
   <summary>Example</summary>
-  
+
+<div align="left">
+
 ```yml
 eliteScript:
   Example:
@@ -693,10 +885,17 @@ eliteScript:
       target: SELF
       sValue: my_boss.yml
 ```
+
+</div>
+
 Spawns the reinforcement with the filename "my_boss.yml" at the boss location.
 </details>
 
+</div>
+
 ***
+
+<div align="center">
 
 ### SPAWN_FIREWORKS
 
@@ -711,15 +910,11 @@ Spawns fireworks.
 | `power` | Sets the power of the fireworks | ❌ |
 | `fireworkEffects` | Sets the effects of the fireworks, relating to how long it will take before exploding | ✅ |
 
-#### fireworkEffects
-
-These are the effects the fireworks rocket will show. At least one effect is required. The following are valid effects:
-
-- WHITE, SILVER, GRAY, BLACK, RED, MAROON, YELLOW, OLIVE, LIME, GREEN, AQUA, TEAL, BLUE, NAVY, FUCHSIA, PURPLE, ORANGE
-
 <details> 
   <summary>Example</summary>
-  
+
+<div align="left">
+
 ```yml
 eliteScript:
   Example:
@@ -734,10 +929,23 @@ eliteScript:
       fireworkEffects:
       - [ORANGE, RED]
 ```
+
+</div>
+
 Spawns fireworks 3 blocks above the boss location with a speed of 0.1 vertically with flicker and trail, and an orange firework effect.
 </details>
 
+</div>
+
+#### fireworkEffects
+
+These are the effects the fireworks rocket will show. At least one effect is required. The following are valid effects:
+
+- WHITE, SILVER, GRAY, BLACK, RED, MAROON, YELLOW, OLIVE, LIME, GREEN, AQUA, TEAL, BLUE, NAVY, FUCHSIA, PURPLE, ORANGE
+
 ***
+
+<div align="center">
 
 ### MAKE_INVULNERABLE
 
@@ -751,7 +959,9 @@ Makes a target invulnerable.
 
 <details> 
   <summary>Example</summary>
-  
+
+<div align="left">
+
 ```yml
 eliteScript:
   Example:
@@ -760,10 +970,17 @@ eliteScript:
       target: SELF
       duration: 60
 ```
-  Makes a boss invulnerable for 60 ticks (3 seconds).
+
+</div>
+
+Makes a boss invulnerable for 60 ticks (3 seconds).
 </details>
 
+</div>
+
 ***
+
+<div align="center">
 
 ### TAG
 
@@ -775,11 +992,11 @@ Adds tags to the boss. Tags are just Strings, or words, that scripters can defin
 | `tags` | Sets the tags| ✅ |
 | `duration` | Sets the duration of the tags (ticks) | ❌ |
 
-**Important:** It is only possible to tag player and elite mobs.
-
 <details> 
   <summary>Example</summary>
-  
+
+<div align="left">
+
 ```yml
 eliteScript:
   Example:
@@ -789,10 +1006,19 @@ eliteScript:
       tags:
       - very_sus
 ```
+
+</div>
+
 Tags the boss with the string "very_sus", which can later be checked through script conditions.
 </details>
 
+**Important:** It is only possible to tag player and elite mobs.
+
+</div>
+
 ***
+
+<div align="center">
 
 ### UNTAG
 
@@ -806,7 +1032,9 @@ Removes tags from the boss. Check `TAG` to see how tags work.
 
 <details> 
   <summary>Example</summary>
-  
+
+<div align="left">
+
 ```yml
 eliteScript:
   Example:
@@ -816,10 +1044,17 @@ eliteScript:
       tags:
       - very_sus
 ```
+
+</div>
+
 Removes the tag "very_sus" from the boss, which can later be checked through script conditions.
 </details>
 
+</div>
+
 ***
+
+<div align="center">
 
 ### SET_TIME
 
@@ -833,7 +1068,9 @@ Sets the in-game time of the world the target is in.
 
 <details> 
   <summary>Example</summary>
-  
+
+<div align="left">
+
 ```yml
 eliteScript:
   Example:
@@ -842,10 +1079,17 @@ eliteScript:
       target: SELF
       time: 0
 ```
+
+</div>
+
 Sets the time of the world the boss is in to be 0 ticks.
 </details>
 
+</div>
+
 ***
+
+<div align="center">
 
 ### SET_WEATHER
 
@@ -857,17 +1101,11 @@ Sets the weather of the world the target is in for a set amount of time.
 | `weather` | Sets the weather type| ✅ |
 | `duration` | Sets the duration of the weather pattern | ✅ |
 
-#### weather
-
-The following are valid weather patterns:
-
-- `CLEAR` - Sets the weather to be clear
-- `PRECIPITATION` - Sets the weather to rain / snow, depending on the biome, location height and other vanilla Minecraft considerations.
-- `THUNDER`- Sets the weather to thunderstorm
-
 <details> 
   <summary>Example</summary>
-  
+
+<div align="left">
+
 ```yml
 eliteScript:
   Example:
@@ -877,10 +1115,24 @@ eliteScript:
       weather: THUNDER
       duration: 1200
 ```
+
 Sets the weather of the world the boss is in to be thundering for the next minute.
 </details>
 
+</div>
+
+#### weather
+
+The following are valid weather patterns:
+
+- `CLEAR` - Sets the weather to be clear
+- `PRECIPITATION` - Sets the weather to rain / snow, depending on the biome, location height and other vanilla Minecraft considerations.
+- `THUNDER`- Sets the weather to thunderstorm
+
+
 ***
+
+<div align="center">
 
 ### PLAY_ANIMATION
 
@@ -893,7 +1145,9 @@ Plays the specified animation for a Custom Model using Model Engine. Requires Mo
 
 <details> 
   <summary>Example</summary>
-  
+
+<div align="left">
+
 ```yml
 eliteScript:
   Example:
@@ -902,8 +1156,13 @@ eliteScript:
       target: SELF
       sValue: "fortnite_dance"
 ```
+
+</div>
+
 Sets the boss to play the fortnite_dance animation. Requires the server to have Model Engine, the boss to have a custom disguise and the custom disguise to have an animation called "fortnite_dance".
 </details>
+
+</div>
 
 # Multiple actions
 
