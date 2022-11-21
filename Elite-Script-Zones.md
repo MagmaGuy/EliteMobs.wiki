@@ -8,18 +8,18 @@ Sets the shape of the zone. Valid shapes:
 
 <div align="center">
 
-| Shape Type | Details | Animatable |
-|--------------|:-----------:|:-----------:|
-| [`CYLINDER`](#CYLINDER) | Cylindrical shape | ❌ |
-| [`SPHERE`](#SPHERE) | Spherical shape | ❌ |
-| [`DOME`](#DOME) | Dome shape (half sphere) | ❌ |
-| [`STATIC_RAY`](#STATIC_RAY) | A fixed line between two points | ❌ |
-| [`ROTATING_RAY`](#ROTATING_RAY) | A rotating line between two points | ✅ |
-| [`TRANSLATING_RAY`](#TRANSLATING_RAY) | A line that moves between two initial points to two final points | ✅ |
+| Shape Type | Details | Animatable | Can have border |
+|--------------|:-----------:|:-----------:|:-:|
+| [`CYLINDER`](#CYLINDER) | Cylindrical shape | ❌ | ✅ |
+| [`SPHERE`](#SPHERE) | Spherical shape | ❌ | ✅ |
+| [`DOME`](#DOME) | Dome shape (half sphere) | ❌ | ✅ |
+| [`STATIC_RAY`](#STATIC_RAY) | A fixed line between two points | ❌ | ❌ |
+| [`ROTATING_RAY`](#ROTATING_RAY) | A rotating line between two points | ✅ | ❌ |
+| [`TRANSLATING_RAY`](#TRANSLATING_RAY) | A line that moves between two initial points to two final points | ✅ | ❌ |
 
 </div>
 
-**Important note on animatable zones:**
+### Animatable
 
 Zones with animations start the zone animation when the script is first called. 
 
@@ -30,6 +30,10 @@ Zones are always animated on every tick. This means that if you use the SPAWN_PA
 If you want to make a rotating zone action but want to wait for a set amount of ticks before starting the action, make that a different script and call that script through `RUN_SCRIPT`. Make sure the `RUN_SCRIPT` has the wait time you want.
 
 Zones will stay at the final location once they are done animating.
+
+### Can have border
+
+Certain zones can have borders. Borders mean that `ZONE_BORDER` can be used as the target of the zone. Borders are defined by creating a second, smaller shape inside the first, larger shape. The area between the smaller zone and the larger zone is the border.
 
 <div align="center">
 
@@ -53,9 +57,9 @@ Zones will stay at the final location once they are done animating.
 |--------------|:-----------:|:-----------:|
 | `shape` | Sets the shape of the zone. Should be `CYLINDER` | ✅ |
 |  [`target`](https://github.com/MagmaGuy/EliteMobs/wiki/Elite-Script-Targets)| Sets the location for the center of the cylinder | ✅ |
-| `radius` | Radius | ❌ |
-| `borderRadius` | Border radius | ❌ |
-| `height` | Height | ❌ |
+| `radius` | Radius of the cylinder| ❌ |
+| `borderRadius` | Radius of the inner cylinder | ❌ |
+| `height` | Height of the cylinder | ❌ |
 
 </div>
 
