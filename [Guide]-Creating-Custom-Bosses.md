@@ -370,7 +370,7 @@ powers:
 
 </details>
 
-### List of premade powers
+### Easy configuration - premade powers
 
 A full list of powers can be found in the `~/plugins/EliteMobs/powers` folder. The following list is not necessarily complete [since you can make custom powers](https://github.com/MagmaGuy/EliteMobs/wiki/Elite-Scripts) and some dungeons come with their own powers.
 
@@ -476,7 +476,7 @@ powers:
 
 </details>
 
-### Spawning reinforcements
+### Intermediate configuration - Spawning reinforcements
 
 Reinforcements also go into the powers category, using the following settings:
 
@@ -536,7 +536,7 @@ powers:
 
 </details>
 
-### Creating your own powers
+### Expert configuration - Creating your own powers
 
 It is possible to create your own powers, either on the boss file itself or as a new configuration file in the powers folder. You can learn more about that [here](https://github.com/MagmaGuy/EliteMobs/wiki/Elite-Scripts).
 
@@ -548,10 +548,14 @@ Instanced dungeons can have difficulty settings, and it is possible to make it s
 
 <summary><b>Limiting power options</b></summary>
 
+<div align="left">
+
 | Key | Description | Values | Default |
 |-|:-:|:-:|-|
 | `filename` | Filename of the power. | [String](#string) | none |
 | `difficultyID` | Difficulty name, matching the name of the difficulty in the dungeon package. | [String](#string) | none |
+
+</div>
 
 </details>
 
@@ -572,13 +576,52 @@ powers:
 
 </div>
 
+</details>
+
+***
+
+### spawnMessage
+
+Sets the message to send when the boss spawns. Requires setting up the [announcementPriority](#announcementPriority).
+
+| Key | Values | Default |
+|-|:-:|-|
+| `spawnMessage` | [Strings](#string) and [color codes](#color-codes) | none |
+
+<details> 
+
+<summary><b>Example</b></summary>
+
+<div align="left">
+
+```yml
+announcementPriority: 3
+spawnMessage: I rise once more!
+```
+
+</div>
+
+</details>
+
+
 ***
 
 ### deathMessages
 
-`deathMessages` sets a list of messages that get broadcasted to players upon Custom Boss Death. This is far more extensive than the deathMessage option, and follows this format:
+Sets the list of messages to send when the boss dies. Requires setting up the [announcementPriority](#announcementPriority).
+
+| Key | Values | Default |
+|-|:-:|-|
+| `deathMessages` | [Strings](#string), [color codes](#color-codes) and the placeholders below | none |
+
+<details> 
+
+<summary><b>Example</b></summary>
+
+<div align="left">
 
 ```yml
+announcementPriority: 3
 deathMessages:
 - '&e&l---------------------------------------------'
 - '&4The Test Boss has been killed!'
@@ -589,10 +632,29 @@ deathMessages:
 - '&e&l---------------------------------------------'
 ```
 
-As you can see, it uses the following placeholders: `$damager1name`, `$damager2name`, `$damager3name`, `$damager1damage`, `$damager2damage`, `$damager3damage` and `$players`. `$damager1name` etc. display the display name of the player. `$damager1damage`etc. display the damage the player has dealt to the boss throughout the fight. `$players` displays a list of all damagers. Numbers 1-3 go through players from the highest damage dealt to the lower damage dealt.
+</div>
 
-**Note: this relies on the announcementPriority to be displayed!** 
+</details>
 
+Death messages use the following placeholders:
+
+<details> 
+
+<summary><b>Placeholders</b></summary>
+
+| Value | Description |
+|-|:-:|
+| `$damager1name` | The name of the top damager |
+| `$damager2name` | The name of the second top damager |
+| `$damager3name` | The name of the third top damager |
+| `$damager1damage` | The damage amount of the top damager |
+| `$damager2damage` | The damage amount of second top damager |
+| `$damager3damage` | The damage amount of the third top damager |
+| `$players` | Displays a list of all damagers |
+
+</details>
+
+***
 
 
 
@@ -601,19 +663,43 @@ As you can see, it uses the following placeholders: `$damager1name`, `$damager2n
 
 ## Advanced settings
 
+<div align="center">
+
 ### timeout
 
-`timeout` sets the amount of time, ***in minutes***, that passes before the Custom Boss "escapes" or, in other words, automatically despawns. When set to `0`, the Custom Boss will never despawn from a timeout.
+Sets the amount of time, in minutes, before the Custom Boss despawns.
 
-Example:
+| Key | Values | Default |
+|-|:-:|-|
+| `healthMultiplier` | [Multiplier](#multiplier) | `1.0` |
+
+<details> 
+
+<summary><b>Example</b></summary>
+
+<div align="left">
 
 ```yml
 timeout: 20
 ```
 
+</div>
+
+</details>
+
 ### isPersistent
 
-`isPersistent` sets whether the Custom Boss can survive a chunk unload. This is recommended for big bosses, but not for minions / trash mobs. Too many active persistent Custom Bosses may cause some performance issues (when in the hundreds).
+Sets if the boss can survive a chunk unload. Only recommended for event bosses.
+
+| Key | Values | Default |
+|-|:-:|-|
+| `isPersistent` | `true` / `false` | `false` |
+
+<details> 
+
+<summary><b>Example</b></summary>
+
+<div align="left">
 
 Example:
 
@@ -621,11 +707,24 @@ Example:
 isPersistent: true
 ```
 
+</div>
+
+</details>
+
+
 ### damageModifiers
 
-`damageModifiers` modifies the damage the Custom Boss takes from players. This allows you to set specific weapons that bosses are weak or resistant against.
+Sets weapons that bosses can be strong or weak against.
 
-Example:
+| Key | Values | Default |
+|-|:-:|-|
+| `damageModifiers` | [Material](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Material.html) | none |
+
+<details> 
+
+<summary><b>Example</b></summary>
+
+<div align="left">
 
 ```yml
 damageModifiers:
@@ -633,83 +732,144 @@ damageModifiers:
 - material:TRIDENT,multiplier:2.0
 ```
 
+</div>
+
 In this example, bosses will only take 80% damage from diamond swords (or 20% less), but will take 200% damage from tridents (or 2x more).
+
+</details>
 
 ### normalizedCombat
 
-`normalizedCombat` modifies the boss' damage and max health to follow the settings in MobCombatSettings.yml for the normalized entity. This is useful for creating dungeons, as you no longer have to consider the base damage of each entity type when balancing for combat.
+Modifies the boss' damage and max health to match the values of the normalized entity in `~/plugins/EliteMobs/mobproperties`. This is the default for regional bosses to guarantee a smooth difficulty curve.
+
+| Key | Values | Default |
+|-|:-:|-|
+| `normalizedCombat` | `true` / `false` | `false` |
+
+<details> 
+
+<summary><b>Example</b></summary>
+
+<div align="left">
 
 Example:
 ```yml
-normalizedCombat: INTEGER
+normalizedCombat: true
 ```
 
-### boss phases
+</div>
 
-Phase bosses make the boss completely change once certain health thresholds are reached, which can be used to make the boss harder or just completely different as players kill the boss.
+</details>
 
-[Click here to see how to create a boss with phases!](https://github.com/MagmaGuy/EliteMobs/wiki/%5BGuide%5D-Creating-Boss-Phases)
+### phases
+
+Sets boss phases. Boss phases make the boss change boss files at certain health percentange thresholds. Everything about the boss can change between phases, including entity type and even the health multiplier.
+
+| Key | Values | Default |
+|-|:-:|-|
+| `phases` | [String](#string) | none |
+
+<details> 
+
+<summary><b>Example</b></summary>
+
+<div align="left">
+
+```yml
+phases:
+- phase_2_boss.yml:0.60
+- phase_3_boss.yml:0.30
+```
+
+</div>
+
+This boss would change to the configuration file `phase_2_boss.yml` at 60% health, and to the configuration file `phase_3_boss.yml` at 30% health.
+
+</details>
+
+The following things are important to know when designing a phase boss:
+
+<div align="left">
+
+//todo: this will need more info
+
+- The configuration file for the first phase sets all phases of the boss.
+- Threat / damage counted is kept between phases for players.
+- Switching phases is based on the percentage of health lost, which is preserved when switching to a different phase. This means increasing or decreasing the healthMultiplier between phases will not heal or damage the boss, it will still switch with the same percentage, but will have more or less health for that phase.
+- Phase bosses revert to phase 1 if they go out of combat.
+- Phase bosses which are also regional bosses share the same leash radius and timeout mechanic across all phases, and will respawn as the phase 1 boss when the timer is finished.
+- The configuration file for the last phase sets the loot for the boss.
+- Phases can not be skipped - overkill damage will still make the boss switch phases at the percentage defined.
+- Phase bosses that have mounts cease to be mounted when switching phases.
+
+</div>
+
+***
 
 ### regional boss
+
+//todo: this will need more info
 
 Regional Bosses are bosses that stick to a specific region, respawn on a timer and get dragged back to their spawn point if they leave their region. Regional Bosses are also able to spawn and despawn blocks while entering and leaving combat.
 
 [Click here to see how to create a regional boss!](https://github.com/MagmaGuy/EliteMobs/wiki/%5BGuide%5D-Creating-World-Bosses)
 
-
-### spawnMessage
-
-`spawnMessage` sets the message that gets broadcasted to players upon Custom Boss spawn.
-
-Example:
-
-```yml
-spawnMessage: I rise once more!
-```
-
-**Note: this relies on the announcementPriority to be displayed!** 
-
-
-### deathMessage
-
-`deathMessage` sets the message that gets broadcasted to players upon Custom Boss death. This uses the `$players$ placeholder which gets replaced with a list of all the players that participated in killing the Custom Boss using their display name.
-
-Example:
-
-```yml
-deathMessage: Physical damage, my only weakness!
-```
-
-**Note: this relies on the announcementPriority to be displayed!** 
-
-
-
+***
 
 ### escapeMessage
 
-`escapeMessage` sets the message that gets broadcasted to players upon Custom Boss escape. This only happens if a `timeout` time has been set for the Custom Boss, and when that time has elapsed.
+Sets the message that gets broadcasted to players when the boss escapes through the [timeout](#timeout) mechanic. Requires [announcementPriority](#announcementPriority) to be configured.
+
+| Key | Values | Default |
+|-|:-:|-|
+| `escapeMessage` | [String](#string) | none |
+
+
+<details> 
+
+<summary><b>Example</b></summary>
+
+<div align="left">
 
 ```yml
+announcementPriority: 3
+timeout: 60
 escapeMessage: "Sayonara!"
 ```
 
-**Note: this relies on the announcementPriority to be displayed!** 
+</div>
 
+</details>
+
+***
 
 ## locationMessage
 
-`locationMessage` sets the message shown in the BossBar. This is used to track both Custom Boss health and its location in the server. It uses the following placeholders:
-- $distance - Gets replaced with the distance the player is from the Custom Boss. This is the preferable option.
-- $location - Gets replaced with the x y z location coordinates of the Custom Boss
+Sets the message show in the boss bar. This is used to track both Custom Boss health and its location in the server. Requires the [annoucementPriority](#annoucementPriority) to be configured.
 
+| Key | Values | Default |
+|-|:-:|-|
+| `locationMessage` | [String](#string), [Color codes](color-codes) and the placeholders listed below | none |
 
-Example:
+<details> 
+
+<summary><b>Example</b></summary>
+
+<div align="left">
 
 ```yml
+announcementPriority: 3
 locationMessage: "&4Cool boss: $distance blocks away!"
 ```
 
-**Note: this relies on the announcementPriority to be displayed!** 
+</div>
+
+</details>
+
+| Value | Description |
+|-|:-:|
+| `$distance` | Gets replaced with the distance the player is from the Custom Boss. This is the preferable option. |
+| `$location` | Gets replaced with the x y z location coordinates of the Custom Boss |
 
 
 ## uniqueLootList
@@ -921,3 +1081,11 @@ Example:
 ```yml
 frozen: true
 ```
+
+## announcementPriority
+
+Sets the announcement priority of the boss. Low priorities will make spawns silent, high priorities can do broadcasts and even discord announcements.
+
+
+
+</div>
