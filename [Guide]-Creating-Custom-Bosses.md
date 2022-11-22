@@ -486,12 +486,14 @@ Reinforcements also go into the powers category, using the following settings:
 | `filename` | Filename of the boss to spawn as a reinforcement. Mandatory. | [String](#string) | none |
 | `chance` | Chance of the reinforcement spawning. Optional. | [Double](#double) | `1.0` |
 | `amount` | Sets the amount of reinforcements to spawn. Optional. | [Integer](#integer) | `1` |
-| `inheritAggro` | Makes the reinforcement inherit the aggro from the boss | `true` / `false` | `false` |
+| `inheritAggro` | Makes the reinforcement inherit the aggro from the boss. Optional. | `true` / `false` | `false` |
 | `spawnNearby` | Makes the reinforcements spawn in a 30 block radius from the boss. Optional. | `true` / `false` | `false` |
 | `inheritLevel` | Makes the reinforcement inherit the level of the boss. Optional | `true` / `false` | `false` |
 | `customSpawn` | Makes the reinforcement spawn using the [custom spawn system](https://github.com/MagmaGuy/EliteMobs/wiki/Creating-Custom-Spawns). Only used for `summonType: GLOBAL`
 | `location` | Spawn location. Optional. | `world_name,x,y,z` or `x,y,z` for a location relative to the boss. The offset is relative to the spawn location for regional bosses. | none |
 | `lightningRod` | Special setting for `summonType: ON_COMBAT_ENTER_PLACE_CRYSTAL`. Makes end crystals spawn lightning around them. Optional. | `true` / `false` | none |
+
+Summon types set the conditions for the reinforcements spawning. The following is a list of the valid summon types:
 
 | Value | Description |
 |-|:-:|
@@ -500,6 +502,8 @@ Reinforcements also go into the powers category, using the following settings:
 | `ON_COMBAT_ENTER` | Spawns the reinforcements when the boss enters combat. |
 | `GLOBAL` | Spawns a reinforcement for every online player. Requires the `customSpawn` key to have a valid [custom spawn](https://github.com/MagmaGuy/EliteMobs/wiki/Creating-Custom-Spawns) set. |
 | `ON_COMBAT_ENTER_PLACE_CRYSTAL` | Places end crystal reinforcements on combat enter, only for use with custom dragon fights. |
+
+Note that it is possible to spawn reinforcements through [Elite Scripts](https://github.com/MagmaGuy/EliteMobs/wiki/Elite-Scripts), so there are more customizable ways of spawning reinforcements.
 
 <details> 
 
