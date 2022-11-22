@@ -374,13 +374,9 @@ powers:
 
 A full list of powers can be found in the `~/plugins/EliteMobs/powers` folder. The following list is not necessarily complete [since you can make custom powers](https://github.com/MagmaGuy/EliteMobs/wiki/Elite-Scripts) and some dungeons come with their own powers.
 
-<h4>
-
 <details> 
 
 <summary><b>List of premade elite powers</b></summary>
-
-<h5>
 
 | Power filename | Description |
 |-|:-:|
@@ -453,11 +449,7 @@ A full list of powers can be found in the `~/plugins/EliteMobs/powers` folder. T
 | `zombie_necronomicon.yml` | Makes the boss channel summoning reinforcements. |
 | `zombie_parents.yml` | Spawns the zombie parents reinforcement. |
 
-</h5>
-
 </details>
-
-</h4>
 
 Note that some of the powers are in the [Elite Script](https://github.com/MagmaGuy/EliteMobs/wiki/Elite-Scripts) format, and can be customized.
 
@@ -488,13 +480,9 @@ powers:
 
 Reinforcements also go into the powers category, using the following settings:
 
-<h4>
-
 <details> 
 
 <summary><b>Reinforcement settings</b></summary>
-
-<h5>
 
 | Key | Description | Values | Default |
 |-|:-:|:-:|-|
@@ -509,21 +497,13 @@ Reinforcements also go into the powers category, using the following settings:
 | `location` | Spawn location. Optional. | `world_name,x,y,z` or `x,y,z` for a location relative to the boss. The offset is relative to the spawn location for regional bosses. | none |
 | `lightningRod` | Special setting for `summonType: ON_COMBAT_ENTER_PLACE_CRYSTAL`. Makes end crystals spawn lightning around them. Optional. | `true` / `false` | none |
 
-</h5>
-
 </details>
 
-</h4>
-
 Summon types set the conditions for the reinforcements spawning. The following is a list of the valid summon types:
-
-<h4>
 
 <details> 
 
 <summary><b>Summon types</b></summary>
-
-<h5>
 
 | Value | Description |
 |-|:-:|
@@ -533,11 +513,7 @@ Summon types set the conditions for the reinforcements spawning. The following i
 | `GLOBAL` | Spawns a reinforcement for every online player. Requires the `customSpawn` key to have a valid [custom spawn](https://github.com/MagmaGuy/EliteMobs/wiki/Creating-Custom-Spawns) set. |
 | `ON_COMBAT_ENTER_PLACE_CRYSTAL` | Places end crystal reinforcements on combat enter, only for use with custom dragon fights. |
 
-</h5>
-
 </details>
-
-</h4>
 
 Note that it is possible to spawn reinforcements through [Elite Scripts](https://github.com/MagmaGuy/EliteMobs/wiki/Elite-Scripts), so there are more customizable ways of spawning reinforcements.
 
