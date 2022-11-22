@@ -78,7 +78,6 @@ onDamagedMessages:
 
 </div>
 
-Will set the action bar to say Hello World to a direct target.
 </details>
 
 </div>
