@@ -42,4 +42,4 @@ eliteScript:
       global: 20
 ```
 
-This script would make the elite jump when hit by a player or when hit by the player.
+This script would make the elite jump when hit by a player or when targeting a player.
