@@ -11,7 +11,8 @@ eliteScript:
       bossIsAlive: true
     Actions:
     - action: PLACE_BLOCK
-      target: DIRECT_TARGET
+      Target:
+        targetType: DIRECT_TARGET
       duration: 20
       material: DIRT
       offset: 0,3,0
