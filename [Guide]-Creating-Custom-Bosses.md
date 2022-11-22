@@ -118,6 +118,15 @@ Example:
 healthMultiplier: 1.2
 ```
 
+#### Multiplier
+
+Multipliers are just a specific application of [doubles](double). Taking health multipliers as an example, numbers between `0.0` and `1.0` lower the boss health, and numbers between `1.0` and infinity increase the boss health. `0.5` will result in halving an amount, and `2.0` will double an amount.
+
+Example:
+```yml
+healthMultiplier: 0.5
+```
+
 ## Basic settings
 
 <div align="center">
@@ -138,7 +147,6 @@ Sets if the boss is enabled.
 
 ```yml
 isEnabled: true
-entityType: ZOMBIE
 ```
 
 </div>
@@ -177,7 +185,7 @@ Sets the name of the boss.
 
 | Key | Values | Default |
 |-|:-:|-|
-| `name` | [String](#string), accepts [color codes](#color_codes) and the placeholders listed below | "Default Name" |
+| `name` | [String](#string), accepts [color codes](#color-codes) and the placeholders listed below | "Default Name" |
 
 | Placeholder | Description | Example |Output (for a level 10 boss) |
 |-|:-:|:-:|-|
@@ -206,26 +214,40 @@ name: "$normalLevel &cCool boss!"
 
 ### level
 
-`level` sets the level of the Custom Boss. The valid options for these are:
+Sets the level of the boss.
 
-* ***Any positive natural numeric value***
-* ***`dynamic`***
+| Key | Values | Default |
+|-|:-:|-|
+| `entityType` | Positive [integer](#integer) numbers or `dynamic` | `dynamic` |
 
-Using a positive natural number (such as a number between `1` and `1500`) will force the Custom Boss to always use that level.
+`dynamic` is used for events and adjusts to the level of nearby players at the time of the boss spawn.
+It is not recommended for regional bosses.
 
-`dynamic` sets the mob level to be challenging for the highest tier player currently online. As such, no one in the server will find it easy to kill, although lower tier players will have a particularly hard time at it. Also note that this is ignored in the spawn command, as you set the level in the command arguments.
+<details> 
 
-Example:
+<summary><b>Example</b></summary>
+
+<div align="left">
 
 ```yml
 level: 1
 ```
 
+</div>
+
+</details>
+
 ***
 
 ### healthMultiplier
 
-`healthMultiplier` modifies the amount of hit necessary to kill a Custom Boss. Values between `0.0001` and `0.9999` lower the amount of hits needed to kill the Custom Boss. Values above `1` increase the amount of hits needed to kill the Custom Boss. This multiplier doesn't actually change the health, just give it damage reduction or damage increase (armor), but it is called `healthMultiplier` for the sake of simplicity.
+Sets the health of the boss.
+
+| Key | Values | Default |
+|-|:-:|-|
+| `entityType` | [Multiplier](#multiplier) | `1.0` |
+
+
 
 Example: 
 
