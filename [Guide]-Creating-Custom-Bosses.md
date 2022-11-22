@@ -462,6 +462,14 @@ Note that some of the powers are in the [Elite Script](https://github.com/MagmaG
 ```yml
 powers:
 - hyper_loot.yml
+- summonType: ON_COMBAT_ENTER
+  filename: test_boss.yml
+  spawnNearby: true
+  inheritAggro: true
+  inheritLevel: true
+- filename: movement_speed.yml
+  difficultyID:
+  - myDifficultyName
 ```
 
 </div>
