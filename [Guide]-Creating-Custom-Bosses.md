@@ -1,41 +1,5 @@
 - [Creating custom bosses](#creating-custom-bosses)
 - [Webapp](#webapp)
-- [Before you begin](#before-you-begin)
-  * [Example boss](#example-boss)
-  * [isEnabled](#isenabled)
-  * [entityType](#entitytype)
-  * [name](#name)
-  * [level](#level)
-  * [timeout](#timeout)
-  * [isPersistent](#ispersistent)
-  * [healthMultiplier](#healthmultiplier)
-  * [damageMultiplier](#damagemultiplier)
-  * [helmet/chestplate/leggings/boots/mainhand/offhand](#helmet-chestplate-leggings-boots-mainhand-offhand)
-  * [isBaby](#isbaby)
-  * [powers](#powers)
-  * [boss phases](#boss-phases)
-  * [regional boss](#regional-boss)
-  * [spawnMessage](#spawnmessage)
-  * [deathMessage](#deathmessage)
-  * [deathMessages](#deathmessages)
-  * [escapeMessage](#escapemessage)
-  * [locationMessage](#locationmessage)
-  * [uniqueLootList](#uniquelootlist)
-  * [dropsEliteMobsLoot](#dropselitemobsloot)
-  * [dropsVanillaLoot](#dropsvanillaloot)
-  * [trails](#trails)
-  * [onDamageMessages](#ondamagemessages)
-  * [onDamagedMessages](#ondamagedmessages)
-  * [mountedEntity](#mountedentity)
-  * [announcementPriority](#announcementpriority)
-  * [followDistance](#followdistance)
-  * [onDeathCommands](#ondeathcommands)
-  * [onSpawnCommands](#onspawncommands)
-  * [onCombatEnterCommands:](#oncombatentercommands-)
-  * [onCombatLeaveCommands:](#oncombatleavecommands-)
-  * [disguise](#disguise)
-  * [customModel](#custommodel)
-  * [frozen](#frozen)
 
 <small><i><a href='http://ecotrust-canada.github.io/markdown-toc/'>Table of contents generated with markdown-toc</a></i></small>
 
@@ -48,6 +12,18 @@
 
 # Before you begin
 
+## Where do boss files go?
+
+Boss files go into the configuration folder `~/plugins/EliteMobs/custombosses`.
+
+It is possible to create subfolders, such as `~/plugins/EliteMobs/custombosses/mybosses`. This is recommended to keep things organized.
+
+Files are stored in the `.yml` file format and [Notepad++](https://notepad-plus-plus.org/) is the recommended file editing software for configuration work. One file defines one boss, though it is possible to spawn the same boss several times and even set several spawn locations for the same boss file.
+
+It is possible to use the [webapp](https://magmaguy.com/webapp/webapp.html) to quickly and easily create custom bosses and more.
+
+## Smallest possible configuration
+
 **Please note that the smallest possible configuration file for a Custom Boss is:**
 ```yml
 entityType: TYPE
@@ -57,11 +33,14 @@ entityType: TYPE
 
 ## Example boss
 
-Firstly, you need to know where to find the custom bosses. All EliteMobs custom bosses are in the ~/EliteMobs/custombosses folder (where ~ is whatever your plugin directory is).
+<div align="center">
 
-Each custom boss is stored as its own file, meaning that if you want to create bosses you'll need to create a new file and upload it to this directory. I recommend you following the naming format (meaning names_are_lowercase_and_separated_with_underscores.yml).
+Let's take a look at an example of what a bossfile looks like.
 
-By default, EliteMobs comes preloaded with a default Custom Boss in the configuration file `test_boss.yml` which exists to help admins learn the capabilities of these bosses. We'll be using this boss as an example throughout this guide. This file has the following settings:
+<details> 
+<summary><b>Example</b></summary>
+
+<div align="left">
 
 ```yml
 isEnabled: true
@@ -92,49 +71,141 @@ dropsVanillaLoot: true
 trails:
 - BARRIER
 onDamageMessages:
-- I've hit you!
+- "I've hit you!"
 onDamagedMessages:
-- I've been hit!
+- "I've been hit!"
 ```
 
-## isEnabled
+</div>
 
-`isEnabled` sets whether or not the Custom Boss is enabled. ***Important:*** if you disable Elite Mobs associated to events, you will cause errors. You need to disable the events in the events folder instead. This is only meant to prevent Custom Bosses to spawn from commands.
+Will set the action bar to say Hello World to a direct target.
+</details>
 
-## entityType
+</div>
 
-`entityType` sets the type of entity the Boss Mob will be. ***This uses the Spigot API values which you can find [here](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/entity/EntityType.html). Only entity types that can be Elite Mobs in the first place can be Custom Bosses (the entities in the mobproperties folder).***
+## Breakdown of commonly used values
+
+The following value types are frequently used in the plugin:
+
+### String
+
+Strings are words or sentences, and should be placed between single quotes (`'example 1'`) or double quotes (`"example 2"`).
+
+#### Color codes
+
+String values can frequently have color codes. This uses the traditional color code system, which you can find [here](https://minecraftitemids.com/color-codes).
 
 Example:
+
+```yml
+name: "&cRed Rocket"
+```
+
+### Integer
+
+Integers are whole numbers, such as `-100`, `0`, `123` and so on.
+
+Example:
+```yml
+level: 10
+```
+
+### Double
+
+Doubles are non-whole numbers, such as `-11.12391` and `2391.1234`.
+
+Example:
+```yml
+healthMultiplier: 1.2
+```
+
+## Basic settings
+
+<div align="center">
+
+### isEnabled
+
+Sets if the boss is enabled.
+
+| Key | Values | Default |
+|-|:-:|-|
+| `isEnabled` | `true` / `false` | `true` |
+
+<details> 
+
+<summary><b>Example</b></summary>
+
+<div align="left">
+
+```yml
+isEnabled: true
+entityType: ZOMBIE
+```
+
+</div>
+
+</details>
+
+***
+
+### entityType
+
+Sets the entity type of the boss.
+
+| Key | Values | Default |
+|-|:-:|-|
+| `entityType` | [Pick from here](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/entity/EntityType.html). <br> Value must also be present in `~plugins/EliteMobs/mobproperties`. | `ZOMBIE`|
+
+<details> 
+
+<summary><b>Example</b></summary>
+
+<div align="left">
 
 ```yml
 entityType: ZOMBIE
 ```
 
-## name
+</div>
 
-`name` sets the display name of the Custom Boss. ***If you want to use color codes, make sure you surround your name with '' (such as '&2Test')***
+</details>
 
-Example:
+***
+
+### name
+
+Sets the name of the boss.
+
+| Key | Values | Default |
+|-|:-:|-|
+| `name` | [String](#string), accepts [color codes](#color_codes) and the placeholders listed below | "Default Name" |
+
+| Placeholder | Description | Example |Output (for a level 10 boss) |
+|-|:-:|:-:|-|
+| `$level` | Replaces with the level | "$level Cool boss" | `10 Cool boss` |
+| `$normalLevel` | Replaces with the level, made for normal mobs | `"$normalLevel Cool boss"` | `[10] Cool boss` |
+| `$minibossLevel` | Replaces with the level, made for minibosses | `"$minibossLevel Cool boss"` | `〖10〗 Cool boss` |
+| `$bossLevel` | Replaces with the level, made for bosses | `"$bossLevel Cool boss"` | `『10』 Cool boss` |
+| `$reinforcementLevel` | Replaces with the level, made for reinforcements | `"$reinforcementLevel Cool boss"` | `〔10〕 Cool Boss` |
+| `$eventBossLevel` | Replaces with the level, made for event bosses | `"$eventBossLevel Cool boss"` | `「10」 Cool boss` |
+
+<details> 
+
+<summary><b>Example</b></summary>
+
+<div align="left">
 
 ```yml
-name: "$level &cCool boss!"
+name: "$normalLevel &cCool boss!"
 ```
 
-Placeholders:
+</div>
 
-Names have the following placeholders. To exemplify what this looks like, let's assume the boss is level 1.
+</details>
 
-- `$level` - "$level Cool boss" - 1 Cool boss
-- `$normalLevel` - "$normalLevel Cool boss" - [1] Cool boss
-- `$minibossLevel`- "$minibossLevel Cool boss" - 〖1〗 Cool boss
-- `$bossLevel` - "$bossLevel Cool boss" - 『1』 Cool boss
-- `$reinforcementLevel` - "$reinforcementLevel Cool boss" - 〔1〕 Cool Boss
-- `$eventBossLevel`- "$eventBossLevel Cool boss" - 「1」 Cool boss
+***
 
-Note: all placeholders other than `$level` come with their own color codes.
-
-## level
+### level
 
 `level` sets the level of the Custom Boss. The valid options for these are:
 
@@ -151,27 +222,9 @@ Example:
 level: 1
 ```
 
-## timeout
+***
 
-`timeout` sets the amount of time, ***in minutes***, that passes before the Custom Boss "escapes" or, in other words, automatically despawns. When set to `0`, the Custom Boss will never despawn from a timeout.
-
-Example:
-
-```yml
-timeout: 20
-```
-
-## isPersistent
-
-`isPersistent` sets whether the Custom Boss can survive a chunk unload. This is recommended for big bosses, but not for minions / trash mobs. Too many active persistent Custom Bosses may cause some performance issues (when in the hundreds).
-
-Example:
-
-```yml
-isPersistent: true
-```
-
-## healthMultiplier
+### healthMultiplier
 
 `healthMultiplier` modifies the amount of hit necessary to kill a Custom Boss. Values between `0.0001` and `0.9999` lower the amount of hits needed to kill the Custom Boss. Values above `1` increase the amount of hits needed to kill the Custom Boss. This multiplier doesn't actually change the health, just give it damage reduction or damage increase (armor), but it is called `healthMultiplier` for the sake of simplicity.
 
@@ -181,7 +234,9 @@ Example:
 healthMultiplier: 1.5
 ```
 
-## damageMultiplier
+***
+
+### damageMultiplier
 
 `damageMultiplier` modifies the damage the Custom Boss deals to players. Values between `0.0001` and `0.9999` lowers the damage. Values above `1` increase it. Does not affect the custom damage of some very specific powers (such as the GoldShotgun).
 
@@ -191,28 +246,18 @@ Example:
 damageMultiplier: 1.5
 ```
 
-## damageModifiers
+***
 
-`damageModifiers` modifies the damage the Custom Boss takes from players. This allows you to set specific weapons that bosses are weak or resistant against.
+## isBaby
 
-Example:
-
-```yml
-damageModifiers:
-- material:DIAMOND_SWORD,multiplier:0.8
-- material:TRIDENT,multiplier:2.0
-```
-
-In this example, bosses will only take 80% damage from diamond swords (or 20% less), but will take 200% damage from tridents (or 2x more).
-
-## normalizedCombat
-
-`normalizedCombat` modifies the boss' damage and max health to follow the settings in MobCombatSettings.yml for the normalized entity. This is useful for creating dungeons, as you no longer have to consider the base damage of each entity type when balancing for combat.
+`isBaby` sets whether that Custom Boss is spawned as a baby entity. This is only applicable for entity types that can have baby entity variants, such as Zombies.
 
 Example:
 ```yml
-normalizedCombat: INTEGER
+isBaby: true
 ```
+
+***
 
 ## helmet/chestplate/leggings/boots/mainhand/offhand
 
@@ -233,15 +278,7 @@ mainHand: DIAMOND_SWORD
 offHand: SHIELD
 ```
 
-
-## isBaby
-
-`isBaby` sets whether that Custom Boss is spawned as a baby entity. This is only applicable for entity types that can have baby entity variants, such as Zombies.
-
-Example:
-```yml
-isBaby: true
-```
+***
 
 ## powers
 
@@ -256,46 +293,9 @@ powers:
 
 **Note: Do you want the boss to spawn reinforcements?** [Click here!](https://github.com/MagmaGuy/EliteMobs/wiki/%5BGuide%5D-Creating-Custom-Reinforcements)
 
-## boss phases
+***
 
-Phase bosses make the boss completely change once certain health thresholds are reached, which can be used to make the boss harder or just completely different as players kill the boss.
-
-[Click here to see how to create a boss with phases!](https://github.com/MagmaGuy/EliteMobs/wiki/%5BGuide%5D-Creating-Boss-Phases)
-
-## regional boss
-
-Regional Bosses are bosses that stick to a specific region, respawn on a timer and get dragged back to their spawn point if they leave their region. Regional Bosses are also able to spawn and despawn blocks while entering and leaving combat.
-
-[Click here to see how to create a regional boss!](https://github.com/MagmaGuy/EliteMobs/wiki/%5BGuide%5D-Creating-World-Bosses)
-
-
-## spawnMessage
-
-`spawnMessage` sets the message that gets broadcasted to players upon Custom Boss spawn.
-
-Example:
-
-```yml
-spawnMessage: I rise once more!
-```
-
-**Note: this relies on the announcementPriority to be displayed!** 
-
-
-## deathMessage
-
-`deathMessage` sets the message that gets broadcasted to players upon Custom Boss death. This uses the `$players$ placeholder which gets replaced with a list of all the players that participated in killing the Custom Boss using their display name.
-
-Example:
-
-```yml
-deathMessage: Physical damage, my only weakness!
-```
-
-**Note: this relies on the announcementPriority to be displayed!** 
-
-
-## deathMessages
+### deathMessages
 
 `deathMessages` sets a list of messages that get broadcasted to players upon Custom Boss Death. This is far more extensive than the deathMessage option, and follows this format:
 
@@ -314,7 +314,99 @@ As you can see, it uses the following placeholders: `$damager1name`, `$damager2n
 
 **Note: this relies on the announcementPriority to be displayed!** 
 
-## escapeMessage
+
+
+
+
+</div>
+
+## Advanced settings
+
+### timeout
+
+`timeout` sets the amount of time, ***in minutes***, that passes before the Custom Boss "escapes" or, in other words, automatically despawns. When set to `0`, the Custom Boss will never despawn from a timeout.
+
+Example:
+
+```yml
+timeout: 20
+```
+
+### isPersistent
+
+`isPersistent` sets whether the Custom Boss can survive a chunk unload. This is recommended for big bosses, but not for minions / trash mobs. Too many active persistent Custom Bosses may cause some performance issues (when in the hundreds).
+
+Example:
+
+```yml
+isPersistent: true
+```
+
+### damageModifiers
+
+`damageModifiers` modifies the damage the Custom Boss takes from players. This allows you to set specific weapons that bosses are weak or resistant against.
+
+Example:
+
+```yml
+damageModifiers:
+- material:DIAMOND_SWORD,multiplier:0.8
+- material:TRIDENT,multiplier:2.0
+```
+
+In this example, bosses will only take 80% damage from diamond swords (or 20% less), but will take 200% damage from tridents (or 2x more).
+
+### normalizedCombat
+
+`normalizedCombat` modifies the boss' damage and max health to follow the settings in MobCombatSettings.yml for the normalized entity. This is useful for creating dungeons, as you no longer have to consider the base damage of each entity type when balancing for combat.
+
+Example:
+```yml
+normalizedCombat: INTEGER
+```
+
+### boss phases
+
+Phase bosses make the boss completely change once certain health thresholds are reached, which can be used to make the boss harder or just completely different as players kill the boss.
+
+[Click here to see how to create a boss with phases!](https://github.com/MagmaGuy/EliteMobs/wiki/%5BGuide%5D-Creating-Boss-Phases)
+
+### regional boss
+
+Regional Bosses are bosses that stick to a specific region, respawn on a timer and get dragged back to their spawn point if they leave their region. Regional Bosses are also able to spawn and despawn blocks while entering and leaving combat.
+
+[Click here to see how to create a regional boss!](https://github.com/MagmaGuy/EliteMobs/wiki/%5BGuide%5D-Creating-World-Bosses)
+
+
+### spawnMessage
+
+`spawnMessage` sets the message that gets broadcasted to players upon Custom Boss spawn.
+
+Example:
+
+```yml
+spawnMessage: I rise once more!
+```
+
+**Note: this relies on the announcementPriority to be displayed!** 
+
+
+### deathMessage
+
+`deathMessage` sets the message that gets broadcasted to players upon Custom Boss death. This uses the `$players$ placeholder which gets replaced with a list of all the players that participated in killing the Custom Boss using their display name.
+
+Example:
+
+```yml
+deathMessage: Physical damage, my only weakness!
+```
+
+**Note: this relies on the announcementPriority to be displayed!** 
+
+
+
+
+### escapeMessage
 
 `escapeMessage` sets the message that gets broadcasted to players upon Custom Boss escape. This only happens if a `timeout` time has been set for the Custom Boss, and when that time has elapsed.
 
