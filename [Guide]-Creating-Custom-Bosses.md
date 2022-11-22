@@ -1,7 +1,4 @@
-- [Creating custom bosses](#creating-custom-bosses)
-- [Webapp](#webapp)
 
-<small><i><a href='http://ecotrust-canada.github.io/markdown-toc/'>Table of contents generated with markdown-toc</a></i></small>
 
 
 # Creating custom bosses
@@ -245,50 +242,95 @@ Sets the health of the boss.
 
 | Key | Values | Default |
 |-|:-:|-|
-| `entityType` | [Multiplier](#multiplier) | `1.0` |
+| `healthMultiplier` | [Multiplier](#multiplier) | `1.0` |
 
+<details> 
 
+<summary><b>Example</b></summary>
 
-Example: 
+<div align="left">
 
 ```yml
 healthMultiplier: 1.5
 ```
 
+</div>
+
+</details>
+
 ***
 
 ### damageMultiplier
 
-`damageMultiplier` modifies the damage the Custom Boss deals to players. Values between `0.0001` and `0.9999` lowers the damage. Values above `1` increase it. Does not affect the custom damage of some very specific powers (such as the GoldShotgun).
+Sets the damage multiplier of the boss.
 
-Example:
+| Key | Values | Default |
+|-|:-:|-|
+| `damageMultiplier` | [Multiplier](#multiplier) | `1.0` |
+
+<details> 
+
+<summary><b>Example</b></summary>
+
+<div align="left">
 
 ```yml
 damageMultiplier: 1.5
 ```
 
+</div>
+
+</details>
+
 ***
 
 ## isBaby
 
-`isBaby` sets whether that Custom Boss is spawned as a baby entity. This is only applicable for entity types that can have baby entity variants, such as Zombies.
+Sets if the boss uses the baby variant of the mob. Can only be applied to mobs with baby variants.
 
-Example:
+| Key | Values | Default |
+|-|:-:|-|
+| `isBaby` | `true` / `false` | `false` |
+
+<details> 
+
+<summary><b>Example</b></summary>
+
+<div align="left">
+
 ```yml
 isBaby: true
 ```
+
+</div>
+
+</details>
+
 
 ***
 
 ## helmet/chestplate/leggings/boots/mainhand/offhand
 
-`helmet`/`chestplate`/`leggings`/`boots`/`mainHand`/`offHand` set the items in those slots. ***This uses the Spigot API values which you can find [here](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Material.html).*** This only affects entity types that can wear armor.
+Sets the armor of the boss. Not all minecraft models are able to show armor. Boss armor is purely cosmetic and does not affect gameplay.
+
+| Key | Values | Default |
+|-|:-:|-|
+| `helmet` | [Material](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Material.html) | none |
+| `chestplate` | [Material](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Material.html) | none |
+| `leggings` | [Material](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Material.html) | none |
+| `boots` | [Material](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Material.html) | none |
+| `mainHand` | [Material](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Material.html) | none |
+| `offHand` | [Material](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Material.html) | none |
 
 **Note:** This field also lets you set custom models for items. To set the custom model ID, add the ID after the material type following this format: `ITEM_MATERIAL:ID`. Example: `DIAMOND_SWORD:1` sets the boss to wear a diamond sword with the custom model #1 in your texture pack.
 
 **Note 2:** This field also lets you set custom leather colors with the format `ITEM_MATERIAL:CODE` where the code is the hexadecimal representation of the color. Example: `LEATHER_LEGGINGS:0x000000` would create black leggings. You can the hex codes with the format `0xCODE` [here](https://www.w3schools.com/colors/colors_hexadecimal.asp).
 
-Example:
+<details> 
+
+<summary><b>Example</b></summary>
+
+<div align="left">
 
 ```yml
 helmet: 198c4123-cafc-45df-ba79-02a421eb8ce7
@@ -299,20 +341,202 @@ mainHand: DIAMOND_SWORD
 offHand: SHIELD
 ```
 
+</div>
+
+</details>
+
 ***
 
 ## powers
 
-`powers` lists the powers that the Custom Boss has. These powers are the filenames of the powers that can be found the in `~/EliteMobs/powers` directory. Some entity types can't have certain powers, and though I can not provide a full list of incompatibilities, I'll let you know that the Phantom entity is prone to causing a some issues. These are not fixable, as they are vanilla Minecraft limitations.
+Sets the powers the boss has.
 
-Example:
+| Key | Values | Default |
+|-|:-:|-|
+| `powers` | Refer to the list below | none |
+
+<details> 
+
+<summary><b>Example</b></summary>
+
+<div align="left">
 
 ```yml
 powers:
 - hyper_loot.yml
 ```
 
-**Note: Do you want the boss to spawn reinforcements?** [Click here!](https://github.com/MagmaGuy/EliteMobs/wiki/%5BGuide%5D-Creating-Custom-Reinforcements)
+</div>
+
+</details>
+
+### List of premade powers
+
+A full list of powers can be found in the `~/plugins/EliteMobs/powers` folder. The following list is not necessarily complete [since you can make custom powers](https://github.com/MagmaGuy/EliteMobs/wiki/Elite-Scripts) and some dungeons come with their own powers.
+
+<details> 
+
+<summary><b>List of premade elite powers</b></summary>
+
+| Power filename | Description |
+|-|:-:|
+| `attack_fireworks.yml` | Boss shoots fireworks when hit. |
+| `arrow_rain.yml` | Makes arrows rain from the sky. |
+| `attack_arrow.yml` | Makes the boss shoot arrows. |
+| `attack_blinding.yml` | Gives the blindness potion effect on attack. |
+| `attack_confusing.yml` | Gives the nausea potion effect on attack. |
+| `attack_fire.yml` | Sets players on fire on attack. |
+| `attack_fireball.yml` | Makes the boss shoot fireballs. |
+| `attack_freeze.yml` | Makes the boss freeze players on hit. |
+| `attack_gravity.yml` | Gives the levitation potion effect on attack.  |
+| `attack_lightning.yml` | Strikes lightning at nearby players. |
+| `attack_poison.yml` | Applies poison on attacks. |
+| `attack_push.yml` | Increases knockback of attacks. |
+| `attack_vaccuum.yml` | Pulls players towards the boss on attack. |
+| `attack_weakness.yml` | Applies the weakness potion effect on attack. |
+| `attack_web.yml` | Spawns a web at the player location on player damage. |
+| `attack_wither.yml` | Applies the wither potion effect on attack. |
+| `bonus_coins.yml` | Drops extra coins. |
+| `bonus_loot.yml` | Drops extra loot. |
+| `bullet_hell.yml` | Makes the boss levitate and shoot several tracking arrows. |
+| `channel_healing.yml` | Makes the boss heal other nearby bosses. |
+| `corpse.yml` | Spawns a bone block on boss death. |
+| `death_slice.yml` | Creates a damage zone around the boss. |
+| `ender_dragon_aimed_fireball.yml` | Makes the dragon shoot fireballs. |
+| `ender_dragon_arrow_bombardment.yml` | Makes the dragon shoot arrows. |
+| `ender_dragon_disco_fireballs.yml` | Makes the dragon rotate fireballs around itself and then shoot them. |
+| `ender_dragon_empowered_lightning.yml` | Makes lightning strike with a custom block animation for destruction. |
+| `ender_dragon_ender_fireball_bombardment.yml` | Makes the dragon shoot ender fireballs. |
+| `ender_dragon_endermite_bombardment.yml` | Makes the dragon spawn endermite reinforcements. |
+| `ender_dragon_fireball_bombardment.yml` | Makes the dragon shoot fireballs. |
+| `ender_dragon_potion_bombardment.yml` | Makes the dragon shoot potions. |
+| `ender_dragon_shockwave.yml` | Makes the dragon destroy the combat arena. |
+| `ender_dragon_tornado.yml` | Makes the dragon spawn a tornado. |
+| `firestorm.yml` | Spawns several damaging flame pillars. |
+| `fireworks_barrage.yml` | Makes the boss shoot several fireworks rockets. |
+| `flame_pyre.yml` | Makes a flame pillar appear on the boss. |
+| `flamethrower.yml` | Makes the boss shoot a flamethrower. |
+| `frost_cone.yml` | Makes the boss shoot snowballs in a direction. |
+| `frost_walker.yml` | Gives the boss frost walking boots to walk on water. |
+| `gold_explosion.yml` | Spawns damaging gold nuggets on the boss that can be blocked. |
+| `gold_shotgun.yml` | Spawns damaging gold nuggets in a direction that can be blocked. |
+| `ground_pound.yml` | Makes the boss jump and drop to the floor with knockback. |
+| `hyper_loot.yml` | Drops 10x the normal loot. |
+| `implosion.yml` | Pulls all nearby entities towards the boss on death. |
+| `invisibility.yml` | Makes the boss invisible. |
+| `invulnerability_arrow.yml` | Makes the boss immune to projectiles. |
+| `invulnerability_fall_damage.yml` | Makes the boss immune to fall damage. |
+| `invulnerability_fire.yml` | Makes the boss immune to fire damage. |
+| `invulnerability_knockback.yml` | Makes the boss immune to damage knockback. |
+| `lightning_bolts.yml` | Spawns lightning bolts. |
+| `meteor_shower.yml` | Spawns several fireballs from the sky. |
+| `moonwalk.yml` | Makes the boss jump extra high. |
+| `movement_speed.yml` | Makes the boss extra fast. |
+| `photon_ray.yml` | Spawns a damaging ray that will bounce off of walls. |
+| `plasma_blaster.yml` | Spawns a slow moving green projectile. |
+| `shield_wall.yml` | Spawns shields that will protect the boss from a specific direction until destroyed. |
+| `skeleton_pillar.yml` | Spawns two pillars of particles that damage players in the zone. |
+| `skeleton_tracking_arrow.yml` | Spawns a tracking arrow. |
+| `spirit_walk.yml` | Makes the boss teleport to a nearby safe location if it keeps getting hit without being able to damage a player. |
+| `summon_embers.yml` | Summons the embers reinforcement. |
+| `summon_the_returned.yml` | Summons the returned reinforcement. |
+| `taunt.yml` | Taunts the player with messages. |
+| `taze.yml` | Tazes the player, shocking it and applying knockback. |
+| `thunderstorm.yml` | Spawns several lightning bolts. |
+| `tracking_fireball.yml` | Spawns a fireball that follows a player. |
+| `zombie_bloat.yml` | Knocks players away from the boss. |
+| `zombie_friends.yml` | Spawns the zombie friends reinforcement. |
+| `zombie_necronomicon.yml` | Makes the boss channel summoning reinforcements. |
+| `zombie_parents.yml` | Spawns the zombie parents reinforcement. |
+
+</details>
+
+Note that some of the powers are in the [Elite Script](https://github.com/MagmaGuy/EliteMobs/wiki/Elite-Scripts) format, and can be customized.
+
+<details> 
+
+<summary><b>Example</b></summary>
+
+<div align="left">
+
+```yml
+powers:
+- hyper_loot.yml
+```
+
+</div>
+
+</details>
+
+### Spawning reinforcements
+
+Reinforcements also go into the powers category, using the following settings:
+
+| Key | Description | Values | Default |
+|-|:-:|:-:|-|
+| `summonType` | What triggers the reinforcement spawn. Mandatory. | Refer to the list below | none |
+| `filename` | Filename of the boss to spawn as a reinforcement. Mandatory. | [String](#string) | none |
+| `chance` | Chance of the reinforcement spawning. Optional. | [Double](#double) | `1.0` |
+| `amount` | Sets the amount of reinforcements to spawn. Optional. | [Integer](#integer) | `1` |
+| `inheritAggro` | Makes the reinforcement inherit the aggro from the boss | `true` / `false` | `false` |
+| `spawnNearby` | Makes the reinforcements spawn in a 30 block radius from the boss. Optional. | `true` / `false` | `false` |
+| `inheritLevel` | Makes the reinforcement inherit the level of the boss. Optional | `true` / `false` | `false` |
+| `customSpawn` | Makes the reinforcement spawn using the [custom spawn system](https://github.com/MagmaGuy/EliteMobs/wiki/Creating-Custom-Spawns). Only used for `summonType: GLOBAL`
+| `location` | Spawn location. Optional. | `world_name,x,y,z` or `x,y,z` for a location relative to the boss. The offset is relative to the spawn location for regional bosses. | none |
+| `lightningRod` | Special setting for `summonType: ON_COMBAT_ENTER_PLACE_CRYSTAL`. Makes end crystals spawn lightning around them. Optional. | `true` / `false` | none |
+
+| Value | Description |
+|-|:-:|
+| `ONCE` | Only spawns the reinforcements once, the first time the boss is damaged. |
+| `ON_HIT`  | Spawns the reinforcements on hit. |
+| `ON_COMBAT_ENTER` | Spawns the reinforcements when the boss enters combat. |
+| `GLOBAL` | Spawns a reinforcement for every online player. Requires the `customSpawn` key to have a valid [custom spawn](https://github.com/MagmaGuy/EliteMobs/wiki/Creating-Custom-Spawns) set. |
+| `ON_COMBAT_ENTER_PLACE_CRYSTAL` | Places end crystal reinforcements on combat enter, only for use with custom dragon fights. |
+
+<details> 
+
+<summary><b>Example</b></summary>
+
+<div align="left">
+
+```yml
+powers:
+- summonType: ON_COMBAT_ENTER
+  filename: test_boss.yml
+  spawnNearby: true
+  inheritAggro: true
+  inheritLevel: true
+```
+
+</div>
+
+### Creating your own powers
+
+It is possible to create your own powers, either on the boss file itself or as a new configuration file in the powers folder. You can learn more about that [here](https://github.com/MagmaGuy/EliteMobs/wiki/Elite-Scripts).
+
+### Limiting powers based on instanced dungeon difficulty
+
+Instanced dungeons can have difficulty settings, and it is possible to make it so a specific power is only enabled for specific difficulties.
+
+| Key | Description | Values | Default |
+|-|:-:|:-:|-|
+| `filename` | Filename of the power. | [String](#string) | none |
+| `difficultyID` | Difficulty name, matching the name of the difficulty in the dungeon package. | [String](#string) | none |
+
+<details> 
+
+<summary><b>Example</b></summary>
+
+<div align="left">
+
+```yml
+powers:
+- filename: movement_speed.yml
+  difficultyID:
+  - myDifficultyName
+```
+
+</div>
 
 ***
 
