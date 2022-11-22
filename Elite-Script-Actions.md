@@ -1,37 +1,36 @@
 - [Actions](#actions)
   * [Shared attributes](#shared-attributes)
   * [Action types](#action-types)
-    + [TELEPORT](#teleport)
-    + [MESSAGE](#message)
-    + [BOSS_BAR_MESSAGE](#boss_bar_message)
-    + [ACTION_BAR_MESSAGE](#action_bar_message)
-    + [TITLE_MESSAGE](#title_message)
-    + [POTION_EFFECT](#potion_effect)
+    + [ACTION_BAR_MESSAGE](#action-bar-message)
+    + [BOSS_BAR_MESSAGE](#boss-bar-message)
     + [DAMAGE](#damage)
-    + [RUN_SCRIPT](#run_script)
-    + [SET_ON_FIRE](#set_on_fire)
-    + [VISUAL_FREEZE](#visual_freeze)
-    + [PLACE_BLOCK](#place_block)
-    + [RUN_COMMAND_AS_PLAYER](#run_command_as_player)
-    + [RUN_COMMAND_AS_CONSOLE](#run_command_as_console)
-    + [STRIKE_LIGHTNING](#strike_lightning)
-    + [SPAWN_PARTICLE](#spawn_particle)
-    + [SET_MOB_AI](#set_mob_ai)
-    + [SET_MOB_AWARE](#set_mob_aware)
-    + [PLAY_SOUND](#play_sound)
+    + [MAKE_INVULNERABLE](#make-invulnerable)
+    + [MESSAGE](#message)
+    + [PLACE_BLOCK](#place-block)
+    + [PLAY_ANIMATION](#play-animation)
+    + [PLAY_SOUND](#play-sound)
+    + [POTION_EFFECT](#potion-effect)
     + [PUSH](#push)
-    + [SUMMON_REINFORCEMENT](#summon_reinforcement)
-    + [SPAWN_FIREWORKS](#spawn_fireworks)
-    + [MAKE_INVULNERABLE](#make_invulnerable)
+    + [RUN_COMMAND_AS_CONSOLE](#run-command-as-console)
+    + [RUN_COMMAND_AS_PLAYER](#run-command-as-player)
+    + [RUN_SCRIPT](#run-script)
+    + [SET_MOB_AI](#set-mob-ai)
+    + [SET_MOB_AWARE](#set-mob-aware)
+    + [SET_ON_FIRE](#set-on-fire)
+    + [SET_TIME](#set-time)
+    + [SET_WEATHER](#set-weather)
+    + [SPAWN_FIREWORKS](#spawn-fireworks)
+    + [STRIKE_LIGHTNING](#strike-lightning)
+    + [SPAWN_PARTICLE](#spawn-particle)
+    + [SUMMON_REINFORCEMENT](#summon-reinforcement)
     + [TAG](#tag)
+    + [TELEPORT](#teleport)
+    + [TITLE_MESSAGE](#title-message)
     + [UNTAG](#untag)
-    + [SET_TIME](#set_time)
-    + [SET_WEATHER](#set_weather)
-    + [PLAY_ANIMATION](#play_animation)
+    + [VISUAL_FREEZE](#visual-freeze)
 - [Multiple actions](#multiple-actions)
 
 <small><i><a href='http://ecotrust-canada.github.io/markdown-toc/'>Table of contents generated with markdown-toc</a></i></small>
-
 
 # Actions
 
@@ -54,139 +53,6 @@ Actions always start with the type of action you are going to do. Different acti
 </div>
 
 ## Action types
-
-<div align="center">
-
-### TELEPORT
-
-Teleports the target(s) to the defined location.
-
-| Values | Details | Mandatory |
-|-|:-:|:-:|
-| `Target` | [More info here](https://github.com/MagmaGuy/EliteMobs/wiki/Elite-Script-Targets) | ✅ |
-| `location` | Teleport location | ✅ |
-
-<details> 
-  <summary>Example</summary>
-
-<div align="left">
-
-```yml
-eliteScript:
-  Events:
-  - EliteMobDeathEvent
-  Example:
-    Actions
-    - action: TELEPORT
-      Target:
-        targetType: WORLD_PLAYERS
-      location: same_as_boss,0,64,0,0,0
-```
-
-</div>
-
-This would teleport all players in the same world as the boss to the coordinates 0, 64, 0 of that world upon its death.
-
-</details>
-
-</div>
-
-#### location
-
-Sets the location where the player will be teleported. The format is the standard EliteMobs `world_name,x,y,z,pitch,yaw`.
-
-<details> 
-  <summary>Example</summary>
-
-```yml
-location: world,0,64,0,0,0
-```
-</details>
-
-This has a few special values:
-- If the world name is set to `same_as_boss`, it will replace the world name with the name of the world the boss is currently in:
-
-```yml
-location: same_as_boss,0,64,0,0,0
-``` 
-- If there are only three values matching x, y and z the teleport will be done to a location relative to the boss location. If the boss is a regional boss, the location will be relative to the boss' spawn point.
-
-
-***
-
-<div align="center">
-
-### MESSAGE
-
-Sends a message to the target(s).
-
-| Values | Details | Mandatory | Special |
-|-|:-:|:-:|:-:|
-| `Target` | [More info here](https://github.com/MagmaGuy/EliteMobs/wiki/Elite-Script-Targets) | ✅ | ❌ |
-| `sValue` | Message | ✅ | Can use color codes with `&` |
-
-<details> 
-  <summary>Example</summary>
-  
-<div align="left">
-
-```yml
-eliteScript:
-  Example:
-    Actions:
-      - action: MESSAGE
-        Target:
-          targetType: ALL_PLAYERS
-        sValue: "&2Hello World!"
-```
-
-</div>
-
-Will send a message to all online players.
-
-</details>
-
-</div>
-
-***
-
-<div align="center">
-
-### BOSS_BAR_MESSAGE
-
-Adds a bossbar to the target(s).
-
-| Values | Details | Mandatory | Special |
-|-|:-:|:-:|:-:|
-| `Target` | [More info here](https://github.com/MagmaGuy/EliteMobs/wiki/Elite-Script-Targets) | ✅ | ❌ |
-| `sValue` | Message | ✅ | Can use color codes with `&` |
-| `duration` | Duration of the boss bar in ticks | ✅ | ❌ |
-
-<details> 
-  <summary>Example</summary>
-
-<div align="left">
-
-```yml
-eliteScript:
-  Example:
-    Actions:
-      - action: BOSS_BAR_MESSAGE
-      Target:
-        targetType: DIRECT_TARGET
-      duration: 20
-      sValue: "&2Hello World!"
-```
-
-</div>
-
-Will set a boss bar saying Hello World to a direct target for 1 second.
-
-</details>
-
-</div>
-
-***
 
 <div align="center">
 
@@ -225,18 +91,15 @@ Will set the action bar to say Hello World to a direct target.
 
 <div align="center">
 
-### TITLE_MESSAGE
+### BOSS_BAR_MESSAGE
 
-Sets the action bar message for the targets.
+Adds a bossbar to the target(s).
 
-| Values | Details | Mandatory | Special | Default |
-|-|:-:|:-:|:-:|:-:|
-| `Target` | [More info here](https://github.com/MagmaGuy/EliteMobs/wiki/Elite-Script-Targets) | ✅ | ❌ | ❌ |
-| `title` | Sets the title message | ✅ | Can use color codes with `&` | ❌ |
-| `subtitle` | Sets the subtitle message | ✅ | Can use color codes with `&` | ❌ |
-| `duration` | Sets the duration of the message (ticks) | ✅ | ❌ | `0` |
-| `fadeIn` | Sets fade in time (ticks) | ❌ | ❌ | `0` |
-| `fadeOut` | Sets fade out time (ticks) | ❌ | ❌ | `0` |
+| Values | Details | Mandatory | Special |
+|-|:-:|:-:|:-:|
+| `Target` | [More info here](https://github.com/MagmaGuy/EliteMobs/wiki/Elite-Script-Targets) | ✅ | ❌ |
+| `sValue` | Message | ✅ | Can use color codes with `&` |
+| `duration` | Duration of the boss bar in ticks | ✅ | ❌ |
 
 <details> 
   <summary>Example</summary>
@@ -247,53 +110,17 @@ Sets the action bar message for the targets.
 eliteScript:
   Example:
     Actions:
-      - action: ACTION_BAR_MESSAGE
+      - action: BOSS_BAR_MESSAGE
       Target:
         targetType: DIRECT_TARGET
+      duration: 20
       sValue: "&2Hello World!"
 ```
 
 </div>
 
-Will set the action bar to say Hello World to a direct target.
-</details>
+Will set a boss bar saying Hello World to a direct target for 1 second.
 
-</div>
-
-***
-
-<div align="center">
-
-### POTION_EFFECT
-
-Applies a specific potion effect to the target(s).
-
-| Values | Details | Mandatory |
-|-|:-:|:-:|
-| `Target` | [More info here](https://github.com/MagmaGuy/EliteMobs/wiki/Elite-Script-Targets) | ✅ |
-| `potionEffectType` | Effect type, [valid list is here](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/potion/PotionEffectType.html) | ✅ |
-| `amplifier` | Potion effect level (starts at 0) | ✅ |
-| `duration` | Duration of the effect (ticks) | ✅ |
-
-<details> 
-  <summary>Example</summary>
-
-<div align="left">
-
-```yml
-eliteScript:
-  Example:
-  - action: POTION_EFFECT
-      Target:
-        targetType: DIRECT_TARGET
-    potionEffectType: slowness
-    amplifier: 0
-    duration: 20
-```
-
-</div>
-
-This adds a level 1 slowness potion effect to a direct entity for 1 second (20 ticks).
 </details>
 
 </div>
@@ -343,8 +170,350 @@ Sets the damage multiplier of the boss for the effect.
 
 This means that a multiplier of 1.0 is the same as a normal hit from the boss. 2.0 is a hit 2x the normal strength, and 0.5 is 50% as hard.
 
+***
+
+
+<div align="center">
+
+### MAKE_INVULNERABLE
+
+Makes a target invulnerable.
+
+| Values | Details | Mandatory |
+|-|:-:|:-:|
+| `Target` | [More info here](https://github.com/MagmaGuy/EliteMobs/wiki/Elite-Script-Targets) | ✅ |
+| `invulnerable` | Sets if the boss is invulnerable | ✅ |
+| `duration` | Sets the duration of the invulnerability (ticks) | ❌ |
+
+<details> 
+  <summary>Example</summary>
+
+<div align="left">
+
+```yml
+eliteScript:
+  Example:
+    Actions:
+    - action: MAKE_INVULNERABLE
+      Target:
+        targetType: SELF
+      duration: 60
+```
+
+</div>
+
+Makes a boss invulnerable for 60 ticks (3 seconds).
+</details>
+
+</div>
 
 ***
+
+<div align="center">
+
+### MESSAGE
+
+Sends a message to the target(s).
+
+| Values | Details | Mandatory | Special |
+|-|:-:|:-:|:-:|
+| `Target` | [More info here](https://github.com/MagmaGuy/EliteMobs/wiki/Elite-Script-Targets) | ✅ | ❌ |
+| `sValue` | Message | ✅ | Can use color codes with `&` |
+
+<details> 
+  <summary>Example</summary>
+  
+<div align="left">
+
+```yml
+eliteScript:
+  Example:
+    Actions:
+      - action: MESSAGE
+        Target:
+          targetType: ALL_PLAYERS
+        sValue: "&2Hello World!"
+```
+
+</div>
+
+Will send a message to all online players.
+
+</details>
+
+</div>
+
+***
+
+<div align="center">
+
+### PLACE_BLOCK
+
+Places a block at the target location(s) for the duration.
+
+| Values | Details | Mandatory |
+|-|:-:|:-:|
+| `Target` | [More info here](https://github.com/MagmaGuy/EliteMobs/wiki/Elite-Script-Targets) | ✅ |
+| `material` | Material of the block, [full list here](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Material.html) | ✅ |
+| `duration` | Duration of effect, in ticks | ❌ |
+
+<details> 
+  <summary>Example</summary>
+
+<div align="left">
+
+```yml
+eliteScript:
+  Example:
+    Actions:
+    - action: PLACE_BLOCK
+      Target:
+        targetType: DIRECT_TARGET
+      duration: 20
+      material: LAVA
+```
+
+</div>
+
+Places lava down at the Direct Target's location for 1 second.
+</details>
+
+</div>
+
+*Note: If no duration is defined, the block placement is permanent.*
+
+***
+
+<div align="center">
+
+### PLAY_ANIMATION
+
+Plays the specified animation for a Custom Model using Model Engine. Requires Model Engine and a valid Custom Model to be on the target that runs the animation.
+
+| Values | Details | Mandatory |
+|-|:-:|:-:|
+| `Target` | [More info here](https://github.com/MagmaGuy/EliteMobs/wiki/Elite-Script-Targets) | ✅ |
+| `sValue` | Sets the name of the animation| ✅ |
+
+<details> 
+  <summary>Example</summary>
+
+<div align="left">
+
+```yml
+eliteScript:
+  Example:
+    Actions:
+    - action: PLAY_ANIMATION
+      Target:
+        target: SELF
+      sValue: "fortnite_dance"
+```
+
+</div>
+
+Sets the boss to play the fortnite_dance animation. Requires the server to have Model Engine, the boss to have a custom disguise and the custom disguise to have an animation called "fortnite_dance".
+</details>
+
+</div>
+
+***
+
+<div align="center">
+
+### PLAY_SOUND
+
+Plays an in-game sound.
+
+| Values | Details | Mandatory |
+|-|:-:|:-:|
+| `Target` | [More info here](https://github.com/MagmaGuy/EliteMobs/wiki/Elite-Script-Targets) | ✅ |
+| `sValue` | Sets the name of the sound to be played | ✅ |
+
+<details> 
+  <summary>Example</summary>
+
+<div align="left">
+
+```yml
+eliteScript:
+  Example:
+    Actions
+    - action: PLAY_SOUND
+      Target:
+        targetType: SELF
+      sValue: minecraft:block.bell.resonate
+```
+
+</div>
+
+Sets the boss to not have AI for 2 seconds.
+</details>
+
+</div>
+
+***
+
+<div align="center">
+
+### POTION_EFFECT
+
+Applies a specific potion effect to the target(s).
+
+| Values | Details | Mandatory |
+|-|:-:|:-:|
+| `Target` | [More info here](https://github.com/MagmaGuy/EliteMobs/wiki/Elite-Script-Targets) | ✅ |
+| `potionEffectType` | Effect type, [valid list is here](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/potion/PotionEffectType.html) | ✅ |
+| `amplifier` | Potion effect level (starts at 0) | ✅ |
+| `duration` | Duration of the effect (ticks) | ✅ |
+
+<details> 
+  <summary>Example</summary>
+
+<div align="left">
+
+```yml
+eliteScript:
+  Example:
+  - action: POTION_EFFECT
+      Target:
+        targetType: DIRECT_TARGET
+    potionEffectType: slowness
+    amplifier: 0
+    duration: 20
+```
+
+</div>
+
+This adds a level 1 slowness potion effect to a direct entity for 1 second (20 ticks).
+</details>
+
+</div>
+
+***
+
+<div align="center">
+
+### PUSH
+
+Pushes a target by a set vector.
+
+| Values | Details | Mandatory |
+|-|:-:|:-:|
+| `Target` | [More info here](https://github.com/MagmaGuy/EliteMobs/wiki/Elite-Script-Targets) | ✅ |
+| `vValue` | Sets vector of the velocity that will be applied | ✅ |
+
+<details> 
+  <summary>Example</summary>
+
+<div align="left">
+
+```yml
+eliteScript:
+  Example:
+    Actions:
+    - action: PUSH
+      wait: 3
+      Target:
+        target: SELF
+      vValue: 0,.3,0
+      times: 300
+      repeatEvery: 10
+```
+
+</div>
+
+Sets the boss to jump indefinitely.
+</details>
+
+</div>
+
+#### vector
+
+Vectors are defined by `vValue: x,y,z`. As an example, if you want the target to be pushed upwards, you can do `vValue: 0,0.3,0`.
+
+***
+
+<div align="center">
+
+### RUN_COMMAND_AS_CONSOLE
+
+Runs a command as console.
+
+| Values | Details | Mandatory |
+|-|:-:|:-:|
+| `Target` | [More info here](https://github.com/MagmaGuy/EliteMobs/wiki/Elite-Script-Targets) | ✅ |
+| `sValue` | Command that will be run | ✅ |
+
+**Note: there are placeholders available! Check RUN_COMMAND_AS_PLAYER, they're the same**
+
+<details> 
+  <summary>Example</summary>
+  
+<div align="left">
+
+```yml
+  - action: RUN_COMMAND_AS_CONSOLE
+      Target:
+        targetType: DIRECT_TARGET
+    command: broadcast Hello world!
+```
+
+</div>
+
+Makes console broadcast the message "Hello world!"
+</details> 
+
+</div>
+
+***
+
+<div align="center">
+
+### RUN_COMMAND_AS_PLAYER
+
+Runs a command as a player. Requires the target to be players.
+
+| Values | Details | Mandatory |
+|-|:-:|:-:|
+| `target` | [More info here](https://github.com/MagmaGuy/EliteMobs/wiki/Elite-Script-Targets) | ✅ |
+| `sValue` | Command that will be run | ✅ |
+
+**Note: RUN_COMMAND_AS_PLAYER and RUN_COMMAND_AS_CONSOLE use the following placeholders:**
+
+| Placeholder | Details | Special |
+|-|:-:|:-:|
+| `$playerName` | Display name of the player | Target must be player |
+| `$playerX` | Player's X location | Target must be player |
+| `$playerY` | Player's Y location | Target must be player |
+| `$playerZ` | Player's Z location | Target must be player |
+| `$bossName` | Display name of the player | Target must be player |
+| `$bossX` | Boss' X location | ❌ |
+| `$bossY` | Boss' Y location | ❌ |
+| `$bossZ` | Boss' Z location | ❌ |
+| `$bossLevel` | Level of the boss | ❌ |
+
+<details> 
+  <summary>Example</summary>
+
+<div align="left">
+
+  ```yml
+  - action: RUN_COMMAND_AS_PLAYER
+    Target: DIRECT_TARGET
+    command: say Hello world!
+  ```
+
+</div>
+
+Makes the player run the say command with Hello world!, meaning they just say "Hello world!"
+
+</details>
+
+</div>
+
+***
+
 
 <div align="center">
 
@@ -395,6 +564,85 @@ When an elite gets damaged, runs ScriptRunner, which runs Example1 and Example2.
 
 ***
 
+
+<div align="center">
+
+### SET_MOB_AI
+
+Sets if the mob has AI. In Minecraft, mobs with no AI will not move and will not attack. They can still get damaged, but damaging them will not result in them getting knocked back.
+
+| Values | Details | Mandatory |
+|-|:-:|:-:|
+| `Target` | [More info here](https://github.com/MagmaGuy/EliteMobs/wiki/Elite-Script-Targets) | ✅ |
+| `bValue` | Sets whether the boss has AI | ✅ |
+| `duration` | Sets the of the value set (ticks) | ❌ |
+
+<details> 
+  <summary>Example</summary>
+
+<div align="left">
+
+```yml
+eliteScript:
+  Example:
+    Actions
+    - action: SET_MOB_AI
+      Target:
+        targetType: SELF
+      bValue: false
+      duration: 40
+```
+
+</div>
+
+Sets the boss to not have AI for 2 seconds.
+</details>
+
+</div>
+
+***
+
+<div align="center">
+
+### SET_MOB_AWARE
+
+Sets if the mob is aware. In Minecraft, mobs that are not aware will not move to new locations and will not attack. They can still get damaged, and they will get knocked back.
+
+As a note, if the mob was already moving to a location when it lose awareness, it will finish going to that location before fully stopping and not moving anymore.
+
+This means you can use unaware mobs to move to defined locations, unlike mobs with no AI.
+
+| Values | Details | Mandatory |
+|-|:-:|:-:|
+| `Target` | [More info here](https://github.com/MagmaGuy/EliteMobs/wiki/Elite-Script-Targets) | ✅ |
+| `bValue` | Sets whether the is aware | ✅ |
+| `duration` | Sets the of the value set (ticks) | ❌ |
+
+<details> 
+  <summary>Example</summary>
+
+<div align="left">
+
+```yml
+eliteScript:
+  Example:
+    Actions
+    - action: SET_MOB_AWARE
+      Target:
+        targetType: SELF
+      bValue: false
+      duration: 40
+```
+
+</div>
+
+Sets the boss to not have awareness for 2 seconds.
+</details>
+
+</div>
+
+***
+
 <div align="center">
 
 ### SET_ON_FIRE
@@ -431,14 +679,15 @@ Sets a direct target on fire for 1 second.
 
 <div align="center">
 
-### VISUAL_FREEZE
+### SET_TIME
 
-Gives the frozen visual effect to the player & does its associated damage. This should be combined with a repeating script if you don't want the effect to immediately fade.
+Sets the in-game time of the world the target is in.
 
 | Values | Details | Mandatory |
 |-|:-:|:-:|
 | `Target` | [More info here](https://github.com/MagmaGuy/EliteMobs/wiki/Elite-Script-Targets) | ✅ |
-| `duration` | Duration of effect, in ticks | ✅ |
+| `time` | Sets the time | ✅ |
+
 
 <details> 
   <summary>Example</summary>
@@ -449,16 +698,16 @@ Gives the frozen visual effect to the player & does its associated damage. This 
 eliteScript:
   Example:
     Actions:
-    - action: VISUAL_FREEZE
-      Target:
-        targetType: DIRECT_TARGET
-      duration: 20
+    - action: SET_TIME
+      Target
+        targetType: SELF
+      time: 0
 ```
 
 </div>
 
-Gives direct targets the freezing visual for 1 second.
-</details> 
+Sets the time of the world the boss is in to be 0 ticks.
+</details>
 
 </div>
 
@@ -466,15 +715,15 @@ Gives direct targets the freezing visual for 1 second.
 
 <div align="center">
 
-### PLACE_BLOCK
+### SET_WEATHER
 
-Places a block at the target location(s) for the duration.
+Sets the weather of the world the target is in for a set amount of time.
 
 | Values | Details | Mandatory |
 |-|:-:|:-:|
 | `Target` | [More info here](https://github.com/MagmaGuy/EliteMobs/wiki/Elite-Script-Targets) | ✅ |
-| `material` | Material of the block, [full list here](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Material.html) | ✅ |
-| `duration` | Duration of effect, in ticks | ❌ |
+| `weather` | Sets the weather type| ✅ |
+| `duration` | Sets the duration of the weather pattern | ✅ |
 
 <details> 
   <summary>Example</summary>
@@ -485,101 +734,78 @@ Places a block at the target location(s) for the duration.
 eliteScript:
   Example:
     Actions:
-    - action: PLACE_BLOCK
+    - action: SET_WEATHER
       Target:
-        targetType: DIRECT_TARGET
-      duration: 20
-      material: LAVA
+        targetType: SELF
+      weather: THUNDER
+      duration: 1200
 ```
 
 </div>
 
-Places lava down at the Direct Target's location for 1 second.
+Sets the weather of the world the boss is in to be thundering for the next minute.
 </details>
 
 </div>
 
-*Note: If no duration is defined, the block placement is permanent.*
+#### weather
+
+The following are valid weather patterns:
+
+- `CLEAR` - Sets the weather to be clear
+- `PRECIPITATION` - Sets the weather to rain / snow, depending on the biome, location height and other vanilla Minecraft considerations.
+- `THUNDER`- Sets the weather to thunderstorm
 
 ***
 
 <div align="center">
 
-### RUN_COMMAND_AS_PLAYER
+### SPAWN_FIREWORKS
 
-Runs a command as a player. Requires the target to be players.
-
-| Values | Details | Mandatory |
-|-|:-:|:-:|
-| `target` | [More info here](https://github.com/MagmaGuy/EliteMobs/wiki/Elite-Script-Targets) | ✅ |
-| `sValue` | Command that will be run | ✅ |
-
-**Note: RUN_COMMAND_AS_PLAYER and RUN_COMMAND_AS_CONSOLE use the following placeholders:**
-
-| Placeholder | Details | Special |
-|-|:-:|:-:|
-| `$playerName` | Display name of the player | Target must be player |
-| `$playerX` | Player's X location | Target must be player |
-| `$playerY` | Player's Y location | Target must be player |
-| `$playerZ` | Player's Z location | Target must be player |
-| `$bossName` | Display name of the player | Target must be player |
-| `$bossX` | Boss' X location | ❌ |
-| `$bossY` | Boss' Y location | ❌ |
-| `$bossZ` | Boss' Z location | ❌ |
-| `$bossLevel` | Level of the boss | ❌ |
-
-<details> 
-  <summary>Example</summary>
-
-<div align="left">
-
-  ```yml
-  - action: RUN_COMMAND_AS_PLAYER
-    Target: DIRECT_TARGET
-    command: say Hello world!
-  ```
-
-</div>
-
-Makes the player run the say command with Hello world!, meaning they just say "Hello world!"
-
-</details>
-
-</div>
-
-***
-
-<div align="center">
-
-### RUN_COMMAND_AS_CONSOLE
-
-Runs a command as console.
+Spawns fireworks.
 
 | Values | Details | Mandatory |
 |-|:-:|:-:|
 | `Target` | [More info here](https://github.com/MagmaGuy/EliteMobs/wiki/Elite-Script-Targets) | ✅ |
-| `sValue` | Command that will be run | ✅ |
-
-**Note: there are placeholders available! Check RUN_COMMAND_AS_PLAYER, they're the same**
+| `vValue` | Sets the velocity of the fireworks rocket | ✅ |
+| `flicker` | Sets if the firework particles will flicker | ❌ |
+| `withTrail` | Sets if the firework rocket will leave a trail | ❌ |
+| `power` | Sets the power of the fireworks | ❌ |
+| `fireworkEffects` | Sets the effects of the fireworks, relating to how long it will take before exploding | ✅ |
 
 <details> 
   <summary>Example</summary>
-  
+
 <div align="left">
 
 ```yml
-  - action: RUN_COMMAND_AS_CONSOLE
+eliteScript:
+  Example:
+    Actions:
+    - action: SPAWN_FIREWORKS
       Target:
-        targetType: DIRECT_TARGET
-    command: broadcast Hello world!
+        targetType: SELF
+      offset: 0,3,0
+      vValue: 0,.1,0
+      flicker: true
+      withTrail: true
+      power: 1
+      fireworkEffects:
+      - [ORANGE, RED]
 ```
 
 </div>
 
-Makes console broadcast the message "Hello world!"
-</details> 
+Spawns fireworks 3 blocks above the boss location with a speed of 0.1 vertically with flicker and trail, and an orange firework effect.
+</details>
 
 </div>
+
+#### fireworkEffects
+
+These are the effects the fireworks rocket will show. At least one effect is required. The following are valid effects:
+
+- WHITE, SILVER, GRAY, BLACK, RED, MAROON, YELLOW, OLIVE, LIME, GREEN, AQUA, TEAL, BLUE, NAVY, FUCHSIA, PURPLE, ORANGE
 
 ***
 
@@ -725,161 +951,6 @@ This will spawn a flame particle at the boss location that will go up.
 
 <div align="center">
 
-### SET_MOB_AI
-
-Sets if the mob has AI. In Minecraft, mobs with no AI will not move and will not attack. They can still get damaged, but damaging them will not result in them getting knocked back.
-
-| Values | Details | Mandatory |
-|-|:-:|:-:|
-| `Target` | [More info here](https://github.com/MagmaGuy/EliteMobs/wiki/Elite-Script-Targets) | ✅ |
-| `bValue` | Sets whether the boss has AI | ✅ |
-| `duration` | Sets the of the value set (ticks) | ❌ |
-
-<details> 
-  <summary>Example</summary>
-
-<div align="left">
-
-```yml
-eliteScript:
-  Example:
-    Actions
-    - action: SET_MOB_AI
-      Target:
-        targetType: SELF
-      bValue: false
-      duration: 40
-```
-
-</div>
-
-Sets the boss to not have AI for 2 seconds.
-</details>
-
-</div>
-
-***
-
-<div align="center">
-
-### SET_MOB_AWARE
-
-Sets if the mob is aware. In Minecraft, mobs that are not aware will not move to new locations and will not attack. They can still get damaged, and they will get knocked back.
-
-As a note, if the mob was already moving to a location when it lose awareness, it will finish going to that location before fully stopping and not moving anymore.
-
-This means you can use unaware mobs to move to defined locations, unlike mobs with no AI.
-
-| Values | Details | Mandatory |
-|-|:-:|:-:|
-| `Target` | [More info here](https://github.com/MagmaGuy/EliteMobs/wiki/Elite-Script-Targets) | ✅ |
-| `bValue` | Sets whether the is aware | ✅ |
-| `duration` | Sets the of the value set (ticks) | ❌ |
-
-<details> 
-  <summary>Example</summary>
-
-<div align="left">
-
-```yml
-eliteScript:
-  Example:
-    Actions
-    - action: SET_MOB_AWARE
-      Target:
-        targetType: SELF
-      bValue: false
-      duration: 40
-```
-
-</div>
-
-Sets the boss to not have awareness for 2 seconds.
-</details>
-
-</div>
-
-***
-
-<div align="center">
-
-### PLAY_SOUND
-
-Plays an in-game sound.
-
-| Values | Details | Mandatory |
-|-|:-:|:-:|
-| `Target` | [More info here](https://github.com/MagmaGuy/EliteMobs/wiki/Elite-Script-Targets) | ✅ |
-| `sValue` | Sets the name of the sound to be played | ✅ |
-
-<details> 
-  <summary>Example</summary>
-
-<div align="left">
-
-```yml
-eliteScript:
-  Example:
-    Actions
-    - action: PLAY_SOUND
-      Target:
-        targetType: SELF
-      sValue: minecraft:block.bell.resonate
-```
-
-</div>
-
-Sets the boss to not have AI for 2 seconds.
-</details>
-
-</div>
-
-***
-
-<div align="center">
-
-### PUSH
-
-Pushes a target by a set vector.
-
-| Values | Details | Mandatory |
-|-|:-:|:-:|
-| `Target` | [More info here](https://github.com/MagmaGuy/EliteMobs/wiki/Elite-Script-Targets) | ✅ |
-| `vValue` | Sets vector of the velocity that will be applied | ✅ |
-
-<details> 
-  <summary>Example</summary>
-
-<div align="left">
-
-```yml
-eliteScript:
-  Example:
-    Actions:
-    - action: PUSH
-      wait: 3
-      Target:
-        target: SELF
-      vValue: 0,.3,0
-      times: 300
-      repeatEvery: 10
-```
-
-</div>
-
-Sets the boss to jump indefinitely.
-</details>
-
-</div>
-
-#### vector
-
-Vectors are defined by `vValue: x,y,z`. As an example, if you want the target to be pushed upwards, you can do `vValue: 0,0.3,0`.
-
-***
-
-<div align="center">
-
 ### SUMMON_REINFORCEMENT
 
 Summons reinforcements from EliteMobs Custom Bosses.
@@ -908,93 +979,6 @@ eliteScript:
 </div>
 
 Spawns the reinforcement with the filename "my_boss.yml" at the boss location.
-</details>
-
-</div>
-
-***
-
-<div align="center">
-
-### SPAWN_FIREWORKS
-
-Spawns fireworks.
-
-| Values | Details | Mandatory |
-|-|:-:|:-:|
-| `Target` | [More info here](https://github.com/MagmaGuy/EliteMobs/wiki/Elite-Script-Targets) | ✅ |
-| `vValue` | Sets the velocity of the fireworks rocket | ✅ |
-| `flicker` | Sets if the firework particles will flicker | ❌ |
-| `withTrail` | Sets if the firework rocket will leave a trail | ❌ |
-| `power` | Sets the power of the fireworks | ❌ |
-| `fireworkEffects` | Sets the effects of the fireworks, relating to how long it will take before exploding | ✅ |
-
-<details> 
-  <summary>Example</summary>
-
-<div align="left">
-
-```yml
-eliteScript:
-  Example:
-    Actions:
-    - action: SPAWN_FIREWORKS
-      Target:
-        targetType: SELF
-      offset: 0,3,0
-      vValue: 0,.1,0
-      flicker: true
-      withTrail: true
-      power: 1
-      fireworkEffects:
-      - [ORANGE, RED]
-```
-
-</div>
-
-Spawns fireworks 3 blocks above the boss location with a speed of 0.1 vertically with flicker and trail, and an orange firework effect.
-</details>
-
-</div>
-
-#### fireworkEffects
-
-These are the effects the fireworks rocket will show. At least one effect is required. The following are valid effects:
-
-- WHITE, SILVER, GRAY, BLACK, RED, MAROON, YELLOW, OLIVE, LIME, GREEN, AQUA, TEAL, BLUE, NAVY, FUCHSIA, PURPLE, ORANGE
-
-***
-
-<div align="center">
-
-### MAKE_INVULNERABLE
-
-Makes a target invulnerable.
-
-| Values | Details | Mandatory |
-|-|:-:|:-:|
-| `Target` | [More info here](https://github.com/MagmaGuy/EliteMobs/wiki/Elite-Script-Targets) | ✅ |
-| `invulnerable` | Sets if the boss is invulnerable | ✅ |
-| `duration` | Sets the duration of the invulnerability (ticks) | ❌ |
-
-<details> 
-  <summary>Example</summary>
-
-<div align="left">
-
-```yml
-eliteScript:
-  Example:
-    Actions:
-    - action: MAKE_INVULNERABLE
-      Target:
-        targetType: SELF
-      duration: 60
-```
-
-</div>
-
-Makes a boss invulnerable for 60 ticks (3 seconds).
 </details>
 
 </div>
@@ -1042,6 +1026,104 @@ Tags the boss with the string "very_sus", which can later be checked through scr
 
 <div align="center">
 
+### TELEPORT
+
+Teleports the target(s) to the defined location.
+
+| Values | Details | Mandatory |
+|-|:-:|:-:|
+| `Target` | [More info here](https://github.com/MagmaGuy/EliteMobs/wiki/Elite-Script-Targets) | ✅ |
+| `location` | Teleport location | ✅ |
+
+<details> 
+  <summary>Example</summary>
+
+<div align="left">
+
+```yml
+eliteScript:
+  Events:
+  - EliteMobDeathEvent
+  Example:
+    Actions
+    - action: TELEPORT
+      Target:
+        targetType: WORLD_PLAYERS
+      location: same_as_boss,0,64,0,0,0
+```
+
+</div>
+
+This would teleport all players in the same world as the boss to the coordinates 0, 64, 0 of that world upon its death.
+
+</details>
+
+</div>
+
+#### location
+
+Sets the location where the player will be teleported. The format is the standard EliteMobs `world_name,x,y,z,pitch,yaw`.
+
+<details> 
+  <summary>Example</summary>
+
+```yml
+location: world,0,64,0,0,0
+```
+</details>
+
+This has a few special values:
+- If the world name is set to `same_as_boss`, it will replace the world name with the name of the world the boss is currently in:
+
+```yml
+location: same_as_boss,0,64,0,0,0
+``` 
+- If there are only three values matching x, y and z the teleport will be done to a location relative to the boss location. If the boss is a regional boss, the location will be relative to the boss' spawn point.
+
+
+***
+
+<div align="center">
+
+### TITLE_MESSAGE
+
+Sets the action bar message for the targets.
+
+| Values | Details | Mandatory | Special | Default |
+|-|:-:|:-:|:-:|:-:|
+| `Target` | [More info here](https://github.com/MagmaGuy/EliteMobs/wiki/Elite-Script-Targets) | ✅ | ❌ | ❌ |
+| `title` | Sets the title message | ✅ | Can use color codes with `&` | ❌ |
+| `subtitle` | Sets the subtitle message | ✅ | Can use color codes with `&` | ❌ |
+| `duration` | Sets the duration of the message (ticks) | ✅ | ❌ | `0` |
+| `fadeIn` | Sets fade in time (ticks) | ❌ | ❌ | `0` |
+| `fadeOut` | Sets fade out time (ticks) | ❌ | ❌ | `0` |
+
+<details> 
+  <summary>Example</summary>
+
+<div align="left">
+
+```yml
+eliteScript:
+  Example:
+    Actions:
+      - action: ACTION_BAR_MESSAGE
+      Target:
+        targetType: DIRECT_TARGET
+      sValue: "&2Hello World!"
+```
+
+</div>
+
+Will set the action bar to say Hello World to a direct target.
+</details>
+
+</div>
+
+***
+
+<div align="center">
+
 ### UNTAG
 
 Removes tags from the boss. Check `TAG` to see how tags work.
@@ -1079,15 +1161,14 @@ Removes the tag "very_sus" from the boss, which can later be checked through scr
 
 <div align="center">
 
-### SET_TIME
+### VISUAL_FREEZE
 
-Sets the in-game time of the world the target is in.
+Gives the frozen visual effect to the player & does its associated damage. This should be combined with a repeating script if you don't want the effect to immediately fade.
 
 | Values | Details | Mandatory |
 |-|:-:|:-:|
 | `Target` | [More info here](https://github.com/MagmaGuy/EliteMobs/wiki/Elite-Script-Targets) | ✅ |
-| `time` | Sets the time | ✅ |
-
+| `duration` | Duration of effect, in ticks | ✅ |
 
 <details> 
   <summary>Example</summary>
@@ -1098,99 +1179,20 @@ Sets the in-game time of the world the target is in.
 eliteScript:
   Example:
     Actions:
-    - action: SET_TIME
-      Target
-        targetType: SELF
-      time: 0
+    - action: VISUAL_FREEZE
+      Target:
+        targetType: DIRECT_TARGET
+      duration: 20
 ```
 
 </div>
 
-Sets the time of the world the boss is in to be 0 ticks.
-</details>
+Gives direct targets the freezing visual for 1 second.
+</details> 
 
 </div>
 
 ***
-
-<div align="center">
-
-### SET_WEATHER
-
-Sets the weather of the world the target is in for a set amount of time.
-
-| Values | Details | Mandatory |
-|-|:-:|:-:|
-| `Target` | [More info here](https://github.com/MagmaGuy/EliteMobs/wiki/Elite-Script-Targets) | ✅ |
-| `weather` | Sets the weather type| ✅ |
-| `duration` | Sets the duration of the weather pattern | ✅ |
-
-<details> 
-  <summary>Example</summary>
-
-<div align="left">
-
-```yml
-eliteScript:
-  Example:
-    Actions:
-    - action: SET_WEATHER
-      Target:
-        targetType: SELF
-      weather: THUNDER
-      duration: 1200
-```
-
-</div>
-
-Sets the weather of the world the boss is in to be thundering for the next minute.
-</details>
-
-</div>
-
-#### weather
-
-The following are valid weather patterns:
-
-- `CLEAR` - Sets the weather to be clear
-- `PRECIPITATION` - Sets the weather to rain / snow, depending on the biome, location height and other vanilla Minecraft considerations.
-- `THUNDER`- Sets the weather to thunderstorm
-
-
-***
-
-<div align="center">
-
-### PLAY_ANIMATION
-
-Plays the specified animation for a Custom Model using Model Engine. Requires Model Engine and a valid Custom Model to be on the target that runs the animation.
-
-| Values | Details | Mandatory |
-|-|:-:|:-:|
-| `Target` | [More info here](https://github.com/MagmaGuy/EliteMobs/wiki/Elite-Script-Targets) | ✅ |
-| `sValue` | Sets the name of the animation| ✅ |
-
-<details> 
-  <summary>Example</summary>
-
-<div align="left">
-
-```yml
-eliteScript:
-  Example:
-    Actions:
-    - action: PLAY_ANIMATION
-      Target:
-        target: SELF
-      sValue: "fortnite_dance"
-```
-
-</div>
-
-Sets the boss to play the fortnite_dance animation. Requires the server to have Model Engine, the boss to have a custom disguise and the custom disguise to have an animation called "fortnite_dance".
-</details>
-
-</div>
 
 # Multiple actions
 
