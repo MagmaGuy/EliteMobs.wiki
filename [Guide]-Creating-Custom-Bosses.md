@@ -44,7 +44,7 @@
 
 # Webapp
 
-[ You can quickly create custom bosses in this link!](https://magmaguy.com/EliteMobs_webapp/webapp.html)
+[ You can quickly create custom bosses in this link!](https://magmaguy.com/webapp/webapp.html)
 
 # Before you begin
 
