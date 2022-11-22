@@ -544,10 +544,18 @@ It is possible to create your own powers, either on the boss file itself or as a
 
 Instanced dungeons can have difficulty settings, and it is possible to make it so a specific power is only enabled for specific difficulties.
 
+<details> 
+
+<summary><b>Limiting power options</b></summary>
+
 | Key | Description | Values | Default |
 |-|:-:|:-:|-|
 | `filename` | Filename of the power. | [String](#string) | none |
 | `difficultyID` | Difficulty name, matching the name of the difficulty in the dungeon package. | [String](#string) | none |
+
+</details>
+
+This will only apply to instanced dungeons.
 
 <details> 
 
