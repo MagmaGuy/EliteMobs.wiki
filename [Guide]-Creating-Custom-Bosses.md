@@ -510,6 +510,8 @@ powers:
 
 </div>
 
+</details>
+
 ### Creating your own powers
 
 It is possible to create your own powers, either on the boss file itself or as a new configuration file in the powers folder. You can learn more about that [here](https://github.com/MagmaGuy/EliteMobs/wiki/Elite-Scripts).
