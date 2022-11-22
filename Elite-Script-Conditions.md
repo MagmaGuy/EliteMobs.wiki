@@ -15,7 +15,7 @@ eliteScript:
     Events:
     - EliteMobDamagedByPlayerEvent
     Conditions:
-      bossIsAlive: true
+      isAlive: true
     Actions:
     - action: PLACE_BLOCK
       Target:
@@ -114,7 +114,7 @@ Sets the condition to be whether the condition target entity is alive.
 eliteScript:
   Example:
     Conditions:
-      bossIsAlive: false
+      isAlive: false
 ```
 
 </div>
