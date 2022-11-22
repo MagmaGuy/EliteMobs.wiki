@@ -98,7 +98,7 @@ String values can frequently have color codes. This uses the traditional color c
 Example:
 
 ```yml
-name: "&cRed Rocket"
+name: "&cRed Boss"
 ```
 
 ### Integer
