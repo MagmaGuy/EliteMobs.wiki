@@ -66,7 +66,7 @@ Sets the action bar message for the targets.
 | `sValue` | Message | ✅ | Can use color codes with `&` |
 
 <details> 
-  <summary>Example</summary>
+<summary><b>Example</b></summary>
 
 <div align="left">
 
@@ -102,7 +102,7 @@ Adds a bossbar to the target(s).
 | `duration` | Duration of the boss bar in ticks | ✅ | ❌ |
 
 <details> 
-  <summary>Example</summary>
+<summary><b>Example</b></summary>
 
 <div align="left">
 
@@ -141,7 +141,7 @@ This is how you can damage entities as other entities.
 | `multiplier` | Damage multiplier | ✅ |
 
 <details> 
-  <summary>Example</summary>
+<summary><b>Example</b></summary>
 
 <div align="left">
 
@@ -172,7 +172,6 @@ This means that a multiplier of 1.0 is the same as a normal hit from the boss. 2
 
 ***
 
-
 <div align="center">
 
 ### MAKE_INVULNERABLE
@@ -186,7 +185,7 @@ Makes a target invulnerable.
 | `duration` | Sets the duration of the invulnerability (ticks) | ❌ |
 
 <details> 
-  <summary>Example</summary>
+<summary><b>Example</b></summary>
 
 <div align="left">
 
@@ -221,8 +220,8 @@ Sends a message to the target(s).
 | `sValue` | Message | ✅ | Can use color codes with `&` |
 
 <details> 
-  <summary>Example</summary>
-  
+<summary><b>Example</b></summary>
+
 <div align="left">
 
 ```yml
@@ -258,7 +257,7 @@ Places a block at the target location(s) for the duration.
 | `duration` | Duration of effect, in ticks | ❌ |
 
 <details> 
-  <summary>Example</summary>
+<summary><b>Example</b></summary>
 
 <div align="left">
 
@@ -296,7 +295,7 @@ Plays the specified animation for a Custom Model using Model Engine. Requires Mo
 | `sValue` | Sets the name of the animation| ✅ |
 
 <details> 
-  <summary>Example</summary>
+<summary><b>Example</b></summary>
 
 <div align="left">
 
@@ -331,7 +330,7 @@ Plays an in-game sound.
 | `sValue` | Sets the name of the sound to be played | ✅ |
 
 <details> 
-  <summary>Example</summary>
+<summary><b>Example</b></summary>
 
 <div align="left">
 
@@ -368,7 +367,7 @@ Applies a specific potion effect to the target(s).
 | `duration` | Duration of the effect (ticks) | ✅ |
 
 <details> 
-  <summary>Example</summary>
+<summary><b>Example</b></summary>
 
 <div align="left">
 
@@ -404,7 +403,7 @@ Pushes a target by a set vector.
 | `vValue` | Sets vector of the velocity that will be applied | ✅ |
 
 <details> 
-  <summary>Example</summary>
+<summary><b>Example</b></summary>
 
 <div align="left">
 
@@ -448,8 +447,8 @@ Runs a command as console.
 **Note: there are placeholders available! Check RUN_COMMAND_AS_PLAYER, they're the same**
 
 <details> 
-  <summary>Example</summary>
-  
+<summary><b>Example</b></summary>
+
 <div align="left">
 
 ```yml
@@ -494,7 +493,7 @@ Runs a command as a player. Requires the target to be players.
 | `$bossLevel` | Level of the boss | ❌ |
 
 <details> 
-  <summary>Example</summary>
+<summary><b>Example</b></summary>
 
 <div align="left">
 
@@ -527,7 +526,7 @@ This simply runs the scripts defined in `scripts`. Any action can do this, this 
 | `scripts` | Scripts that will be run | ✅ |
 
 <details> 
-  <summary>Example</summary>
+<summary><b>Example</b></summary>
 
 <div align="left">
 
@@ -578,7 +577,7 @@ Sets if the mob has AI. In Minecraft, mobs with no AI will not move and will not
 | `duration` | Sets the of the value set (ticks) | ❌ |
 
 <details> 
-  <summary>Example</summary>
+<summary><b>Example</b></summary>
 
 <div align="left">
 
@@ -619,7 +618,7 @@ This means you can use unaware mobs to move to defined locations, unlike mobs wi
 | `duration` | Sets the of the value set (ticks) | ❌ |
 
 <details> 
-  <summary>Example</summary>
+<summary><b>Example</b></summary>
 
 <div align="left">
 
@@ -655,7 +654,7 @@ Sets a player on fire for the duration.
 | `duration` | Duration of effect, in ticks | ✅ |
 
 <details> 
-  <summary>Example</summary>
+<summary><b>Example</b></summary>
 
 <div align="left">
 
@@ -690,7 +689,7 @@ Sets the in-game time of the world the target is in.
 
 
 <details> 
-  <summary>Example</summary>
+<summary><b>Example</b></summary>
 
 <div align="left">
 
@@ -726,7 +725,7 @@ Sets the weather of the world the target is in for a set amount of time.
 | `duration` | Sets the duration of the weather pattern | ✅ |
 
 <details> 
-  <summary>Example</summary>
+<summary><b>Example</b></summary>
 
 <div align="left">
 
@@ -774,7 +773,7 @@ Spawns fireworks.
 | `fireworkEffects` | Sets the effects of the fireworks, relating to how long it will take before exploding | ✅ |
 
 <details> 
-  <summary>Example</summary>
+<summary><b>Example</b></summary>
 
 <div align="left">
 
@@ -820,7 +819,7 @@ Strikes lightning. This is a visual effect, if you want damage you should add a 
 | `Target` | [More info here](https://github.com/MagmaGuy/EliteMobs/wiki/Elite-Script-Targets) | ✅ |
 
 <details> 
-  <summary>Example</summary>
+<summary><b>Example</b></summary>
 
 <div align="left">
 
@@ -884,7 +883,7 @@ Particles have their own special settings, which go as follows:
 It is important to note that one SPAWN_PARTICLE script can spawn multiple particles. Each particle can then have its own configuration fields within the SPAWN_PARTICLE action. Here is an example:
 
 <details> 
-  <summary>Example</summary>
+<summary><b>Example</b></summary>
 
 <div align="left">
 
@@ -920,7 +919,7 @@ Let's say that you want a `FLAME` particle to go up. To do this, you want a posi
 <div align="center">
 
 <details> 
-  <summary>Example</summary>
+<summary><b>Example</b></summary>
 
 <div align="left">
 
@@ -962,7 +961,7 @@ Summons reinforcements from EliteMobs Custom Bosses.
 | `duration` | Sets the duration of the reinforcement (ticks) | ❌ |
 
 <details> 
-  <summary>Example</summary>
+<summary><b>Example</b></summary>
 
 <div align="left">
 
@@ -998,7 +997,7 @@ Adds tags to the boss. Tags are just Strings, or words, that scripters can defin
 | `duration` | Sets the duration of the tags (ticks) | ❌ |
 
 <details> 
-  <summary>Example</summary>
+<summary><b>Example</b></summary>
 
 <div align="left">
 
@@ -1036,7 +1035,7 @@ Teleports the target(s) to the defined location.
 | `location` | Teleport location | ✅ |
 
 <details> 
-  <summary>Example</summary>
+<summary><b>Example</b></summary>
 
 <div align="left">
 
@@ -1099,7 +1098,7 @@ Sets the action bar message for the targets.
 | `fadeOut` | Sets fade out time (ticks) | ❌ | ❌ | `0` |
 
 <details> 
-  <summary>Example</summary>
+<summary><b>Example</b></summary>
 
 <div align="left">
 
@@ -1135,7 +1134,7 @@ Removes tags from the boss. Check `TAG` to see how tags work.
 | `duration` | Sets the duration of the remove of the tags (ticks) | ❌ |
 
 <details> 
-  <summary>Example</summary>
+<summary><b>Example</b></summary>
 
 <div align="left">
 
@@ -1171,7 +1170,7 @@ Gives the frozen visual effect to the player & does its associated damage. This 
 | `duration` | Duration of effect, in ticks | ✅ |
 
 <details> 
-  <summary>Example</summary>
+<summary><b>Example</b></summary>
 
 <div align="left">
 
@@ -1199,7 +1198,7 @@ Gives direct targets the freezing visual for 1 second.
 Sometimes you may want to do several actions all at once when an event happens, like sending multiple messages or doing different actions sequentially. This is easily done! Let's add a potion effect action to our example:
 
 <details> 
-  <summary>Example</summary>
+<summary><b>Example</b></summary>
 
 ```yml
 eliteScript:
