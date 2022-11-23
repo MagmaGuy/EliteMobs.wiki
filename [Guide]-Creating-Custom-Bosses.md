@@ -687,6 +687,8 @@ timeout: 20
 
 </details>
 
+***
+
 ### isPersistent
 
 Sets if the boss can survive a chunk unload. Only recommended for event bosses.
@@ -711,6 +713,7 @@ isPersistent: true
 
 </details>
 
+***
 
 ### damageModifiers
 
@@ -738,6 +741,8 @@ In this example, bosses will only take 80% damage from diamond swords (or 20% le
 
 </details>
 
+***
+
 ### normalizedCombat
 
 Modifies the boss' damage and max health to match the values of the normalized entity in `~/plugins/EliteMobs/mobproperties`. This is the default for regional bosses to guarantee a smooth difficulty curve.
@@ -760,59 +765,6 @@ normalizedCombat: true
 </div>
 
 </details>
-
-### phases
-
-Sets boss phases. Boss phases make the boss change boss files at certain health percentange thresholds. Everything about the boss can change between phases, including entity type and even the health multiplier.
-
-| Key | Values | Default |
-|-|:-:|-|
-| `phases` | [String](#string) | none |
-
-<details> 
-
-<summary><b>Example</b></summary>
-
-<div align="left">
-
-```yml
-phases:
-- phase_2_boss.yml:0.60
-- phase_3_boss.yml:0.30
-```
-
-</div>
-
-This boss would change to the configuration file `phase_2_boss.yml` at 60% health, and to the configuration file `phase_3_boss.yml` at 30% health.
-
-</details>
-
-The following things are important to know when designing a phase boss:
-
-<div align="left">
-
-//todo: this will need more info
-
-- The configuration file for the first phase sets all phases of the boss.
-- Threat / damage counted is kept between phases for players.
-- Switching phases is based on the percentage of health lost, which is preserved when switching to a different phase. This means increasing or decreasing the healthMultiplier between phases will not heal or damage the boss, it will still switch with the same percentage, but will have more or less health for that phase.
-- Phase bosses revert to phase 1 if they go out of combat.
-- Phase bosses which are also regional bosses share the same leash radius and timeout mechanic across all phases, and will respawn as the phase 1 boss when the timer is finished.
-- The configuration file for the last phase sets the loot for the boss.
-- Phases can not be skipped - overkill damage will still make the boss switch phases at the percentage defined.
-- Phase bosses that have mounts cease to be mounted when switching phases.
-
-</div>
-
-***
-
-### regional boss
-
-//todo: this will need more info
-
-Regional Bosses are bosses that stick to a specific region, respawn on a timer and get dragged back to their spawn point if they leave their region. Regional Bosses are also able to spawn and despawn blocks while entering and leaving combat.
-
-[Click here to see how to create a regional boss!](https://github.com/MagmaGuy/EliteMobs/wiki/%5BGuide%5D-Creating-World-Bosses)
 
 ***
 
@@ -843,7 +795,7 @@ escapeMessage: "Sayonara!"
 
 ***
 
-## locationMessage
+### locationMessage
 
 Sets the message show in the boss bar. This is used to track both Custom Boss health and its location in the server. Requires the [annoucementPriority](#annoucementPriority) to be configured.
 
@@ -871,8 +823,9 @@ locationMessage: "&4Cool boss: $distance blocks away!"
 | `$distance` | Gets replaced with the distance the player is from the Custom Boss. This is the preferable option. |
 | `$location` | Gets replaced with the x y z location coordinates of the Custom Boss |
 
+***
 
-## uniqueLootList
+### uniqueLootList
 
 `uniqueLootList` sets the loot that drops from the custom boss. This is a list of items which follows the following format:
 
@@ -881,6 +834,8 @@ locationMessage: "&4Cool boss: $distance blocks away!"
 The `itemFilename.yml` field is filled with the file name of the custom item in the `~/EliteMobs/customitems` directory. In our case, it's `magmaguys_toothpick.yml`. The `chanceToDrop` is a value between `0` and `1` which expresses the odds of the item dropping. `0` expresses a 0% chance to drop, whereas `1` expresses a 100% chance to drop. `0.5` is 50%.
 
 The item dropped does not necessarily have to have the `unique` `itemType` tag.
+
+***
 
 ### Special values
 
@@ -902,8 +857,9 @@ Example:
 - magmaguys_toothpick.yml:0.5:elitemobs.*
 ```
 
+***
 
-## dropsEliteMobsLoot
+### dropsEliteMobsLoot
 
 `dropsEliteMobsLoot` sets whether the Custom Boss will drop EliteMobs loot, excluding items in the `uniqueLootList`. This affects the loot that would drop from a normal Elite Mob and the loot shower coins. It is highly recommended that you disable this for trash mobs and reinforcement mobs.
 
@@ -912,7 +868,9 @@ Example:
 dropsEliteMobsLoot: true
 ```
 
-## dropsVanillaLoot
+***
+
+### dropsVanillaLoot
 
 `dropsVanillaLoot` sets whether the Custom Boss will drop the vanilla loot usually associated to its vanilla mob type.
 
@@ -921,7 +879,9 @@ Example:
 dropsVanillaLoot: true
 ```
 
-## dropsRandomLoot
+***
+
+### dropsRandomLoot
 
 `dropsRandomLoot` sets whether the Custom Boss will drop procedurally generated loot from EliteMobs.
 
@@ -930,7 +890,9 @@ Example:
 dropsRandomLoot: true
 ```
 
-## trails
+***
+
+### trails
 
 `trails` sets the type of trail that the Custom Boss have. These are a list, so multiple can be selected (and repeatedly) to craft unique effects. Trails can both be particles or items. Both particles and item names have to be pulled from the Spigot API - [here](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Particle.html) for items and [here](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Material.html) for trails.
 
@@ -941,7 +903,9 @@ trails:
 - CLOUD
 ```
 
-## onDamageMessages
+***
+
+### onDamageMessages
 
 `onDamageMessages` sets the message that the Boss Mob displays when they hit a player. This is a list, and the one used is randomized from the list.
 
@@ -952,8 +916,9 @@ onDamageMessages:
 - "I hit you!"
 ```
 
+***
 
-## onDamagedMessages
+### onDamagedMessages
 
 `onDamagedMessages` sets the message that the Boss Mob displays when damaged by a player. This is a list, and the one used is randomized from the list.
 
@@ -964,7 +929,9 @@ onDamageMessages:
 - "You hit me!"
 ```
 
-## mountedEntity
+***
+
+### mountedEntity
 
 `mountedEntity` allows the Custom Boss to mount an entity. Two types of values are allowed here:
 * Entity types from the [spigot api](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/entity/EntityType.html) if you want your boss to mount a normal mob (example: `mountedEntity: BAT`)
@@ -978,7 +945,9 @@ mountedEntity: balrog.yml
 
 Regional bosses will share their leash with the entity they're mounting, meaning they'll both be dragged back to the spawn location if they exceed the distance allowed by their leash.
 
-## announcementPriority
+***
+
+### announcementPriority
 
 `announcementPriority` sets the priority level for the spawn/kill/escape announcements and allows or prevents the Custom Boss from being tracked by players. The accepted values are `0`, `1`, `2` and `3`, with the default being 1. You can [click here](https://github.com/MagmaGuy/EliteMobs/wiki/Announcement-Priority-System) for more details on how the Announcement Priority System works.
 
@@ -990,7 +959,9 @@ announcementPriority: 3
 
 **Note**: You will have to configure the spawnMessage, deathMessage/deathMessages, escapeMessage for chat and discord announcements and the locationMessage for the tracking feature if you wish to use the corresponding Announcement Priority level.
 
-## followDistance
+***
+
+### followDistance
 
 `followDistance`set the Minecraft follow distance attribute. This is used to set custom aggro distances. Note that this sometimes does not work properly for certain mob types due to inconsistencies with Minecraft AI, but it should work almost every time.
 
@@ -1004,7 +975,9 @@ Sets a range of 30 blocks where if a player gets within that distance near the b
 
 **Note:** The higher the followDistance, the more intensive on the CPU the boss becomes. Try to keep these reasonable and make sure you only use them when it matters.
 
-## onDeathCommands
+***
+
+### onDeathCommands
 
 `onDeathCommands`sets the list of commands to run on custom boss death. The list supports the following placeholders: 
 - `$level` for the level of the Elite Mob
@@ -1045,14 +1018,18 @@ onSpawnCommands:
 - broadcast Boss has spawned!
 ```
 
-## onCombatEnterCommands:
+***
+
+### onCombatEnterCommands:
 `onCombatEnterCommands` sets the list of commands to run when a custom boss enters combat. This feature has the same `$chance=x$` placeholder as the `onDeathCommands`.
 ```yml
 onCombatEnterCommands:
 - broadcast Boss has entered combat!
 ```
 
-## onCombatLeaveCommands:
+***
+
+### onCombatLeaveCommands:
 `onCombatLeaveCommands` sets the list of commands to run when a custom boss leaves combat. This feature has the same `$chance=x$` placeholder as the `onDeathCommands`.
 
 ```yml
@@ -1060,12 +1037,16 @@ onCombatLeaveCommands:
 - broadcast Boss has left combat!
 ```
 
-## disguise
+***
+
+### disguise
 `disguise` Allows you to use the Lib's Disguises plugin to disguise your custom boss as another type of entity or as a player. For more details, [click here](https://github.com/MagmaGuy/EliteMobs/wiki/LibsDisguises-&-Disguising-Custom-Bosses).
 
 The main goal of this command is not to broadcast messages, but to allow admins to give specific non-elitemobs rewards to players for killing Elite Mobs.
 
-## customModel
+***
+
+### customModel
 
 `customModel` Allows you to use Custom Models to disguise your custom boss as any Custom Model. [More info here.](https://github.com/MagmaGuy/EliteMobs/wiki/Custom-Models)
 
@@ -1075,17 +1056,153 @@ Example:
 customModel: your_model
 ```
 
-## frozen
+***
+
+### frozen
 `frozen`Lets you set whether the boss can move or not. Frozen bosses can still attack players, just not move. 
 Example: 
 ```yml
 frozen: true
 ```
 
-## announcementPriority
+***
+
+### announcementPriority
 
 Sets the announcement priority of the boss. Low priorities will make spawns silent, high priorities can do broadcasts and even discord announcements.
 
+</div>
 
+## Boss phases
+
+<div align="center">
+
+Bosses can have phases that change when the boss reaches a certain percentage of health. When this happens, the boss starts using a different configuration file, meaning that everything about the boss can change, including things like the entity type.
+
+
+| Key | Values | Default |
+|-|:-:|-|
+| `phases` | [String](#string) | none |
+
+<details> 
+
+<summary><b>Example</b></summary>
+
+<div align="left">
+
+For this example, we are going to show three different configuration files.
+
+First boss configuration file: phase_1_boss.yml
+
+```yml
+name: "Phase 1"
+entityType: ZOMBIE
+phases:
+- phase_2_boss.yml:0.60
+- phase_3_boss.yml:0.30
+```
+
+Second boss configuration file: phase_2_boss.yml
+
+```yml
+name: "Phase 2"
+entityType: SKELETON
+```
+
+Third boss configuration file: phase_3_boss.yml
+
+```yml
+name: "Phase 3"
+entityType: RAVAGER
+```
+
+</div>
+
+This boss would change to the configuration file `phase_2_boss.yml` at 60% health, and to the configuration file `phase_3_boss.yml` at 30% health. The entity type and name of the boss would also change.
+
+</details>
+
+The following things are important to know when designing a phase boss:
+
+<div align="left">
+
+//todo: this will need more info
+
+- The configuration file for the first phase sets all phases of the boss.
+- Threat / damage counted is kept between phases for players.
+- Switching phases is based on the percentage of health lost, which is preserved when switching to a different phase. This means increasing or decreasing the healthMultiplier between phases will not heal or damage the boss, it will still switch with the same percentage, but will have more or less health for that phase.
+- Phase bosses revert to phase 1 if they go out of combat.
+- Phase bosses which are also regional bosses share the same leash radius and timeout mechanic across all phases, and will respawn as the phase 1 boss when the timer is finished.
+- The configuration file for the last phase sets the loot for the boss.
+- Phases can not be skipped - overkill damage will still make the boss switch phases at the percentage defined.
+- Phase bosses that have mounts cease to be mounted when switching phases.
+
+</div>
+
+</div>
+
+***
+
+## Regional bosses
+
+<div align="center">
+
+Regional bosses are a specific type of Custom Bosses that spawn at a specific configured location and are able to respawn at that location after a delay. Additionally, they can have leashes that make sure they stay in a specific zone, among other features.
+
+These are used for all of the dungeon content.
+
+| Key | Description | Values | Default |
+|-|:-:|:-:|-|
+| `isRegionalBoss` | Sets if the boss is regional. Should be true if you want a regional boss.  | `true` /  `false` | `false` |
+| `spawnLocation` | Sets the spawn locations of the boss.  | Add these through the `/em addSpawnLocation [filename.yml]` command! | none |
+| `spawnCooldown` | Sets the respawn cooldown of the boss, in <b>minutes</b>. | [Integer](#integer) | `0` |
+| `leashRadius` | Sets the distance the boss can go from its spawn point before getting pulled back. | [Double](#double) | none |
+| `onSpawnBlockStates` | Sets the blocks the boss will modify when it spawns. | Check commands below | none |
+| `onRemoveBlockStates` | Sets the blocks the boss will modify when it despawns. | Check commands below | none |
+
+As indicated, Regional Bosses can have `onSpawnBlockStates` and `onRemoveBlockStates`.
+
+This is a very useful feature for modifying combat arenas during combat, especially when combined with phase switches, as it becomes possible to open and close combat arenas through changing block states.
+
+The format for these is too complex to write manually, so a few commands exist to help you set them up:
+
+| Command | Description |
+|-|:-:|
+| /em registerblocks [regional_boss_file.yml] [on_spawn/on_remove] | Starts registering manual block selections for on spawn or on remove block states. | 
+| /em registerblocksedit [regional_boss_file.yml] [on_spawn/on_remove] | Edits the on spawn or on remove block states. |
+| /em registerblocksarea [regional_boss_file.yml] [on_spawn/on_remove] | Allows admins to select large areas of blocks to save as states. |
+| /em registerblocksareaedit [regional_boss_file.yml] [on_spawn/on_remove] | Allows admins to edit large areas of blocks to save as states. |
+
+<details> 
+
+<summary><b>Example use:</b></summary>
+
+<div align="left">
+
+Let's say you want to make a fight where a boss spawns in an arena that has an open door, and you want to make it so the door closes when the fight starts and reopens when the fight is over.
+
+To do this, you will need two boss phases and to register three different sets of block states. For this example, I will name these phases phase_1_boss.yml and phase_2_boss.yml respectively.
+
+1) Use `/em registerblocks phase_1_boss.yml on_spawn` or `/em registerblocksedit phase_1_boss.yml on_spawn` to register the door blocks in their open state.
+
+This means registering the air blocks. Area selection is recommended here.
+
+This is necessary to make sure that the door is open when the boss spawns so players are guaranteed to have a way in.
+
+2) Use `/em registerblocks phase_2_boss.yml on_spawn` or `/em registerblocksedit phase_2_boss.yml on_spawn` to register the door blocks in their closed state.
+
+This means registering the solid blocks of the door that would prevent the player from leaving.
+
+This is necessary to change the door to be solid when the boss enters phase 2, preventing players from leaving.
+
+3) Use `/em registerblocks phase_2_boss.yml on_remove` or `/em registerblocksedit phase_2_boss.yml on_remove` to register the door blocks in their open state.
+
+This means registering the same blocks from the first step again (the air blocks).
+
+This is necessary to open the door when the boss dies, allowing players to leave the arena.
+
+</div>
+
+</details>
 
 </div>
