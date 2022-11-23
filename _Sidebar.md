@@ -7,7 +7,6 @@
     *   [Dungeon Packager](https://github.com/MagmaGuy/EliteMobs/wiki/%5BGuide%5D-Dungeon-Packager)
     *   [Instanced Dungeon Difficulty](https://github.com/MagmaGuy/EliteMobs/wiki/Instanced-Dungeon-Difficulty)
     *   [Creating custom bosses](https://github.com/MagmaGuy/EliteMobs/wiki/%5BGuide%5D-Creating-Custom-Bosses)
-    *   [Creating custom powers / Elite Scripts](https://github.com/MagmaGuy/EliteMobs/wiki/Elite-Scripts)
     *   [Custom Models](https://github.com/MagmaGuy/EliteMobs/wiki/Custom-Models)
     *   [Creating custom loot](https://github.com/MagmaGuy/EliteMobs/wiki/%5BGuide%5D-Creating-custom-loot)
     *   [Creating world bosses](https://github.com/MagmaGuy/EliteMobs/wiki/%5BGuide%5D-Creating-World-Bosses)
