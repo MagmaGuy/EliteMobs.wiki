@@ -117,7 +117,7 @@ healthMultiplier: 1.2
 
 #### Multiplier
 
-Multipliers are just a specific application of [doubles](double). Taking health multipliers as an example, numbers between `0.0` and `1.0` lower the boss health, and numbers between `1.0` and infinity increase the boss health. `0.5` will result in halving an amount, and `2.0` will double an amount.
+Multipliers are just a specific application of [doubles](#double). Taking health multipliers as an example, numbers between `0.0` and `1.0` lower the boss health, and numbers between `1.0` and infinity increase the boss health. `0.5` will result in halving an amount, and `2.0` will double an amount.
 
 Example:
 ```yml
@@ -603,7 +603,6 @@ spawnMessage: I rise once more!
 
 </details>
 
-
 ***
 
 ### deathMessages
@@ -655,9 +654,6 @@ Death messages use the following placeholders:
 </details>
 
 ***
-
-
-
 
 </div>
 
@@ -803,7 +799,16 @@ Sets the message show in the boss bar. This is used to track both Custom Boss he
 |-|:-:|-|
 | `locationMessage` | [String](#string), [Color codes](color-codes) and the placeholders listed below | none |
 
+Placeholders:
+
+| Value | Description |
+|-|:-:|
+| `$distance` | Gets replaced with the distance the player is from the Custom Boss. This is the preferable option. |
+| `$location` | Gets replaced with the x y z location coordinates of the Custom Boss |
+
+
 <details> 
+
 
 <summary><b>Example</b></summary>
 
@@ -816,38 +821,27 @@ locationMessage: "&4Cool boss: $distance blocks away!"
 
 </div>
 
-</details>
+This would show something like `Cool boss: 10 blocks away!`
 
-| Value | Description |
-|-|:-:|
-| `$distance` | Gets replaced with the distance the player is from the Custom Boss. This is the preferable option. |
-| `$location` | Gets replaced with the x y z location coordinates of the Custom Boss |
+</details>
 
 ***
 
 ### uniqueLootList
 
-`uniqueLootList` sets the loot that drops from the custom boss. This is a list of items which follows the following format:
+Sets the [Custom Items](https://github.com/MagmaGuy/EliteMobs/wiki/%5BGuide%5D-Creating-custom-loot) that drop from the boss.
 
-* ***`itemFilename.yml:chanceToDrop`***
+| Key | Values | Default |
+|-|:-:|-|
+| `uniqueLootList` | [List](#list) | none |
 
-The `itemFilename.yml` field is filled with the file name of the custom item in the `~/EliteMobs/customitems` directory. In our case, it's `magmaguys_toothpick.yml`. The `chanceToDrop` is a value between `0` and `1` which expresses the odds of the item dropping. `0` expresses a 0% chance to drop, whereas `1` expresses a 100% chance to drop. `0.5` is 50%.
+Loot entries in the Custom Loot follow the Loot Table format. [Info about that here!](https://github.com/MagmaGuy/EliteMobs/wiki/Custom-Loot-Table)
 
-The item dropped does not necessarily have to have the `unique` `itemType` tag.
+<details> 
 
-***
+<summary><b>Example</b></summary>
 
-### Special values
-
-Unique loot accepts the following special values:
-
-- `minecraft:type=ITEM_TYPE:amount=AMOUNT:chance=CHANCE` - Drops vanilla Minecraft items. [Valid types can be seen here](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Material.html). Amount sets the amount of items to drop. Chance sets the chance to drop, where `1`is 100% and `0.5` is 50%.
-- `SCRAP:level=x-y:amount=x-y:ignorePlayerLevel=x:chance:x` - Drops EliteMobs scrap. `level=x-y` sets the level range to be randomized. `amount=x-y` sets the range of amounts to be randomized. `ignorePlayerLevel=x` sets whether or not the player level will be ignored, defaults to not ignored. If ignored, players will be able to obtain loot they would otherwise be too low level for.
-- `UPGRADE_ITEM:level=x-y:amount=x-y:ignorePlayerLevel=x:chance:x` - Drops EliteMobs upgrade items. Same format as for `SCRAP`.
-- `itemFilename.yml:chanceToDrop:your.permission` - Sets a permission which the player must have in order to be able to roll for this loot.
-
-
-Example:
+<div align="left">
 
 ```yml
 - magmaguys_toothpick.yml:1
@@ -857,93 +851,188 @@ Example:
 - magmaguys_toothpick.yml:0.5:elitemobs.*
 ```
 
+</div>
+
+</details>
+
 ***
 
 ### dropsEliteMobsLoot
 
-`dropsEliteMobsLoot` sets whether the Custom Boss will drop EliteMobs loot, excluding items in the `uniqueLootList`. This affects the loot that would drop from a normal Elite Mob and the loot shower coins. It is highly recommended that you disable this for trash mobs and reinforcement mobs.
+Sets if the boss will drop EliteMobs loot, excluding items in [`uniqueLootList`](#uniqueLootList). Includes coins.
 
-Example:
+| Key | Values | Default |
+|-|:-:|-|
+| `dropsEliteMobsLoot` | `true` /  `false` | `true` |
+
+Recommended to set to false for reinforcement mobs.
+
+<details> 
+
+<summary><b>Example</b></summary>
+
+<div align="left">
+
+
 ```yml
 dropsEliteMobsLoot: true
 ```
+
+</div>
+
+</details>
 
 ***
 
 ### dropsVanillaLoot
 
-`dropsVanillaLoot` sets whether the Custom Boss will drop the vanilla loot usually associated to its vanilla mob type.
+Sets whether the Custom Boss will drop the vanilla loot usually associated to its vanilla mob type.
 
-Example:
+| Key | Values | Default |
+|-|:-:|-|
+| `dropsVanillaLoot` | `true` /  `false` | `true` |
+
+<details> 
+
+<summary><b>Example</b></summary>
+
+<div align="left">
+
 ```yml
 dropsVanillaLoot: true
 ```
+
+</div>
+
+</details>
 
 ***
 
 ### dropsRandomLoot
 
-`dropsRandomLoot` sets whether the Custom Boss will drop procedurally generated loot from EliteMobs.
+Sets whether the Custom Boss will drop procedurally generated loot from EliteMobs. Does not include elite coins.
 
-Example:
+| Key | Values | Default |
+|-|:-:|-|
+| `dropsRandomLoot` | `true` /  `false` | `true` |
+
+<details> 
+
+<summary><b>Example</b></summary>
+
+<div align="left">
+
 ```yml
 dropsRandomLoot: true
 ```
+
+</div>
+
+</details>
 
 ***
 
 ### trails
 
-`trails` sets the type of trail that the Custom Boss have. These are a list, so multiple can be selected (and repeatedly) to craft unique effects. Trails can both be particles or items. Both particles and item names have to be pulled from the Spigot API - [here](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Particle.html) for items and [here](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Material.html) for trails.
+Sets the trail that the boss leaves behind when moving.
 
-Example:
+| Key | Values | Default |
+|-|:-:|-|
+| `trails` | [Particles](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Particle.html) or [item materials](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Material.html) | none |
+
+<details> 
+
+<summary><b>Example</b></summary>
+
+<div align="left">
 
 ```yml
 trails:
 - CLOUD
 ```
 
+</div>
+
+</details>
+
 ***
 
 ### onDamageMessages
 
-`onDamageMessages` sets the message that the Boss Mob displays when they hit a player. This is a list, and the one used is randomized from the list.
+Sets the message that the Boss Mob displays when they hit a player. This is a list, and the one used is randomized from the list.
 
-Example:
+| Key | Values | Default |
+|-|:-:|-|
+| `onDamageMessages` | [List](#list) | none |
+
+<details> 
+
+<summary><b>Example</b></summary>
+
+<div align="left">
 
 ```yml
 onDamageMessages:
 - "I hit you!"
+- "Haha I hit you!"
 ```
+
+</div>
+
+</details>
 
 ***
 
 ### onDamagedMessages
 
-`onDamagedMessages` sets the message that the Boss Mob displays when damaged by a player. This is a list, and the one used is randomized from the list.
+Sets the message that the Boss Mob displays when damaged by a player. This is a list, and the one used is randomized from the list.
 
-Example:
+| Key | Values | Default |
+|-|:-:|-|
+| `onDamagedMessages` | [List](#list) | none |
+
+<details> 
+
+<summary><b>Example</b></summary>
+
+<div align="left">
 
 ```yml
 onDamageMessages:
 - "You hit me!"
 ```
 
+</div>
+
+</details>
+
 ***
 
 ### mountedEntity
 
-`mountedEntity` allows the Custom Boss to mount an entity. Two types of values are allowed here:
-* Entity types from the [spigot api](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/entity/EntityType.html) if you want your boss to mount a normal mob (example: `mountedEntity: BAT`)
-* File names of custom bosses if you want your custom boss to mount another custom boss.
+Sets the entity that the boss will mount.
 
-Example:
+| Key | Values | Default |
+|-|:-:|-|
+| `onDamagedMessages` | [Filename of the boss to mount](#filename) or [entity type](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/entity/EntityType.html) | none |
+
+Don't try to make the boss try to mount itself.
+
+<details> 
+
+<summary><b>Example</b></summary>
+
+<div align="left">
 
 ```yml
 mountedEntity: balrog.yml
 ```
 
-Regional bosses will share their leash with the entity they're mounting, meaning they'll both be dragged back to the spawn location if they exceed the distance allowed by their leash.
+</div>
+
+</details>
+
+Note: Regional bosses will share their leash with the entity they're mounting, meaning they'll both be dragged back to the spawn location if they exceed the distance allowed by their leash.
 
 ***
 
@@ -953,9 +1042,19 @@ Regional bosses will share their leash with the entity they're mounting, meaning
 
 Here's an example of a boss that is trackable, is able to send spawn/death/escape messages on chat and on Discord:
 
+<details> 
+
+<summary><b>Example</b></summary>
+
+<div align="left">
+
 ```yml
 announcementPriority: 3
 ```
+
+</div>
+
+</details>
 
 **Note**: You will have to configure the spawnMessage, deathMessage/deathMessages, escapeMessage for chat and discord announcements and the locationMessage for the tracking feature if you wish to use the corresponding Announcement Priority level.
 
@@ -965,11 +1064,19 @@ announcementPriority: 3
 
 `followDistance`set the Minecraft follow distance attribute. This is used to set custom aggro distances. Note that this sometimes does not work properly for certain mob types due to inconsistencies with Minecraft AI, but it should work almost every time.
 
-Example:
+<details> 
+
+<summary><b>Example</b></summary>
+
+<div align="left">
 
 ```yml
 followDistance: 30
 ``` 
+
+</div>
+
+</details>
 
 Sets a range of 30 blocks where if a player gets within that distance near the boss it will start chasing/attacking the player.
 
@@ -1011,12 +1118,20 @@ What a kill!
 ## onSpawnCommands
 `onSpawnCommands` sets the list of commands to run on custom boss spawn. This feature has the same `$chance=x$` placeholder as the `onDeathCommands`.
 
-Example:
+<details> 
+
+<summary><b>Example</b></summary>
+
+<div align="left">
 
 ```yml
 onSpawnCommands:
 - broadcast Boss has spawned!
 ```
+
+</div>
+
+</details>
 
 ***
 
@@ -1032,10 +1147,20 @@ onCombatEnterCommands:
 ### onCombatLeaveCommands:
 `onCombatLeaveCommands` sets the list of commands to run when a custom boss leaves combat. This feature has the same `$chance=x$` placeholder as the `onDeathCommands`.
 
+<details> 
+
+<summary><b>Example</b></summary>
+
+<div align="left">
+
 ```yml
 onCombatLeaveCommands:
 - broadcast Boss has left combat!
 ```
+
+</div>
+
+</details>
 
 ***
 
@@ -1050,20 +1175,38 @@ The main goal of this command is not to broadcast messages, but to allow admins 
 
 `customModel` Allows you to use Custom Models to disguise your custom boss as any Custom Model. [More info here.](https://github.com/MagmaGuy/EliteMobs/wiki/Custom-Models)
 
-Example:
+<details> 
+
+<summary><b>Example</b></summary>
+
+<div align="left">
 
 ```yml
 customModel: your_model
 ```
 
+</div>
+
+</details>
+
 ***
 
 ### frozen
 `frozen`Lets you set whether the boss can move or not. Frozen bosses can still attack players, just not move. 
-Example: 
+
+<details> 
+
+<summary><b>Example</b></summary>
+
+<div align="left">
+
 ```yml
 frozen: true
 ```
+
+</div>
+
+</details>
 
 ***
 
