@@ -23,10 +23,9 @@ It is possible to use the [webapp](https://magmaguy.com/webapp/webapp.html) to q
 
 **Please note that the smallest possible configuration file for a Custom Boss is:**
 ```yml
-entityType: TYPE
 ```
 
-**All other fields are optional.**
+Note how this is just an empty file. This will still spawn a zombie custom boss with a custom name, as those are the defaults. **Everything in this page is optional!**
 
 ## Example boss
 
@@ -284,7 +283,7 @@ damageMultiplier: 1.5
 
 ***
 
-## isBaby
+### isBaby
 
 Sets if the boss uses the baby variant of the mob. Can only be applied to mobs with baby variants.
 
@@ -309,7 +308,7 @@ isBaby: true
 
 ***
 
-## helmet/chestplate/leggings/boots/mainhand/offhand
+### helmet/chestplate/leggings/boots/mainhand/offhand
 
 Sets the armor of the boss. Not all minecraft models are able to show armor. Boss armor is purely cosmetic and does not affect gameplay.
 
@@ -347,7 +346,7 @@ offHand: SHIELD
 
 ***
 
-## powers
+### powers
 
 Sets the powers the boss has.
 
@@ -807,7 +806,7 @@ Placeholders:
 | `$location` | Gets replaced with the x y z location coordinates of the Custom Boss |
 
 
-<details> 
+<details>
 
 
 <summary><b>Example</b></summary>
@@ -1038,7 +1037,20 @@ Note: Regional bosses will share their leash with the entity they're mounting, m
 
 ### announcementPriority
 
-`announcementPriority` sets the priority level for the spawn/kill/escape announcements and allows or prevents the Custom Boss from being tracked by players. The accepted values are `0`, `1`, `2` and `3`, with the default being 1. You can [click here](https://github.com/MagmaGuy/EliteMobs/wiki/Announcement-Priority-System) for more details on how the Announcement Priority System works.
+Sets the priority level for announcements. Lower priorities mean no announcements are made, higher priorities can announce not only on chat but also on discord if configured.
+
+| Key | Values | Default |
+|-|:-:|-|
+| `announcementPriority` | [Integer](#integer) | `1` |
+
+Here is a list of what the priorities do:
+
+| Value | Description |
+|-|:-:|
+| `0` | The boss will be fully silent, with no announcement messages. |
+| `1` | This is the default. Bosses can send chat messages, on spawn message, on death and escape messages. |
+| `2` | On top of the things in `1`, the boss will be set to be trackable by players through the `/em` menu. |
+| `3` | On top of the things in `2`, broadcast messages will be mirrored on Discord if configured. [Discord configuration info here.](https://github.com/MagmaGuy/EliteMobs/wiki/DiscordSRV---Discord-broadcasts) |
 
 Here's an example of a boss that is trackable, is able to send spawn/death/escape messages on chat and on Discord:
 
@@ -1062,7 +1074,15 @@ announcementPriority: 3
 
 ### followDistance
 
-`followDistance`set the Minecraft follow distance attribute. This is used to set custom aggro distances. Note that this sometimes does not work properly for certain mob types due to inconsistencies with Minecraft AI, but it should work almost every time.
+Set the distance at which bosses aggro and enter combat.
+
+| Key | Values | Default |
+|-|:-:|-|
+| `followDistance` | [Double](#double) | none, uses defaults from Minecraft |
+
+Note 1: Regional bosses have half the `followDistance` when out of combat. This is so they don't aggro from too far away, which can cause annoying combat issues due to leash constraints.
+
+Note 2: The higher the `followDistance`, the more intensive on the CPU the boss becomes. Use carefully and responsibly!
 
 <details> 
 
@@ -1072,28 +1092,43 @@ announcementPriority: 3
 
 ```yml
 followDistance: 30
-``` 
+```
 
 </div>
 
-</details>
-
 Sets a range of 30 blocks where if a player gets within that distance near the boss it will start chasing/attacking the player.
 
-**Note:** The higher the followDistance, the more intensive on the CPU the boss becomes. Try to keep these reasonable and make sure you only use them when it matters.
+</details>
 
 ***
 
 ### onDeathCommands
 
-`onDeathCommands`sets the list of commands to run on custom boss death. The list supports the following placeholders: 
-- `$level` for the level of the Elite Mob
-- `$name` for the name of the Elite Mob
-- `$chance=x$` for the chance of the command running
-- `$players` for the players that killed the elite mob
-- `$locationX`, `$locationY` and `$locationZ` for the x, y and z coordinates of the location where the boss died
+Sets the list of commands to run on custom boss death. 
 
-***Please note that this probably doesn't work the way you assume it does!*** The `$players` placeholder will make the command run multiple times and each time it will replace the placeholder with the name of a player who damaged the Elite Mob. As an example:
+| Key | Values | Default |
+|-|:-:|-|
+| `onDeathCommands` | [List](#list) | none |
+
+The list supports the following placeholders: 
+
+| Value | Description |
+|-|:-:|
+| `$level` | Placeholder for the boss level. |
+| `$name` | Placeholder for the boss name. |
+| `$chance=x$` | Makes a command have a chance to run. |
+| `$players` | Makes the command run once for every player in the damagers list and replaces each time with the username of a different player on that list. |
+| `$locationX` | X coordinate of the boss at the time of death. |
+| `$locationY` | Y coordinate of the boss at the time of death. |
+| `$locationZ` | Z coordinate of the boss at the time of death. |
+
+Take a look at the example below to get a better understanding of how these work.
+
+<details> 
+
+<summary><b>Example</b></summary>
+
+<div align="left">
 
 ```yml
 onDeathCommands:
@@ -1101,7 +1136,11 @@ onDeathCommands:
 - "$chance=0.5$ What a kill!"
 ```
 
+</div>
+
 If Player1, Player2 and Player3 all damaged the boss before killing it, this is what the command output will be from console:
+
+<div align="left">
 
 ```
 broadcast Player1 has killed CustomBossName! That was level X!
@@ -1109,14 +1148,31 @@ broadcast Player2 has killed CustomBossName! That was level X!
 broadcast Player3 has killed CustomBossName! That was level X!
 ```
 
+</div>
+
 Additionally, there is a 50% chance that the following will also be output:
+
+<div align="left">
 
 ```
 What a kill!
 ```
 
-## onSpawnCommands
-`onSpawnCommands` sets the list of commands to run on custom boss spawn. This feature has the same `$chance=x$` placeholder as the `onDeathCommands`.
+</div>
+
+</details> 
+
+***
+
+### onSpawnCommands
+
+Sets the list of commands that will run on boss spawn.
+
+| Key | Values | Default |
+|-|:-:|-|
+| `onSpawnCommands` | [List](#list) | none |
+
+**This uses the same placeholders as [onDeathCommands](#onDeathCommands)!** Damager placeholders won't apply as there won't be any damagers at this time.
 
 <details> 
 
@@ -1136,16 +1192,41 @@ onSpawnCommands:
 ***
 
 ### onCombatEnterCommands:
-`onCombatEnterCommands` sets the list of commands to run when a custom boss enters combat. This feature has the same `$chance=x$` placeholder as the `onDeathCommands`.
+
+Sets the list of commands that will run when the boss enters combat.
+
+| Key | Values | Default |
+|-|:-:|-|
+| `onCombatEnterCommands` | [List](#list) | none |
+
+**This uses the same placeholders as [onDeathCommands](#onDeathCommands)!** Damager placeholders won't apply as there won't be any damagers at this time.
+
+<details> 
+
+<summary><b>Example</b></summary>
+
+<div align="left">
+
 ```yml
 onCombatEnterCommands:
 - broadcast Boss has entered combat!
 ```
 
+</div>
+
+</details>
+
 ***
 
 ### onCombatLeaveCommands:
-`onCombatLeaveCommands` sets the list of commands to run when a custom boss leaves combat. This feature has the same `$chance=x$` placeholder as the `onDeathCommands`.
+
+Sets teh list of commands to run when the boss leaves combat.
+
+| Key | Values | Default |
+|-|:-:|-|
+| `onCombatLeaveCommands` | [List](#list) | none |
+
+**This uses the same placeholders as [onDeathCommands](#onDeathCommands)!**
 
 <details> 
 
@@ -1165,15 +1246,40 @@ onCombatLeaveCommands:
 ***
 
 ### disguise
-`disguise` Allows you to use the Lib's Disguises plugin to disguise your custom boss as another type of entity or as a player. For more details, [click here](https://github.com/MagmaGuy/EliteMobs/wiki/LibsDisguises-&-Disguising-Custom-Bosses).
 
-The main goal of this command is not to broadcast messages, but to allow admins to give specific non-elitemobs rewards to players for killing Elite Mobs.
+Sets the LibsDisguises disguise if that plugin is enabled. [More info here.](https://github.com/MagmaGuy/EliteMobs/wiki/LibsDisguises-&-Disguising-Custom-Bosses)
+
+| Key | Values | Default |
+|-|:-:|-|
+| `disguise` | [String](#string) | none |
+| `customDisguiseData` | String | none |
+
+<details> 
+
+<summary><b>Example</b></summary>
+
+<div align="left">
+
+```yml
+disguise: custom:the_beast_sanctuary_beast
+customDisguiseData: player the_beast_sanctuary_beast setskin {"id":"44e6d42b-bd8d-4e48-873b-fae7afed36e4","name":"Unknown","properties":[{"name":"textures","value":"ewogICJ0aW1lc3RhbXAiIDogMTY2NjcwNjYwODA1MCwKICAicHJvZmlsZUlkIiA6ICI3MmY5MTdjNWQyNDU0OTk0YjlmYzQ1YjVhM2YyMjIzMCIsCiAgInByb2ZpbGVOYW1lIiA6ICJUaGF0X0d1eV9Jc19NZSIsCiAgInNpZ25hdHVyZVJlcXVpcmVkIiA6IHRydWUsCiAgInRleHR1cmVzIiA6IHsKICAgICJTS0lOIiA6IHsKICAgICAgInVybCIgOiAiaHR0cDovL3RleHR1cmVzLm1pbmVjcmFmdC5uZXQvdGV4dHVyZS82YmYyMTY4NmM1MGQ1ODhmZmExMDZhZDdjNmViZTk1ZWZiMjE2NDU5ODRjZDFjZWYwODkzNDc4NzMzNmI2YTI3IiwKICAgICAgIm1ldGFkYXRhIiA6IHsKICAgICAgICAibW9kZWwiIDogInNsaW0iCiAgICAgIH0KICAgIH0KICB9Cn0=","signature":"jSsQvpUeWVtyqjtnydPadormkrZLVihetiX4dFQb3+BF/1x6wOgsNKRnnwj6J1mfu2im79LYEJbL+fQ9p1SJIW1uZ6hV7vPSAGUopyXGHNibNXorfV/dGjM77S0t86Jls50XWgJAnLn5RdhQcHahDAHHZ8to6K0HW5gvKKSalR5X/myaiV0E5ujJ+LUFWIiuDmtsmyxTX1zsohyYrVMo/4sD0DpBN+as95wO476gLb5fDTDV569QwExlDOt60W8qSzPw6ncYsOKJIiRE3EddspUm3/NrfDiKApUh8UbzVtwu1XlVAxWNgYN3PkqhWKuE4kvORQuoSJzOgSHkiqdXsQOED2HXfOKdfsnpZUwjepIU5A+/mu0gc3mPQPToKSss2bC1nXn//0bOZZSuQRgTS6PkKDHIQ1nClSZQZlJIsiLmaaN2k1tIHTIlDquKN6G1Ta9c3t6G5kugjqRo78ebbt7l3e0Z3BcdOkuO2WbvBjIg5Uiqyf+cYDZedJ+OEOqL/U6VVlsmbw0rd5deHrbnPn9cRzmWGjrXnxIlAszl+0Uqabj/BrkWcbBCwZJEPaV1hHpC4nJX1m5xvKZHB2Bw0AYWaQ3f3tRBbCA/xqwCS0Px1QohzV0nvtiMbjB38ziT1M5DgLtAVLcHPio7THZMxXAi4IjEIMac9ODbh5OxthA="}],"legacy":false}
+```
+
+</div>
+
+Sets a custom disguise from skindex. [Check this page](https://github.com/MagmaGuy/EliteMobs/wiki/LibsDisguises-&-Disguising-Custom-Bosses) to learn how to correctly format this data.
+
+</details>
 
 ***
 
 ### customModel
 
-`customModel` Allows you to use Custom Models to disguise your custom boss as any Custom Model. [More info here.](https://github.com/MagmaGuy/EliteMobs/wiki/Custom-Models)
+Sets the custom model to use, if you have a custom model and ModelEngine. [More info here.](https://github.com/MagmaGuy/EliteMobs/wiki/Custom-Models)
+
+| Key | Values | Default |
+|-|:-:|-|
+| `customModel` | [String](#string) | none |
 
 <details> 
 
@@ -1192,7 +1298,12 @@ customModel: your_model
 ***
 
 ### frozen
-`frozen`Lets you set whether the boss can move or not. Frozen bosses can still attack players, just not move. 
+
+Sets if the boss can move. Frozen bosses can still attack.
+
+| Key | Values | Default |
+|-|:-:|-|
+| `frozen` | `true` / `false` | `false` |
 
 <details> 
 
@@ -1207,14 +1318,6 @@ frozen: true
 </div>
 
 </details>
-
-***
-
-### announcementPriority
-
-Sets the announcement priority of the boss. Low priorities will make spawns silent, high priorities can do broadcasts and even discord announcements.
-
-</div>
 
 ## Boss phases
 
