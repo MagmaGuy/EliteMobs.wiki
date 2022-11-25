@@ -12,7 +12,7 @@ Custom Enchantments
 * [List of Custom Enchantments](https://github.com/MagmaGuy/EliteMobs/wiki/Custom-Enchantments-List)
 * [Soulbind](https://github.com/MagmaGuy/EliteMobs/wiki/%5BCustom-Enchantments%5D-Soulbind)
 
-Creation Guides:
+Creation & Customization Guides:
 * [Creating custom bosses](https://github.com/MagmaGuy/EliteMobs/wiki/%5BGuide%5D-Creating-Custom-Bosses)
 * [Creating custom loot](https://github.com/MagmaGuy/EliteMobs/wiki/%5BGuide%5D-Creating-custom-loot)
 * [Creating custom events](https://github.com/MagmaGuy/EliteMobs/wiki/%5BGuide%5D-Creating-Custom-Events)
