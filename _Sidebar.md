@@ -14,7 +14,7 @@ Custom Enchantments
 
 Creation & Customization Guides:
 * [Creating custom bosses](https://github.com/MagmaGuy/EliteMobs/wiki/%5BGuide%5D-Creating-Custom-Bosses)
-* [Creating Custom Items](https://github.com/MagmaGuy/EliteMobs/wiki/Custom-Items)
+* [Creating custom items](https://github.com/MagmaGuy/EliteMobs/wiki/Custom-Items)
 * [Creating custom events](https://github.com/MagmaGuy/EliteMobs/wiki/%5BGuide%5D-Creating-Custom-Events)
 * [Creating custom spawns](https://github.com/MagmaGuy/EliteMobs/wiki/Creating-Custom-Spawns)
 * [Creating custom quests](https://github.com/MagmaGuy/EliteMobs/wiki/Custom-Quests)
