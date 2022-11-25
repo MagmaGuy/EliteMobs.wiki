@@ -1,43 +1,45 @@
-*   Guides
-    *   [Quick Setup](https://github.com/MagmaGuy/EliteMobs/wiki/%5BGuide%5D-Quick-Setup)
-    *   [Understanding the basics of EliteMobs](https://github.com/MagmaGuy/EliteMobs/wiki/%5BGuide%5D-Understanding-the-basics-of-EliteMobs)
-    *   [Prestige System](https://github.com/MagmaGuy/EliteMobs/wiki/%5BGuide%5D-Prestige-System)
-    *   [Config files](https://github.com/MagmaGuy/EliteMobs/wiki/%5BGuide%5D-Config-files)
-    *   [Adventurer's Guild World](https://github.com/MagmaGuy/EliteMobs/wiki/%5BGuide%5D-Adventurer's-Guild-World)
-    *   [Dungeon Packager](https://github.com/MagmaGuy/EliteMobs/wiki/%5BGuide%5D-Dungeon-Packager)
-    *   [Instanced Dungeon Difficulty](https://github.com/MagmaGuy/EliteMobs/wiki/Instanced-Dungeon-Difficulty)
-    *   [Creating custom bosses](https://github.com/MagmaGuy/EliteMobs/wiki/%5BGuide%5D-Creating-Custom-Bosses)
-    *   [Custom Models](https://github.com/MagmaGuy/EliteMobs/wiki/Custom-Models)
-    *   [Creating custom loot](https://github.com/MagmaGuy/EliteMobs/wiki/%5BGuide%5D-Creating-custom-loot)
-    *   [Creating world bosses](https://github.com/MagmaGuy/EliteMobs/wiki/%5BGuide%5D-Creating-World-Bosses)
-    *   [Creating boss phases](https://github.com/MagmaGuy/EliteMobs/wiki/%5BGuide%5D-Creating-Boss-Phases)
-    *   [Creating custom reinforcements](https://github.com/MagmaGuy/EliteMobs/wiki/%5BGuide%5D-Creating-Custom-Reinforcements)
-    *   [Creating custom events](https://github.com/MagmaGuy/EliteMobs/wiki/%5BGuide%5D-Creating-Custom-Events)
-    *   [Creating custom spawns](https://github.com/MagmaGuy/EliteMobs/wiki/Creating-Custom-Spawns)
-    *   [Creating custom quests](https://github.com/MagmaGuy/EliteMobs/wiki/Custom-Quests)
-    *   [Creating custom NPCs](https://github.com/MagmaGuy/EliteMobs/wiki/%5BGuide%5D-Creating-Custom-NPCs)
-    *   [Creating Treasure Chests](https://github.com/MagmaGuy/EliteMobs/wiki/%5BGuide%5D-Creating-Treasure-Chests)
-    *   [Creating Wormholes](https://github.com/MagmaGuy/EliteMobs/wiki/Creating-Wormholes)
-    *   [Item Upgrade System](https://github.com/MagmaGuy/EliteMobs/wiki/%5BGuide%5D-Item-Upgrade-System)
-    *   [FAQ](https://github.com/MagmaGuy/EliteMobs/wiki/%5BGuide%5D-FAQ)
-    *   [Permissions and commands](https://github.com/MagmaGuy/EliteMobs/wiki/%5BGuide%5D-Permissions-and-commands)
-    *   [Dungeons](https://github.com/MagmaGuy/EliteMobs/wiki/Dungeons)
-    *   [How damage works](https://github.com/MagmaGuy/EliteMobs/wiki/Damage-System)
-*   Custom Enchantments
-    *   [List of Custom Enchantments](https://github.com/MagmaGuy/EliteMobs/wiki/Custom-Enchantments-List)
-    *   [Soulbind](https://github.com/MagmaGuy/EliteMobs/wiki/%5BCustom-Enchantments%5D-Soulbind)
-*   Mechanics
-    *   [Guild tier loot limiter](https://github.com/MagmaGuy/EliteMobs/wiki/%5BMechanic%5D-Guild-tier-loot-limiter)
-    *   [Spawning, Tiers, Loot](https://github.com/MagmaGuy/EliteMobs/wiki/%5BMechanic%5D-Spawning,-Tiers,-Loot)
-    *   [All Elite Powers](https://github.com/MagmaGuy/EliteMobs/wiki/%5BMechanic%5D-All-Elite-Powers)
-    *   [Announcement Priority System](https://github.com/MagmaGuy/EliteMobs/wiki/Announcement-Priority-System)
-    *   [Advanced Aggro System](https://github.com/MagmaGuy/EliteMobs/wiki/The-Advanced-Aggro-System)
-*   Game Modes
-    *   [Nightmare mode](https://github.com/MagmaGuy/EliteMobs/wiki/%5BGame-Mode%5D-Nightmare-mode)
-    *   [Region leveling mode](https://github.com/MagmaGuy/EliteMobs/wiki/%5BGame-Mode%5D-Region-leveling-mode)
-*   Third party support
-    *   [Worldguard flags](https://github.com/MagmaGuy/EliteMobs/wiki/%5BThird-party-support%5D-Worldguard-flags)
-    *   [Vault](https://github.com/MagmaGuy/EliteMobs/wiki/%5BThird-party-support%5D-Vault)
-    *   [PlaceholderAPI PAPI](https://github.com/MagmaGuy/EliteMobs/wiki/%5BPlaceholderAPI%5D-EliteMobs-placeholders)
-    *   [DiscordSRV & Discord Announcements](https://github.com/MagmaGuy/EliteMobs/wiki/DiscordSRV---Discord-broadcasts)
-    *   [LibsDisguises & Disguising Custom Bosses](https://github.com/MagmaGuy/EliteMobs/wiki/LibsDisguises-&-Disguising-Custom-Bosses)
+Basic:
+* [Quick Setup](https://github.com/MagmaGuy/EliteMobs/wiki/%5BGuide%5D-Quick-Setup)
+* [Understanding the basics of EliteMobs](https://github.com/MagmaGuy/EliteMobs/wiki/%5BGuide%5D-Understanding-the-basics-of-EliteMobs)
+* [Prestige System](https://github.com/MagmaGuy/EliteMobs/wiki/%5BGuide%5D-Prestige-System)
+* [Config files](https://github.com/MagmaGuy/EliteMobs/wiki/%5BGuide%5D-Config-files)
+* [Instanced Dungeon Difficulty](https://github.com/MagmaGuy/EliteMobs/wiki/Instanced-Dungeon-Difficulty)
+* [Permissions and commands](https://github.com/MagmaGuy/EliteMobs/wiki/%5BGuide%5D-Permissions-and-commands)
+* [Dungeons](https://github.com/MagmaGuy/EliteMobs/wiki/Dungeons)
+* [FAQ](https://github.com/MagmaGuy/EliteMobs/wiki/%5BGuide%5D-FAQ)
+
+Creation Guides:
+* [Creating custom bosses](https://github.com/MagmaGuy/EliteMobs/wiki/%5BGuide%5D-Creating-Custom-Bosses)
+* [Creating custom loot](https://github.com/MagmaGuy/EliteMobs/wiki/%5BGuide%5D-Creating-custom-loot)
+* [Creating custom events](https://github.com/MagmaGuy/EliteMobs/wiki/%5BGuide%5D-Creating-Custom-Events)
+* [Creating custom spawns](https://github.com/MagmaGuy/EliteMobs/wiki/Creating-Custom-Spawns)
+* [Creating custom quests](https://github.com/MagmaGuy/EliteMobs/wiki/Custom-Quests)
+* [Creating custom NPCs](https://github.com/MagmaGuy/EliteMobs/wiki/%5BGuide%5D-Creating-Custom-NPCs)
+* [Creating Treasure Chests](https://github.com/MagmaGuy/EliteMobs/wiki/%5BGuide%5D-Creating-Treasure-Chests)
+* [Creating Wormholes](https://github.com/MagmaGuy/EliteMobs/wiki/Creating-Wormholes)
+* [Dungeon Packager](https://github.com/MagmaGuy/EliteMobs/wiki/%5BGuide%5D-Dungeon-Packager)
+* [Item Upgrade System](https://github.com/MagmaGuy/EliteMobs/wiki/%5BGuide%5D-Item-Upgrade-System)
+* [How damage works](https://github.com/MagmaGuy/EliteMobs/wiki/Damage-System)
+
+Custom Enchantments
+* [List of Custom Enchantments](https://github.com/MagmaGuy/EliteMobs/wiki/Custom-Enchantments-List)
+* [Soulbind](https://github.com/MagmaGuy/EliteMobs/wiki/%5BCustom-Enchantments%5D-Soulbind)
+
+Mechanics:
+* [Guild tier loot limiter](https://github.com/MagmaGuy/EliteMobs/wiki/%5BMechanic%5D-Guild-tier-loot-limiter)
+* [Spawning, Tiers, Loot](https://github.com/MagmaGuy/EliteMobs/wiki/%5BMechanic%5D-Spawning,-Tiers,-Loot)
+* [All Elite Powers](https://github.com/MagmaGuy/EliteMobs/wiki/%5BMechanic%5D-All-Elite-Powers)
+* [Announcement Priority System](https://github.com/MagmaGuy/EliteMobs/wiki/Announcement-Priority-System)
+* [Advanced Aggro System](https://github.com/MagmaGuy/EliteMobs/wiki/The-Advanced-Aggro-System)
+
+Game Modes:
+* [Nightmare mode](https://github.com/MagmaGuy/EliteMobs/wiki/%5BGame-Mode%5D-Nightmare-mode)
+* [Region leveling mode](https://github.com/MagmaGuy/EliteMobs/wiki/%5BGame-Mode%5D-Region-leveling-mode)
+
+Third party support:
+* [Custom Models](https://github.com/MagmaGuy/EliteMobs/wiki/Custom-Models)
+* [Worldguard flags](https://github.com/MagmaGuy/EliteMobs/wiki/%5BThird-party-support%5D-Worldguard-flags)
+* [Vault](https://github.com/MagmaGuy/EliteMobs/wiki/%5BThird-party-support%5D-Vault)
+* [PlaceholderAPI PAPI](https://github.com/MagmaGuy/EliteMobs/wiki/%5BPlaceholderAPI%5D-EliteMobs-placeholders)
+* [DiscordSRV & Discord Announcements](https://github.com/MagmaGuy/EliteMobs/wiki/DiscordSRV---Discord-broadcasts)
+* [LibsDisguises & Disguising Custom Bosses](https://github.com/MagmaGuy/EliteMobs/wiki/LibsDisguises-&-Disguising-Custom-Bosses)
