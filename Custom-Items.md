@@ -24,7 +24,7 @@ It is possible to use the [webapp](https://magmaguy.com/webapp/webapp.html) to q
 
 ### Smallest possible configuration
 
-**Please note that the smallest possible configuration file fro a Custom Item is:**
+**Please note that the smallest possible configuration file for a Custom Item is:**
 
 ```yml
 ```
