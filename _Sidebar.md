@@ -8,6 +8,10 @@ Basic:
 * [Dungeons](https://github.com/MagmaGuy/EliteMobs/wiki/Dungeons)
 * [FAQ](https://github.com/MagmaGuy/EliteMobs/wiki/%5BGuide%5D-FAQ)
 
+Custom Enchantments
+* [List of Custom Enchantments](https://github.com/MagmaGuy/EliteMobs/wiki/Custom-Enchantments-List)
+* [Soulbind](https://github.com/MagmaGuy/EliteMobs/wiki/%5BCustom-Enchantments%5D-Soulbind)
+
 Creation Guides:
 * [Creating custom bosses](https://github.com/MagmaGuy/EliteMobs/wiki/%5BGuide%5D-Creating-Custom-Bosses)
 * [Creating custom loot](https://github.com/MagmaGuy/EliteMobs/wiki/%5BGuide%5D-Creating-custom-loot)
@@ -17,13 +21,10 @@ Creation Guides:
 * [Creating custom NPCs](https://github.com/MagmaGuy/EliteMobs/wiki/%5BGuide%5D-Creating-Custom-NPCs)
 * [Creating Treasure Chests](https://github.com/MagmaGuy/EliteMobs/wiki/%5BGuide%5D-Creating-Treasure-Chests)
 * [Creating Wormholes](https://github.com/MagmaGuy/EliteMobs/wiki/Creating-Wormholes)
+* [Creating Custom Powers / Elite Scripting](https://github.com/MagmaGuy/EliteMobs/wiki/Elite-Scripts)
 * [Dungeon Packager](https://github.com/MagmaGuy/EliteMobs/wiki/%5BGuide%5D-Dungeon-Packager)
 * [Item Upgrade System](https://github.com/MagmaGuy/EliteMobs/wiki/%5BGuide%5D-Item-Upgrade-System)
 * [How damage works](https://github.com/MagmaGuy/EliteMobs/wiki/Damage-System)
-
-Custom Enchantments
-* [List of Custom Enchantments](https://github.com/MagmaGuy/EliteMobs/wiki/Custom-Enchantments-List)
-* [Soulbind](https://github.com/MagmaGuy/EliteMobs/wiki/%5BCustom-Enchantments%5D-Soulbind)
 
 Mechanics:
 * [Guild tier loot limiter](https://github.com/MagmaGuy/EliteMobs/wiki/%5BMechanic%5D-Guild-tier-loot-limiter)
