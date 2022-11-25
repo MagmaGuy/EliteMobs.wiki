@@ -1319,6 +1319,73 @@ frozen: true
 
 </details>
 
+***
+
+### song
+
+Sets the music a boss will play, starting when it spawns. Require the ogg file for the song to be in the resource pack
+
+| Key | Values | Default |
+|-|:-:|-|
+| `song` | [String](#string) | none |
+
+<details> 
+
+<summary><b>Example</b></summary>
+
+There are two ways to set up songs. Here is the first one:
+
+<div align="left">
+
+```yml
+song: name=elitemobs:ice_queen.idle length=76370
+```
+
+</div>
+
+This will play the song ice_queen.idle for 76370 ticks and then loop it. Note that the location of the song is determined by the resource pack.
+
+Here is the second way of setting up songs:
+
+<div align="left">
+
+```yml
+song: name=elitemobs:ice_queen.end_transition length=14328->name=elitemobs:ice_queen.end_loop length=28657
+```
+
+This will play the song ice_queen.end_transition for 14328 ticks and then transition to ice_queen.end_loop for 28657 ticks and loop the end_loop.
+
+This allows bosses to have an "intro" or "transition" song and then a main track that loops.
+
+</div>
+
+</details>
+
+***
+
+### cullreinforcements
+
+Sets if the reinforcements of the boss will be removed when the boss dies.
+
+| Key | Values | Default |
+|-|:-:|-|
+| `cullReinforcements` | `true` / `false` | `true` |
+
+<details>
+
+<summary><b>Example</b></summary>
+
+<div align="left">
+
+```yml
+frozen: true
+```
+
+</div>
+
+</details>
+
+
 ## Boss phases
 
 <div align="center">
@@ -1326,9 +1393,11 @@ frozen: true
 Bosses can have phases that change when the boss reaches a certain percentage of health. When this happens, the boss starts using a different configuration file, meaning that everything about the boss can change, including things like the entity type.
 
 
-| Key | Values | Default |
-|-|:-:|-|
-| `phases` | [String](#string) | none |
+| Key | Description | Values | Default |
+|-|:-:|-|-|
+| `phases` | Sets the phases that the boss will have. Mandatory | [List](#list) | none |
+| `phaseSpawnLocation` | Sets where the phase boss spawns. Optional | [String](#string) | none |
+
 
 <details> 
 
@@ -1359,12 +1428,17 @@ Third boss configuration file: phase_3_boss.yml
 
 ```yml
 name: "Phase 3"
+phaseSpawnLocation: same_as_boss,10,64,100,0,0
 entityType: RAVAGER
 ```
 
 </div>
 
-This boss would change to the configuration file `phase_2_boss.yml` at 60% health, and to the configuration file `phase_3_boss.yml` at 30% health. The entity type and name of the boss would also change.
+This boss would change to the configuration file `phase_2_boss.yml` at 60% health, and to the configuration file `phase_3_boss.yml` at 30% health in the same world as phase 2 and at coordinates x=10, y=64 and z=100. The entity type and name of the boss would also change.
+
+The format for an entry is `filename:healthPercentage`.
+
+phaseSpawnLocation is optional, if it is not set the boss will change phases where it's standing.
 
 </details>
 
@@ -1382,6 +1456,8 @@ The following things are important to know when designing a phase boss:
 - The configuration file for the last phase sets the loot for the boss.
 - Phases can not be skipped - overkill damage will still make the boss switch phases at the percentage defined.
 - Phase bosses that have mounts cease to be mounted when switching phases.
+
+</div>
 
 </div>
 
@@ -1446,6 +1522,37 @@ This is necessary to change the door to be solid when the boss enters phase 2, p
 This means registering the same blocks from the first step again (the air blocks).
 
 This is necessary to open the door when the boss dies, allowing players to leave the arena.
+
+</div>
+
+</details>
+
+</div>
+
+***
+
+## Instanced bosses
+
+<div align="center">
+
+Instanced bosses are a subtype of Regional Bosses used in Instanced Dungeons.
+
+| Key | Description | Values | Default |
+|-|:-:|-|-|
+| `instanced` | Makes the custom boss instanced. Mandatory. | `true` / `false` | `false` |
+
+
+Setting bosses to instanced is mandatory for instanced dungeons to work correctly.
+
+<details> 
+
+<summary><b>Example</b></summary>
+
+<div align="left">
+
+```yml
+instanced: true
+```
 
 </div>
 
