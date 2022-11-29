@@ -240,9 +240,9 @@ eliteScript:
 ```
 </div>
 
-</details>
-
 This spawns a cylindrical zone around the boss. Note that no actions are set in this example yet, that is covered below.
+
+</details>
 
 </div>
 
