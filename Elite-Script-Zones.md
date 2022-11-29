@@ -200,7 +200,7 @@ eliteScript:
       Shape: TRANSLATING_RAY
       animationDuration: 160
       Target:
-        targetType: SELF_SPAWN     
+        targetType: SELF_SPAWN
         offset: 24,1,24
       Target2:
         targetType: SELF_SPAWN
