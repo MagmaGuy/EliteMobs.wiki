@@ -293,9 +293,9 @@ Note that ZONE_BORDER is not available for every zone. More on that in the [scri
 
 ### Zone track
 
-Sets if the zone will move with the target, such as if the zone will move when the boss moves for `targetType: SELF`.
-
 <div align="center">
+
+Sets if the zone will move with the target, such as if the zone will move when the boss moves for `targetType: SELF`.
 
 Sets the locations for the `LOCATIONS` target type.
 
