@@ -73,10 +73,13 @@ Sets the action bar message for the targets.
 ```yml
 eliteScript:
   Example:
+    Events:
+    - EliteMobEnterCombatEvent
     Actions:
-      - action: ACTION_BAR_MESSAGE
-      Target:
-        targetType: DIRECT_TARGET
+    - action: ACTION_BAR_MESSAGE
+      Target: 
+        targetType: NEARBY_PLAYERS
+        range: 10
       sValue: "&2Hello World!"
 ```
 
@@ -109,11 +112,14 @@ Adds a bossbar to the target(s).
 ```yml
 eliteScript:
   Example:
+    Events:
+    - EliteMobEnterCombatEvent
     Actions:
-      - action: BOSS_BAR_MESSAGE
-      Target:
-        targetType: DIRECT_TARGET
-      duration: 20
+    - action: BOSS_BAR_MESSAGE
+      Target: 
+        targetType: NEARBY_PLAYERS
+        range: 10
+      duration: 120
       sValue: "&2Hello World!"
 ```
 
@@ -148,10 +154,13 @@ This is how you can damage entities as other entities.
 ```yml
 eliteScript:
   Example:
+    Events:
+    - EliteMobEnterCombatEvent
     Actions:
     - action: DAMAGE
-      Target:
-        targetType: DIRECT_TARGET
+      Target: 
+        targetType: NEARBY_PLAYERS
+        range: 10
       multiplier: 0.5
 ```
 
@@ -192,6 +201,8 @@ Makes a target invulnerable.
 ```yml
 eliteScript:
   Example:
+    Events:
+    - EliteMobEnterCombatEvent
     Actions:
     - action: MAKE_INVULNERABLE
       Target:
@@ -227,11 +238,14 @@ Sends a message to the target(s).
 ```yml
 eliteScript:
   Example:
+    Events:
+    - EliteMobEnterCombatEvent
     Actions:
-      - action: MESSAGE
-        Target:
-          targetType: ALL_PLAYERS
-        sValue: "&2Hello World!"
+    - action: MESSAGE
+      Target: 
+        targetType: NEARBY_PLAYERS
+        range: 10
+      sValue: "&2Hello World!"
 ```
 
 </div>
@@ -264,12 +278,19 @@ Places a block at the target location(s) for the duration.
 ```yml
 eliteScript:
   Example:
+    Events:
+    - EliteMobEnterCombatEvent
+    Zone:
+      shape: DOME
+      radius: 3
+      Target:
+        targetType: SELF
     Actions:
     - action: PLACE_BLOCK
       Target:
-        targetType: DIRECT_TARGET
-      duration: 20
-      material: LAVA
+        targetType: ZONE_FULL
+      duration: 120
+      material: GLASS
 ```
 
 </div>
@@ -337,10 +358,12 @@ Plays an in-game sound.
 ```yml
 eliteScript:
   Example:
-    Actions
+    Events:
+    - EliteMobEnterCombatEvent
+    Actions:
     - action: PLAY_SOUND
       Target:
-        targetType: SELF
+        targeType: SELF
       sValue: minecraft:block.bell.resonate
 ```
 
@@ -374,12 +397,16 @@ Applies a specific potion effect to the target(s).
 ```yml
 eliteScript:
   Example:
-  - action: POTION_EFFECT
-      Target:
-        targetType: DIRECT_TARGET
-    potionEffectType: slowness
-    amplifier: 0
-    duration: 20
+    Events:
+    - EliteMobEnterCombatEvent
+    Actions:
+    - action: POTION_EFFECT
+      Target: 
+        targetType: NEARBY_PLAYERS
+        range: 10
+      potionEffectType: LEVITATION
+      amplifier: 1
+      duration: 40
 ```
 
 </div>
@@ -410,13 +437,16 @@ Pushes a target by a set vector.
 ```yml
 eliteScript:
   Example:
+    Events:
+    - EliteMobEnterCombatEvent
     Actions:
     - action: PUSH
       wait: 3
-      Target:
-        target: SELF
-      vValue: 0,.3,0
-      times: 300
+      Target: 
+        targetType: NEARBY_PLAYERS
+        range: 10
+      vValue: 0,0.3,0
+      times: 30
       repeatEvery: 10
 ```
 
@@ -452,10 +482,16 @@ Runs a command as console.
 <div align="left">
 
 ```yml
-  - action: RUN_COMMAND_AS_CONSOLE
+eliteScript:
+  Example:
+    Events:
+    - EliteMobEnterCombatEvent
+    Actions:
+    - action: RUN_COMMAND_AS_CONSOLE
       Target:
-        targetType: DIRECT_TARGET
-    command: broadcast Hello world!
+        targetType: NEARBY_PLAYERS
+        range: 10
+      sValue: broadcast Hello $bossName my name is $playerName. What is your level? $bossName my level is $bossLevel.
 ```
 
 </div>
@@ -497,11 +533,18 @@ Runs a command as a player. Requires the target to be players.
 
 <div align="left">
 
-  ```yml
-  - action: RUN_COMMAND_AS_PLAYER
-    Target: DIRECT_TARGET
-    command: say Hello world!
-  ```
+```yml
+eliteScript:
+  Example:
+    Events:
+    - EliteMobEnterCombatEvent
+    Actions:
+    - action: RUN_COMMAND_AS_PLAYER
+      Target:
+        targetType: NEARBY_PLAYERS
+        range: 10
+      sValue: say Hello $bossName my name is $playerName. What is your level? $bossName my level is $bossLevel.
+```
 
 </div>
 
@@ -532,9 +575,9 @@ This simply runs the scripts defined in `scripts`. Any action can do this, this 
 
 ```yml
 eliteScript:
-  ScriptRunner:
+  Example:
     Events:
-    - EliteMobDamagedByPlayerEvent
+    - EliteMobEnterCombatEvent
     Actions:
     - action: RUN_SCRIPT
       scripts:
@@ -544,14 +587,15 @@ eliteScript:
     Actions:
     - action: DAMAGE
       Target:
-        targetType: DIRECT_TARGET
+        targetType: NEARBY_PLAYERS
+        range: 10
       multiplier: 0.5
   Example2:
     Actions:
     - action: MESSAGE
-      Target:
+      Target: 
         targetType: DIRECT_TARGET
-      multiplier: "&2Gotcha back!"
+      sValue: "&2Gotcha back!"
 ```
 
 </div>
@@ -584,7 +628,9 @@ Sets if the mob has AI. In Minecraft, mobs with no AI will not move and will not
 ```yml
 eliteScript:
   Example:
-    Actions
+    Events:
+    - EliteMobEnterCombatEvent
+    Actions:
     - action: SET_MOB_AI
       Target:
         targetType: SELF
@@ -625,7 +671,9 @@ This means you can use unaware mobs to move to defined locations, unlike mobs wi
 ```yml
 eliteScript:
   Example:
-    Actions
+    Events:
+    - EliteMobEnterCombatEvent
+    Actions:
     - action: SET_MOB_AWARE
       Target:
         targetType: SELF
@@ -661,11 +709,14 @@ Sets a player on fire for the duration.
 ```yml
 eliteScript:
   Example:
+    Events:
+    - EliteMobEnterCombatEvent
     Actions:
     - action: SET_ON_FIRE
       Target:
-        targetType: DIRECT_TARGET
-      duration: 20
+        targetType: NEARBY_PLAYERS
+        range: 10
+      duration: 60
 ```
 </div>
 
@@ -696,11 +747,13 @@ Sets the in-game time of the world the target is in.
 ```yml
 eliteScript:
   Example:
+    Events:
+    - EliteMobEnterCombatEvent
     Actions:
     - action: SET_TIME
-      Target
+      Target:
         targetType: SELF
-      time: 0
+      time: 10000
 ```
 
 </div>
@@ -732,12 +785,14 @@ Sets the weather of the world the target is in for a set amount of time.
 ```yml
 eliteScript:
   Example:
+    Events:
+    - EliteMobEnterCombatEvent
     Actions:
     - action: SET_WEATHER
       Target:
         targetType: SELF
-      weather: THUNDER
-      duration: 1200
+      weather: PRECIPITATION
+      duration: 120
 ```
 
 </div>
@@ -780,6 +835,8 @@ Spawns fireworks.
 ```yml
 eliteScript:
   Example:
+    Events:
+    - EliteMobEnterCombatEvent
     Actions:
     - action: SPAWN_FIREWORKS
       Target:
@@ -826,10 +883,13 @@ Strikes lightning. This is a visual effect, if you want damage you should add a 
 ```yml
 eliteScript:
   Example:
-    Actions
+    Events:
+    - EliteMobEnterCombatEvent
+    Actions:
     - action: STRIKE_LIGHTNING
       Target:
-        targetType: WORLD_PLAYERS
+        targetType: NEARBY_PLAYERS
+        range: 10
 ```
 </div>
 
@@ -890,15 +950,27 @@ It is important to note that one SPAWN_PARTICLE script can spawn multiple partic
 ```yml
 eliteScript:
   Example:
+    Events:
+    - EliteMobEnterCombatEvent
+    Zone:
+      shape: CYLINDER
+      radius: 4
+      borderRadius: 3
+      height: 30
+      Target:
+        targetType: DIRECT_TARGET
+      track: true  
     Actions:
     - action: SPAWN_PARTICLE
       Target:
-        targetType: SELF
+        targetType: ZONE_BORDER
       particles:
         - particle: FLAME
-          speed: 0.5
+          speed: 0.2
         - particle: SMOKE_NORMAL
           speed: 0.1
+      amount: 2
+      repeatEvery: 10
 ```
 
 </div>
@@ -926,17 +998,35 @@ Let's say that you want a `FLAME` particle to go up. To do this, you want a posi
 ```yml
 eliteScript:
   Example:
+    Events:
+    - EliteMobEnterCombatEvent
+    Zone:
+      shape: CYLINDER
+      radius: 4
+      borderRadius: 3
+      height: 30
+      Target:
+        targetType: DIRECT_TARGET
+      track: true  
     Actions:
     - action: SPAWN_PARTICLE
       Target:
-        targetType: SELF
+        targetType: ZONE_BORDER
       particles:
-        -  particle: FLAME
+        - particle: FLAME
           amount: 0
           x: 0
           y: 1
           z: 0
-          speed: 0.5
+          speed: 0.2
+        - particle: SMOKE_NORMAL
+          speed: 0.1
+          amount: 0
+          x: 0.5
+          y: 1
+          z: 0.5
+      amount: 3  
+      repeatEvery: 10
 ```
 
 </div>
@@ -968,11 +1058,13 @@ Summons reinforcements from EliteMobs Custom Bosses.
 ```yml
 eliteScript:
   Example:
+    Events:
+    - EliteMobEnterCombatEvent
     Actions:
     - action: SUMMON_REINFORCEMENT
       Target:
-        targetType: SELF
-      sValue: my_boss.yml
+        targetType: DIRECT_TARGET
+      sValue: your_boss_file.yml
 ```
 
 </div>
@@ -1004,12 +1096,29 @@ Adds tags to the boss. Tags are just Strings, or words, that scripters can defin
 ```yml
 eliteScript:
   Example:
+    Events:
+    - EliteMobSpawnEvent
     Actions:
     - action: TAG
-      Target
+      Target:
         targetType: SELF
       tags:
-      - very_sus
+      - fireworks
+    - action: SPAWN_FIREWORKS
+      Target:
+        targetType: SELF
+      wait: 20  
+      offset: 0,3,0
+      vValue: 0,.1,0
+      flicker: true
+      withTrail: true
+      power: 1
+      fireworkEffects:
+      - [ORANGE, RED]
+      repeatEvery: 20
+      Conditions:
+        hasTags:
+        - fireworks
 ```
 
 </div>
@@ -1041,14 +1150,17 @@ Teleports the target(s) to the defined location.
 
 ```yml
 eliteScript:
-  Events:
-  - EliteMobDeathEvent
   Example:
-    Actions
+    Events:
+    - EliteMobEnterCombatEvent
+    Actions:
     - action: TELEPORT
-      Target:
-        targetType: WORLD_PLAYERS
-      location: same_as_boss,0,64,0,0,0
+      Target: 
+        targetType: NEARBY_PLAYERS
+        range: 10
+      FinalTarget:
+        targetType: LOCATION
+        location: same_as_boss,0,64,0,0,0
 ```
 
 </div>
@@ -1105,11 +1217,18 @@ Sets the action bar message for the targets.
 ```yml
 eliteScript:
   Example:
+    Events:
+    - EliteMobEnterCombatEvent
     Actions:
-      - action: ACTION_BAR_MESSAGE
-      Target:
-        targetType: DIRECT_TARGET
-      sValue: "&2Hello World!"
+    - action: TITLE_MESSAGE
+      Target: 
+        targetType: NEARBY_PLAYERS
+        range: 10
+      title: "&2Hello World!"
+      subtitle: "&2I am a subtitle!"
+      duration: 120
+      fadeIn: 20
+      fadeOut: 20
 ```
 
 </div>
@@ -1141,12 +1260,38 @@ Removes tags from the boss. Check `TAG` to see how tags work.
 ```yml
 eliteScript:
   Example:
+    Events:
+    - EliteMobSpawnEvent
+    Actions:
+    - action: TAG
+      Target:
+        targetType: SELF
+      tags:
+      - fireworks
+    - action: SPAWN_FIREWORKS
+      Target:
+        targetType: SELF
+      wait: 20  
+      offset: 0,3,0
+      vValue: 0,.1,0
+      flicker: true
+      withTrail: true
+      power: 1
+      fireworkEffects:
+      - [ORANGE, RED]
+      repeatEvery: 20
+      Conditions:
+        hasTags:
+        - fireworks  
+  Example2:
+    Events:
+    - EliteMobEnterCombatEvent
     Actions:
     - action: UNTAG
       Target:
         targetType: SELF
       tags:
-      - very_sus
+      - fireworks
 ```
 
 </div>
@@ -1177,11 +1322,16 @@ Gives the frozen visual effect to the player & does its associated damage. This 
 ```yml
 eliteScript:
   Example:
+    Events:
+    - EliteMobEnterCombatEvent
     Actions:
     - action: VISUAL_FREEZE
       Target:
-        targetType: DIRECT_TARGET
+        targetType: NEARBY_PLAYERS
+        range: 10
       duration: 20
+      repeatEvery: 20
+      times: 5
 ```
 
 </div>
