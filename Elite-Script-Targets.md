@@ -242,7 +242,7 @@ eliteScript:
 
 </details>
 
-This spawns a cylindrical zone around the boss. Note that no actions are set in this example yet, that is covered in [Part 2 - Targetting the inside of the zone](Part_2_-_Targetting_the_inside_of_the_zone)
+This spawns a cylindrical zone around the boss. Note that no actions are set in this example yet, that is covered below.
 
 </div>
 
