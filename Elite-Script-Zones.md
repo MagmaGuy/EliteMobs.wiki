@@ -54,7 +54,7 @@ If you want to make a rotating zone action but want to wait for a set amount of 
 
 Zones will stay at the final location once they are done animating.
 
-All animatable zones are set to not track on the script targets since the extra movement would make things too hard to understand for scripters and players.
+All animatable zones are set to not track on the script targets since the extra movement would make things too hard to understand for scripters and players. This means that these zones will not follow bosses or players around and will always move relative to their initial spawn points.
 
 ***
 
