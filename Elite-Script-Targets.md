@@ -297,8 +297,6 @@ Note that ZONE_BORDER is not available for every zone. More on that in the [scri
 
 Sets if the zone will move with the target, such as if the zone will move when the boss moves for `targetType: SELF`.
 
-Sets the locations for the `LOCATIONS` target type.
-
 | Values | Details |  Default |
 |-|:-:|:-:|
 | `track` |Sets if the zone will move around with the target. | `true` |
