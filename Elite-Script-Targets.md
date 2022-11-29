@@ -210,7 +210,7 @@ This spawns a lighting strike at the location x=100, y=64, z=200 of a world call
 
 ## Targeting zones
 
-Zones have multiple targets, and it is important to understand how they work in order to use Elite Scripting to its fullest potential.
+[Zones](https://github.com/MagmaGuy/EliteMobs/wiki/Elite-Script-Zones) have multiple targets, and it is important to understand how they work in order to use Elite Scripting to its fullest potential.
 
 Zones work in two parts:
 
