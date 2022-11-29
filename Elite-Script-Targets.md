@@ -2,13 +2,15 @@
 
 Targets are a central part of Elite Scripts, and are required for Actions and Zones to work.
 
-The following are all the valid targets:
+## Target Types
 
 <div align="center">
 
+Target types set what entities or locations get targeted by a script.
+
 | Target Type | Details | Special |
 |--------------|:-----------:|:-----------:|
-| `NEARBY_PLAYERS` | Players in range | Requires [`range`](#range) |
+| `NEARBY_PLAYERS` | Players in [range](#range) | Requires [`range`](#range) |
 | `WORLD_PLAYERS` | Players in world | ❌ |
 | `ALL_PLAYERS` | Players in the server | ❌ |
 | `DIRECT_TARGET` | Players in event | [Requires compatible event](https://github.com/MagmaGuy/EliteMobs/wiki/Elite-Script-Events) |
@@ -18,105 +20,472 @@ The following are all the valid targets:
 | `LOCATIONS` | Several specific locations | Requires [`locations`](#locations) |
 | `ZONE_FULL` | Targets inside of zone | Requires [`Zone`](https://github.com/MagmaGuy/EliteMobs/wiki/Elite-Script-Zones) |
 | `ZONE_BORDER` | Targets border of zone | Requires [`Zone`](https://github.com/MagmaGuy/EliteMobs/wiki/Elite-Script-Zones) |
+| `ACTION_TARGET` | Inherits the targets from an action. | **Can only be used for action [conditions](https://github.com/MagmaGuy/EliteMobs/wiki/Elite-Script-Conditions)!** |
 
-</div>
 
-**Important note: Offsets**
 
-If your action requires a location and not an entity, then you can offset the target location by a vector.
-
-Only actions that apply to entities require entities. SET_MOB_AI, POTION_EFFECT and RUN_COMMAND_AS_PLAYER would require entities, and can therefore not be offset.
-
-However, actions like STRIKE_LIGHTNING and PLACE_BLOCK don't require entity targets, meaning these can be offset.
-
-Offsetting means that you can change the position of where you want your action to run. As an example, if you want to cage a player, you will want to target the player's location, and then offset that location a bunch of times so you have all the blocks you need around the player.
-
-Offsets use the following format: `offset: x,y,z`. As an example, if you want to get the block under a player, you can do `offset: 0,-1,0`.
-
-## range
-
-Sets the range for nearby players. Format: `range: 20.0`. Default is 20.
-
-## DIRECT_TARGET
-
-Some events have a direct target. This means an entity other than the boss that caused the event to happen (usually a player). As an example, the `EliteMobDamagedByPlayerEvent` event has the player hitting the elite as the `DIRECT_TARGET`. More on that [here](https://github.com/MagmaGuy/EliteMobs/wiki/Elite-Script-Events).
-
-## location
-
-Sets a specific location. Format: `location: worldname,x,y,z,pitch,yaw`.
-
-## locations
-
-Same as `location` but for a list of locations. Format:
-
-```yml
-locations:
-- worldname,x,y,z,pitch,yaw
-- worldname,x,y,z,pitch,yaw
-```
-
-## Targeting zones
-
-Zones are the most complex the system gets, because they require two targets.
-
-The first target, which goes in the `Zone` part of the script, targets where the zone will show up. Setting it to `SELF` will make the zone appear on the boss, setting it to `NEARBY_PLAYERS` will set it to appear on the nearby players. One zone effect can have multiple shapes - this basically just means that if your zone is a `SPHERE` and you have several targets set, you will get several spheres.
-
-The second target, which goes into the `Actions`, sets where the action will happen. If you want an action to happen in a zone, you have two options: `ZONE_FULL` and `ZONE_BORDER`. The first option uses the whole area, whereas the second option only uses the edges of the shapes.
-
-Let's create look at an example:
+<details> 
+<summary><b>Example</b></summary>
+  
+<div align="left">
 
 ```yml
 eliteScript:
   Example:
     Events:
-    - EliteMobDamagedEvent
-    Cooldowns:
-      local: 1200
-      global: 1200
-    Zone:
+    - EliteMobDeathEvent
+    Actions:
+      - action: MESSAGE
+        Target:
+          targetType: ALL_PLAYERS
+        sValue: "&2Hello World!"
+```
+
+This sends a message to the target. Since the target is set to `ALL_PLAYERS`, it will send that message to all online players.
+
+</div>
+
+</details>
+
+</div>
+
+***
+
+## Shared attributes
+
+<div align="center">
+
+The following settings can be applied to all targets.
+
+| Values | Details | Special |
+|-|:-:|:-:|
+| `offset` | Sets the offset for the target location. | Can't target entities! |
+
+<details> 
+<summary><b>Example</b></summary>
+
+<div align="left">
+
+```yml
+eliteScript:
+  Example:
+    Events:
+    - EliteMobDeathEvent
+    Actions
+    - action: STRIKE_LIGHTNING
       Target:
         targetType: SELF
-      radius: 4.0
+        offset: "0,2,0"
+```
+
+</div>
+
+This strikes lightning 2 blocks above the boss. Note that STRIKE_LIGHTNING uses locations and does not affect entities, so it can have offsets. You can't set an offset to send a message, since messages are sent to players. You can, however, set an offset to a zone that can then target entities.
+
+</details>
+
+</div>
+
+***
+
+## range
+
+<div align="center">
+
+Sets the range to scan for nearby players in the `NEARBY_PLAYERS` target type.
+
+| Values | Details |  Default |
+|-|:-:|:-:|
+| `range` | Sets the range, in blocks, to scan for player targets. | `20.0` |
+
+<details> 
+<summary><b>Example</b></summary>
+  
+<div align="left">
+
+```yml
+eliteScript:
+  Example:
+    Events:
+    - EliteMobDeathEvent
+    Actions:
+      - action: MESSAGE
+        Target:
+          targetType: NEARBY_PLAYERS
+          range: 25.0
+        sValue: "&2Targeted players within 25 blocks!"
+```
+
+</div>
+
+This sends a message to players within 25 blocks of the boss when the boss when the boss dies.
+
+</details>
+
+</div>
+
+## location
+
+<div align="center">
+
+Sets the location for the `LOCATION` target type.
+
+| Values | Details |  Default |
+|-|:-:|:-:|
+| `location` | Sets the world location that will be targeted. | `none` |
+
+This uses the format `location: worldname,x,y,z,pitch,yaw` for the location.
+
+Note that `same_as_boss` is a valid placeholder for the world name, such as `same_as_boss,100,64,100,0,0` would be a valid location that would target the same world as where the boss is.
+
+<details> 
+<summary><b>Example</b></summary>
+
+<div align="left">
+
+```yml
+eliteScript:
+  Example:
+    Events:
+    - EliteMobDeathEvent
+    Actions
+    - action: STRIKE_LIGHTNING
+      Target:
+        targetType: LOCATION
+        location: "myWorld,100,64,200,0,0"
+```
+
+</div>
+
+This spawns a lighting strike at the location x=100, y=64, z=200 of a world called `myWorld`. 
+
+</details>
+
+</div>
+
+***
+
+## locations
+
+<div align="center">
+
+Sets the locations for the `LOCATIONS` target type.
+
+| Values | Details |  Default |
+|-|:-:|:-:|
+| `locations` | Sets the list of world locations that will be targeted. | `none` |
+
+This uses the format `location: worldname,x,y,z,pitch,yaw` for the location.
+
+Note that `same_as_boss` is a valid placeholder for the world name, such as `same_as_boss,100,64,100,0,0` would be a valid location that would target the same world as where the boss is.
+
+<details> 
+<summary><b>Example</b></summary>
+
+<div align="left">
+
+```yml
+eliteScript:
+  Example:
+    Events:
+    - EliteMobDeathEvent
+    Actions
+    - action: STRIKE_LIGHTNING
+      Target:
+        targetType: LOCATIONS
+        location:
+        - "myWorld,100,64,200,0,0"
+        - "same_as_boss,-100,12,130,0,0"
+```
+
+</div>
+
+This spawns a lighting strike at the location x=100, y=64, z=200 of a world called `myWorld` and another lighting strike in the same world as the boss at the location x=-100, y=12 and z=130.
+
+</details>
+
+</div>
+
+***
+
+## Targeting zones
+
+Zones have multiple targets, and it is important to understand how they work in order to use Elite Scripting to its fullest potential.
+
+Zones work in two parts:
+
+### Part 1 - Setting where the zone goes
+
+Zones need to know where they are supposed to be, and to do that you use the target system the same way you would for any other location-based effect, like a lightning strike.
+
+<div align="center">
+<details> 
+  <summary><b>Example</b></summary>
+
+<div align="left">
+
+```yml
+eliteScript:
+  VisualCylinder:
+    Events:
+    - EliteMobDamagedEvent
+    Zone:
+      radius: 10.0
       shape: CYLINDER
       height: 1
       filter: PLAYER
-      borderRadius: 3.0
+      borderRadius: 5.0
+      Target:
+        targetType: SELF
+```
+</div>
+
+</details>
+
+This spawns a cylindrical zone around the boss. Note that no actions are set in this example yet, that is covered in [Part 2 - Targetting the inside of the zone](Part_2_-_Targetting_the_inside_of_the_zone)
+
+</div>
+
+Some zones, like [STATIC_RAY](https://github.com/MagmaGuy/EliteMobs/wiki/Elite-Script-Zones#static_ray), have two or more targets. This is because rays are lines, and lines are defined by two points. This is covered more extensively in the [zones page](https://github.com/MagmaGuy/EliteMobs/wiki/Elite-Script-Zones), but they fundamentally all work the same way.
+
+
+### Part 2 - Targetting the inside of the zone
+
+Now that the zone knows where it is, we need the action to know that its target is the zone that we defined. That is what `targetType: ZONE_FULL` and `targetType:ZONE_BORDER` are for.
+
+<div align="center">
+<details> 
+  <summary><b>Example</b></summary>
+
+<div align="left">
+
+```yml
+eliteScript:
+  VisualCylinder:
+    Events:
+    - EliteMobDamagedEvent
+    Zone:
+      radius: 10.0
+      shape: CYLINDER
+      height: 1
+      filter: PLAYER
+      borderRadius: 5.0
+      Target:
+        targetType: SELF
     Actions:
     - action: SPAWN_PARTICLE
-      Target:
-        targetType: ZONE_BORDER
-      times: 48
-      repeatevery: 10
+      times: 12
+      repeatevery: 5
       particles:
-      - particle: FIREWORKS_SPARK
-        amount: 5
-        x: 0.4
-        y: 0.4
-        z: 0.4
+      - particle: SMOKE_NORMAL
+      Target:
+        targetType: ZONE_FULL
+```
+</div>
+
+Using the same zone from the first part, we now add the action. The target for this action is `ZONE_FULL`, which means that it will be spawning particles inside of the whole zone.
+
+</details>
+
+</div>
+
+Note that ZONE_BORDER is not available for every zone. More on that in the [script zones](https://github.com/MagmaGuy/EliteMobs/wiki/Elite-Script-Zones) page.
+
+### Zone track
+
+Sets if the zone will move with the target, such as if the zone will move when the boss moves for `targetType: SELF`.
+
+<div align="center">
+
+Sets the locations for the `LOCATIONS` target type.
+
+| Values | Details |  Default |
+|-|:-:|:-:|
+| `track` |Sets if the zone will move around with the target. | `true` |
+
+Note that animatable zones can't track. [More on that here.](https://github.com/MagmaGuy/EliteMobs/wiki/Elite-Script-Zones#animatable)
+
+<details> 
+  <summary><b>Example</b></summary>
+
+<div align="left">
+
+```yml
+eliteScript:
+  VisualCylinder:
+    Events:
+    - EliteMobDamagedEvent
+    Zone:
+      radius: 10.0
+      shape: CYLINDER
+      height: 1
+      filter: PLAYER
+      borderRadius: 5.0
+      Target:
+        targetType: SELF
+    Actions:
+    - action: SPAWN_PARTICLE
+      times: 12
+      repeatevery: 5
+      particles:
+      - particle: SMOKE_NORMAL
+      Target:
+        targetType: ZONE_FULL
+        track: false
+```
+</div>
+
+Using the same example from part 1 and part 2, the zone is now set to not track. This means that the zone will spawn at the boss location, but even as the boss keeps moving away, the zone will stay where it first spawned.
+
+</details>
+
+Finally, note that if a zone is set to not track, it will register its location at the moment the script is called.
+
+As an example, you want to have a warning phase and a damage phase for your script, you will need to make sure you run all actions at the start and put a wait time on all actions related to damage you want to run later individually. You should not delay a whole script that you call through `RUN_SCRIPT` for technical reasons.
+
+The following is a correct example of a power with a warning and a damage phase taken from the Frost Palace Sanctum.
+
+<details> 
+  <summary><b>Example</b></summary>
+
+<div align="left">
+
+```yml
+eliteScript:
+  VisualCylinder:
+    Events:
+    - EliteMobDamagedEvent
+    Zone:
+      radius: 10.0
+      shape: CYLINDER
+      height: 1
+      filter: PLAYER
+      borderRadius: 5.0
+      Target:
+        targetType: SELF
+    Actions:
+    - action: SPAWN_PARTICLE
+      times: 12
+      repeatevery: 5
+      particles:
+      - particle: SMOKE_NORMAL
+      Target:
+        targetType: ZONE_FULL
+        track: false
+    - action: SPAWN_PARTICLE
+      wait: 60
+      times: 13
+      repeatevery: 3
+      particles:
+      - particle: FLAME
+        amount: 0
+        x: 0
+        y: 1
+        z: 0
+        speed: 0.2
+      - particle: FLAME
+        amount: 0
+        x: 0.5
+        y: 1
+        z: 0.5
+        speed: 0.2
+      - particle: FLAME
+        amount: 0
+        x: 0
+        y: 1
+        z: 0.5
+        speed: 0.2
+      - particle: FLAME
+        amount: 0
+        x: 0.5
+        y: 1
+        z: 0
+        speed: 0.2
+      - particle: FLAME
+        amount: 0
+        x: -0.5
+        y: 1
+        z: -0.5
+        speed: 0.2
+      - particle: FLAME
+        amount: 0
+        x: -0.5
+        y: 1
+        z: 0
+        speed: 0.2
+      - particle: FLAME
+        amount: 0
+        x: 0
+        y: 1
+        z: -0.5
+        speed: 0.2
+      - particle: FLAME
+        amount: 0
+        x: -0.5
+        y: 1
+        z: 0.5
+        speed: 0.2
+      - particle: FLAME
+        amount: 0
+        x: 0.5
+        y: 1
+        z: -0.5
+        speed: 0.2
+      Target:
+        targetType: ZONE_FULL
+        track: false
+    - action: RUN_SCRIPT
+      scripts:
+      - DamageCylinder
+    - action: PLAY_ANIMATION
+      sValue: fire_zone
+      Target:
+        targetType: SELF
+    - action: SET_MOB_AI
+      duration: 100
+      bValue: false
+      Target:
+        targetType: SELF
+    Cooldowns:
+      local: 1200
+      global: 300
+  DamageCylinder:
+    Zone:
+      radius: 10.0
+      shape: CYLINDER
+      height: 10
+      filter: PLAYER
+      borderRadius: 5.0
+      Target:
+        targetType: SELF
+        offset: 0,-1,0
+    Actions:
+    - action: DAMAGE
+      wait: 60
+      repeatevery: 10
+      times: 4
+      multiplier: 4
+      Target:
+        targetType: ZONE_FULL
+        track: false
+    - action: SET_ON_FIRE
+      wait: 60
+      duration: 80
+      Target:
+        targetType: ZONE_FULL
+        track: false
 ```
 
-In this example, when a boss gets hit, a cooldown starts which lasts 1200 ticks (1 minute assuming 20TPS). The script creates a cylindrical zone with a radius of 4 blocks and a height of 1 block. Since the target of the area is `SELF`, the power will happen on the boss.
+</div>
 
-There is only one action in this example, which spawns a particle. The target of the action is `ZONE_BORDER`, which means it will spawn the FIREWORKS_SPARK particle several times at the edge of the cylinder. In this case, this will essentially draw a circle of particles around the boss.
+This script does a lot of things, but it is separated into two clear scripts: `VisualCylinder` and `DamageCylinder`.
 
-## track
+VisualCylinder runs first and has the `RUN_SCRIPT` action which immediately also runs the `DamageCylinder` at the same time the `VisualCylinder` is running.
 
-Sets if a target (usually a zone) should be updated as it runs, assuming it runs over a period of time. Format: `track: true`. Defaults to true.
+However, every single action in `DamageCylinder` is set to wait for 60 ticks, or 3 seconds.
 
-To best explain this one, let's come up with two examples.
+This means that the boss has a warning phase of 3 seconds, and then does a damage phase, and even though the zones are set not to track the warning zone and the damage zone will be at the same location.
 
-### Example 1
+</details>
 
-Let's say you want to make a power where players have to dodge a boss. To do this, you decide to create a sphere around the boss that will damage players if they approach the boss. For the duration of the effect, the particles will tell the players that they should be running away from the boss.
-
-In this case, you will want to set `track` to `true`, as you want the zone to keep following the boss.
-
-***Note: the track setting goes on every single individual Script Action!***
-
-### Example 2
-
-Let's say that you want to make a power where the boss leaves particles on the floor where players are standing, and they have to dodge before they start dealing damage. To do this, you make the target of the zone `NEARBY_PLAYERS` and set some particles to warn players that it is about to happen. After a few seconds, the zones do damage.
-
-By default, even as players try to run away, the zones will follow them. This is probably not great. To solve this, set `track` to `false`. By doing this, you guarantee that the zone will not move from where it was originally placed.
-
-**Note:** *If you have a script with two phases - a warning phase and a damage phase - keep in mind that locations get picked at the start of the wait time, otherwise this would not work. This means that if you want zones not to track, you should not be using the `RUN_SCRIPT` action to wait the set amount of time and call another script at the moment of damage, since the zone would be generated at the end of the wait time. Advanced users can use this for even more advanced mechanics!*
+</div>
