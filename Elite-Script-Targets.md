@@ -21,6 +21,7 @@ Target types set what entities or locations get targeted by a script.
 | `ZONE_FULL` | Targets inside of zone | Requires [`Zone`](https://github.com/MagmaGuy/EliteMobs/wiki/Elite-Script-Zones) |
 | `ZONE_BORDER` | Targets border of zone | Requires [`Zone`](https://github.com/MagmaGuy/EliteMobs/wiki/Elite-Script-Zones) |
 | `ACTION_TARGET` | Inherits the targets from an action. | **Can only be used for action [conditions](https://github.com/MagmaGuy/EliteMobs/wiki/Elite-Script-Conditions)!** |
+| `LANDING_LOCATION` | Targets the location a block fell on. | **Can only be used for the [`SPAWN_FALLING_BLOCK` action](https://github.com/MagmaGuy/EliteMobs/wiki/Elite-Script-Actions#spawn_falling_block)!** |
 
 
 
