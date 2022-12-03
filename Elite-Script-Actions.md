@@ -913,7 +913,7 @@ Spawns a falling block at the target. Visual only, does not place the block.
 | `material` | Sets the material of the falling block. [Check valid types here](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Material.html) and make sure they are a valid block material. | ✅ |
 | `landingScripts` | Sets the list of scripts that will run when the block falls | ✅ |
 
-`landingScripts` works the same way as `RUN_SCRIPT` but can accept the special target type `LANDING_LOCATION`.
+`landingScripts` works the same way as [`RUN_SCRIPT`](https://github.com/MagmaGuy/EliteMobs/wiki/Elite-Script-Actions#run_script) but can accept the special target type `LANDING_LOCATION`.
 
 <details> 
 <summary><b>Example</b></summary>
