@@ -1,33 +1,34 @@
 - [Actions](#actions)
   * [Shared attributes](#shared-attributes)
   * [Action types](#action-types)
-    + [ACTION_BAR_MESSAGE](#action_bar_message)
-    + [BOSS_BAR_MESSAGE](#boss_bar_message)
+    + [ACTION_BAR_MESSAGE](#action-bar-message)
+    + [BOSS_BAR_MESSAGE](#boss-bar-message)
     + [DAMAGE](#damage)
-    + [MAKE_INVULNERABLE](#make_invulnerable)
+    + [MAKE_INVULNERABLE](#make-invulnerable)
     + [MESSAGE](#message)
-    + [PLACE_BLOCK](#place_block)
-    + [PLAY_ANIMATION](#play_animation)
-    + [PLAY_SOUND](#play_sound)
-    + [POTION_EFFECT](#potion_effect)
+    + [PLACE_BLOCK](#place-block)
+    + [PLAY_ANIMATION](#play-animation)
+    + [PLAY_SOUND](#play-sound)
+    + [POTION_EFFECT](#potion-effect)
     + [PUSH](#push)
-    + [RUN_COMMAND_AS_CONSOLE](#run_command_as_console)
-    + [RUN_COMMAND_AS_PLAYER](#run_command_as_player)
-    + [RUN_SCRIPT](#run_script)
-    + [SET_MOB_AI](#set_mob_ai)
-    + [SET_MOB_AWARE](#set_mob_aware)
-    + [SET_ON_FIRE](#set_on_fire)
-    + [SET_TIME](#set_time)
-    + [SET_WEATHER](#set_weather)
-    + [SPAWN_FIREWORKS](#spawn_fireworks)
-    + [STRIKE_LIGHTNING](#strike_lightning)
-    + [SPAWN_PARTICLE](#spawn_particle)
-    + [SUMMON_REINFORCEMENT](#summon_reinforcement)
+    + [RUN_COMMAND_AS_CONSOLE](#run-command-as-console)
+    + [RUN_COMMAND_AS_PLAYER](#run-command-as-player)
+    + [RUN_SCRIPT](#run-script)
+    + [SET_MOB_AI](#set-mob-ai)
+    + [SET_MOB_AWARE](#set-mob-aware)
+    + [SET_ON_FIRE](#set-on-fire)
+    + [SET_TIME](#set-time)
+    + [SET_WEATHER](#set-weather)
+    + [SPAWN_FIREWORKS](#spawn-fireworks)
+    + [STRIKE_LIGHTNING](#strike-lightning)
+    + [SPAWN_FALLING_BLOCK](#spawn-falling-block)
+    + [SPAWN_PARTICLE](#spawn-particle)
+    + [SUMMON_REINFORCEMENT](#summon-reinforcement)
     + [TAG](#tag)
     + [TELEPORT](#teleport)
-    + [TITLE_MESSAGE](#title_message)
+    + [TITLE_MESSAGE](#title-message)
     + [UNTAG](#untag)
-    + [VISUAL_FREEZE](#visual_freeze)
+    + [VISUAL_FREEZE](#visual-freeze)
 - [Multiple actions](#multiple-actions)
 
 <small><i><a href='http://ecotrust-canada.github.io/markdown-toc/'>Table of contents generated with markdown-toc</a></i></small>
@@ -902,6 +903,52 @@ Strikes lightning at every player in the same world as the boss.
 
 <div align="center">
 
+### SPAWN_FALLING_BLOCK
+
+Spawns a falling block at the target. Visual only, does not place the block.
+
+| Values | Details | Mandatory |
+|-|:-:|:-:|
+| `Target` | [More info here](https://github.com/MagmaGuy/EliteMobs/wiki/Elite-Script-Targets) | ✅ |
+| `material` | Sets the material of the falling block. [Check valid types here](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Material.html) and make sure they are a valid block material. | ✅ |
+| `landingScripts` | Sets the list of scripts that will run when the block falls | ✅ |
+
+`landingScripts` works the same way as `RUN_SCRIPT` but can accept the special target type `LANDING_LOCATION`.
+
+<details> 
+<summary><b>Example</b></summary>
+
+<div align="left">
+
+```yml
+eliteScript:
+  Example:
+    Events:
+    - EliteMobEnterCombatEvent
+    Actions:
+    - action: SPAWN_FALLING_BLOCK
+      Target:
+        targetType: SELF
+        offset: 3,10,0
+      material: STONE
+      landingScripts:
+      - LandingScriptExample
+  LandingScriptExample:
+    Actions:
+    - action: PLACE_BLOCK
+      Target:
+        targetType: LANDING_LOCATION
+      material: STONE
+```
+
+</div>
+
+On script enter, this script will spawn a falling stone block 10 blocks above and 3 blocks next to the boss location. Once the block falls, it will run the LandingScriptExample script, which will place a stone block at the location the block landed on.
+
+</details>
+
+***
+
 ### SPAWN_PARTICLE
 
 Spawns particles at the target.
@@ -959,7 +1006,7 @@ eliteScript:
       height: 30
       Target:
         targetType: DIRECT_TARGET
-      track: true  
+      track: true
     Actions:
     - action: SPAWN_PARTICLE
       Target:
