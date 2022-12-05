@@ -29,7 +29,6 @@ Creation & Customization Guides:
 Mechanics:
 * [Guild tier loot limiter](https://github.com/MagmaGuy/EliteMobs/wiki/%5BMechanic%5D-Guild-tier-loot-limiter)
 * [Spawning, Tiers, Loot](https://github.com/MagmaGuy/EliteMobs/wiki/%5BMechanic%5D-Spawning,-Tiers,-Loot)
-* [All Elite Powers](https://github.com/MagmaGuy/EliteMobs/wiki/%5BMechanic%5D-All-Elite-Powers)
 * [Announcement Priority System](https://github.com/MagmaGuy/EliteMobs/wiki/Announcement-Priority-System)
 * [Advanced Aggro System](https://github.com/MagmaGuy/EliteMobs/wiki/The-Advanced-Aggro-System)
 
