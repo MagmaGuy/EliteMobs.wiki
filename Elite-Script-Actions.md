@@ -327,7 +327,7 @@ eliteScript:
     Actions:
     - action: PLAY_ANIMATION
       Target:
-        target: SELF
+        targetType: SELF
       sValue: "fortnite_dance"
 ```
 
