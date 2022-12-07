@@ -370,7 +370,7 @@ eliteScript:
 
 </div>
 
-Sets the boss to not have AI for 2 seconds.
+Plays the resonate sound from Minecraft bells at the boss location
 </details>
 
 </div>
