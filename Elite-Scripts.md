@@ -77,3 +77,36 @@ Click on the link above to learn how to use cooldowns!
 ## Adding multiple EliteScripts
 
 You can have multiple actions on an event, but what if you want multiple scripts on the same boss? This is as simple as creating a new script entry! Example coming soon.
+
+## Making powers
+
+Powers are almost entirely composed by the Elite Script. There are only two fields that are optional. Example:
+
+```yml
+isEnabled: true
+powerType: UNIQUE
+eliteScript:
+  Example:
+    Events:
+    - EliteMobDamagedByPlayerEvent
+    Actions:
+    - action: PUSH
+      Target:
+        targetType: SELF
+      vValue: 0,.3,0
+    Cooldowns:
+      local: 60
+      global: 20
+```
+
+### isEnabled
+
+Same with everywhere else in the plugin, sets if the power is enabled.
+
+### powerType
+
+Power type sets how the power gets assigned. The values are:
+
+- `UNIQUE`: The power will only be applied to custom bosses that have the power set in the powers section
+- `DEFENSIVE` / `MISCELLANEOUS` / `OFFENSIVE`: Any elite will be able to get these powers, and they will count to a specific subset of powers
+- `MAJOR_ZOMBIE`, `MAJOR_SKELETON`, `MAJOR_BLAZE`, `MAJOR_ENDERMAN`, `MAJOR_GHAST`: Only elites of the adequate entity type will be able to spawn naturally with these powers, and they will count towards major powers
