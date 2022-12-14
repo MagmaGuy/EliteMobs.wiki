@@ -842,7 +842,7 @@ eliteScript:
     - action: SPAWN_FIREWORKS
       Target:
         targetType: SELF
-      offset: 0,3,0
+        offset: 0,3,0
       vValue: 0,.1,0
       flicker: true
       withTrail: true
