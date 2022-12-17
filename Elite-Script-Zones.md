@@ -4,9 +4,9 @@
     + [DOME](#dome)
     + [CYLINDER](#cylinder)
     + [CUBOID](#cuboid)
-    + [STATIC_RAY](#static-ray)
-    + [ROTATING_RAY](#rotating-ray)
-    + [TRANSLATING_RAY](#translating-ray)
+    + [STATIC_RAY](#static_ray)
+    + [ROTATING_RAY](#rotating_ray)
+    + [TRANSLATING_RAY](#translating_ray)
   * [filter](#filter)
 
 <small><i><a href='http://ecotrust-canada.github.io/markdown-toc/'>Table of contents generated with markdown-toc</a></i></small>
