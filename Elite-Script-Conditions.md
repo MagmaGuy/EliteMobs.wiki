@@ -204,7 +204,7 @@ Same as `hasTags`, but checks if the boss does not have these values.
 
 | Key | Details | Values |
 |-|:-:|:-:|
-| `hasTags` | Sets to check if the entity does not have a list of tags.  | List of strings |
+| `doesNotHaveTags` | Sets to check if the entity does not have a list of tags.  | List of strings |
 
 
 <details> 
