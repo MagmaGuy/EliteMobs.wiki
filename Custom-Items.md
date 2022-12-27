@@ -128,7 +128,7 @@ Sets the item level.
 
 | Key | Values | Default |
 |-|:-:|-|
-| `material` | [Integer](#integer) | `0` |
+| `level` | [Integer](#integer) | `0` |
 
 Note that this setting isn't relevant if you set the item [`scalability`](#scalability) to be `scalable`. If you set it to be `limited, this will be the highest possible level of the item.
 
@@ -141,7 +141,7 @@ Also, materials have a minimum level. Iron materials are level 6, diamond materi
 <div align="left">
 
 ```yml
-level: DIAMOND_SWORD
+level: 100
 ```
 
 </div>
