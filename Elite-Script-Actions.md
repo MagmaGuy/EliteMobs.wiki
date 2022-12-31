@@ -5,6 +5,7 @@
     + [BOSS_BAR_MESSAGE](#boss_bar_message)
     + [DAMAGE](#damage)
     + [MAKE_INVULNERABLE](#make_invulnerable)
+    + [MODIFY_DAMAGE](#modify_damage)
     + [MESSAGE](#message)
     + [PLACE_BLOCK](#place_block)
     + [PLAY_ANIMATION](#play_animation)
@@ -214,6 +215,49 @@ eliteScript:
 </div>
 
 Makes a boss invulnerable for 60 ticks (3 seconds).
+</details>
+
+</div>
+
+***
+
+<div align="center">
+
+### MODIFY_DAMAGE
+
+Modifies the damage dealt to a boss or dealt to players by that boss. This is a special action with a few special requirements.
+
+| Values | Details | Mandatory |
+|-|:-:|:-:|
+| `multiplier` | Damage multiplier. | ✅ |
+
+This action is special and must be in a script that has an event listener for a damage event. The following are valid damage events: `EliteMobDamagedByEliteMobEvent`, `EliteMobDamagedByPlayerEvent`, `EliteMobDamagedEvent` for events that reduce damage dealt to the boss and `PlayerDamagedByEliteMobEvent` for events that reduce damage dealt to players.
+
+It is highly recommended that you learn how the `hasTag` condition works in order to best use this action. When used correctly, it is possible to make the boss temporarily resist or be weaker to damage, and this can be associated to player buffs, boss location or many other factors.
+
+<details>
+<summary><b>Example</b></summary>
+
+<div align="left">
+
+```yml
+eliteScript:
+  Example:
+    Events:
+    - EliteMobDamagedByPlayerEvent
+    Actions:
+    - action: MODIFY_DAMAGE
+      multiplier: 2.0
+      Conditions:
+        - hasTags:
+          - "CoolPlayer"
+        Target:
+          targetType: DIRECT_TARGET
+```
+
+</div>
+
+Increases the damage dealt to the boss by the players by 2x, but only if hte player has a tag called "CoolPlayer"
 </details>
 
 </div>
