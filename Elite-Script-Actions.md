@@ -257,7 +257,7 @@ eliteScript:
 
 </div>
 
-Increases the damage dealt to the boss by the players by 2x, but only if hte player has a tag called "CoolPlayer"
+Increases the damage dealt to the boss by the players by 2x, but only if the player has a tag called "CoolPlayer"
 </details>
 
 </div>
