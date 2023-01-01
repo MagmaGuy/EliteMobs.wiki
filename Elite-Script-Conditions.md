@@ -218,3 +218,33 @@ eliteScript:
 Will only run if the boss does not have the tags "isStinky" and "isSus".
 
 </details>
+
+## Other conditions
+
+### randomChance
+
+Gives the condition a random chance to be valid.
+
+| Key | Details | Values |
+|-|:-:|:-:|
+| `randomChance` | Chance that the condition will be valid.  | Number between 0.0 and 1.0 |
+
+Note that this condition is special as it does not require a target.
+
+<details> 
+<summary><b>Example</b></summary>
+
+<div align="left">
+
+```yml
+eliteScript:
+  Example:
+    Conditions:
+      randomChance: 0.5
+```
+
+</div>
+
+Has a 50% chance of running the script.
+
+</details>
