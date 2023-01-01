@@ -51,6 +51,7 @@ Actions always start with the type of action you are going to do. Different acti
 | `repeatEvery` | Sets the actions to repeat every set amount of ticks | ❌ |
 | `times` | Sets the amount of times an action will happen for | Requires `repeatEvery` |
 | `scripts` | Sets the scripts that will run at the end of the action | ❌ |
+| `onlyRunOneScript` | Picks one of the `scripts` at random and only runs that one. | ❌ |
 
 </div>
 
