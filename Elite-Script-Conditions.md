@@ -40,19 +40,9 @@ In this example, the `Example` script will only run if the elite is still alive,
 
 </details>
 
-## Special target type
+## Target
 
-Conditions can be set for an entire script of for individual actions. 
-
-Additionally, conditions use the same [script target](https://github.com/MagmaGuy/EliteMobs/wiki/Elite-Script-Targets) system as script actions and script zones.
-
-When checking the conditions of locations or entities for script actions, you will probably either want to target the status of the boss through `targeType: SELF` or the status of the location or entity that the actions is about to affect through the special `targetType: ACTION_TARGET`. Note again that this will only work for actions and not scripts.
-
-If the conditions are checked for a block or entity obtained through `targetType: ACTION_TARGET` and the target does not match the conditions, that specific target will be skipped for the action. If there are no other targets, the action will not happen. If some of the targets are valid, the action will happen for them.
-
-However, if the `targetType` is anything other than `ACTION_TARGET` and the conditions are not met, the action will not run for any of the targets, even if other targets are still valid.
-
-</div>
+Conditions use the [Targets](https://github.com/MagmaGuy/EliteMobs/wiki/Elite-Script-Targets) system to target which entity or location is subjected to the conditions. This means that you can associate conditions to the boss or to players or to anything else you can target.
 
 ***
 
