@@ -28,7 +28,7 @@ The follow settings can/should be used for both action and timed events.
 | `eventStartCommands` | Sets the commands that run at the start of the event | List of strings | none |
 | `eventEndCommands` | Sets the commands that run at the end of the event | List of strings | none |
 
-Note that `BREAK_BLOCK`, `FISH` and `TILL_SOIL` are [Action Events](#Action_Events) and `TIMED` is [Timed Events](#Timed_Events)
+Note that `BREAK_BLOCK`, `FISH` and `TILL_SOIL` are [Action Events](#action_events) and `TIMED` is [Timed Events](#timed_events)
 
 <details> 
 
