@@ -17,7 +17,7 @@ The follow settings can/should be used for both action and timed events.
 | `isEnabled` | Sets if the event is enabled | `true` / `false` | `true` |
 | `eventType` | Sets the type of event this is | `BREAK_BLOCK` / `FISH` / `TILL_SOIL` / `TIMED` | none |
 | `bossFilenames` | Sets the list of bosses which will be spawned. **Mandatory!** | [STRING LIST](https://github.com/MagmaGuy/EliteMobs/wiki/%5BGuide%5D-Config-files#getting-started) | none |
-| `announcementPriority` | Sets the announcement priority | [STRING](https://github.com/MagmaGuy/EliteMobs/wiki/%5BGuide%5D-Config-files#getting-started) | none |
+| `announcementPriority` | Sets the announcement priority | [INTEGER](https://github.com/MagmaGuy/EliteMobs/wiki/%5BGuide%5D-Config-files#getting-started) | none |
 | `startMessage` | Sets the message sent at the start of the event | [STRING](https://github.com/MagmaGuy/EliteMobs/wiki/%5BGuide%5D-Config-files#getting-started) | none |
 | `endMessage` | Sets the message sent at the end of the event | [STRING](https://github.com/MagmaGuy/EliteMobs/wiki/%5BGuide%5D-Config-files#getting-started) | none |
 | `eventStartCommands` | Sets the commands that run at the start of the event | [STRING LIST](https://github.com/MagmaGuy/EliteMobs/wiki/%5BGuide%5D-Config-files#getting-started) | none |
