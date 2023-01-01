@@ -1363,7 +1363,7 @@ This allows bosses to have an "intro" or "transition" song and then a main track
 
 ***
 
-### cullreinforcements
+### cullReinforcements
 
 Sets if the reinforcements of the boss will be removed when the boss dies.
 
