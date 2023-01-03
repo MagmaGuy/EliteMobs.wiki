@@ -27,7 +27,7 @@ isSurfaceSpawn: true
 | `lowestYLevel` | Sets the lowest y level (map height) used | [INTEGER](https://github.com/MagmaGuy/EliteMobs/wiki/%5BGuide%5D-Config-files#getting-started) | `0` |
 | `highestYLevel` | Sets the highest y level (map height) used | [INTEGER](https://github.com/MagmaGuy/EliteMobs/wiki/%5BGuide%5D-Config-files#getting-started) | `320` |
 | `validWorlds` | Sets the list of the worlds where the custom spawn can happen | [STRING LIST](https://github.com/MagmaGuy/EliteMobs/wiki/%5BGuide%5D-Config-files#getting-started) | none |
-| `validWorldEnvironment` | Sets the list of valid world environments where the custom spawn can happen | [ENVIRONMENT](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/WorldType.html) LIST | none |
+| `validWorldEnvironments` | Sets the list of valid world environments where the custom spawn can happen | [ENVIRONMENT](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/WorldType.html) LIST | none |
 | `validBiomes` | Sets the list of valid biomes where the custom spawn can happen | [BIOME](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/block/Biome.html) LIST | none |
 | `earliestTime` | Sets the earliest in-game time at which the custom spawn can happen | [INTEGER](https://github.com/MagmaGuy/EliteMobs/wiki/%5BGuide%5D-Config-files#getting-started) | `0`|
 | `latestTime` | Sets teh latest in-game time at which the custom spawn can happen | [INTEGER](https://github.com/MagmaGuy/EliteMobs/wiki/%5BGuide%5D-Config-files#getting-started) | `24000` |
