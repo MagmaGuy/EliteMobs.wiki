@@ -88,7 +88,7 @@ The following values only apply to instanced dungeons. Note that all instanced d
 | `permission` | Sets the permission required in order to enter the dungeon instance | STRING | none | ❌ |
 | `minPlayerCount` | Sets the minimum player count required to start a dungeon | INTEGER | `1` | ❌ |
 | `maxPlayerCount` | Sets the maximum player count required to start a dungeon | INTEGER | `5` | ❌ |
-| `dungeonObjectives` | Sets list of dungeon objectives required for the dungeon to be considered completed | INTEGER | `1` | ❌ |
+| `dungeonObjectives` | Sets list of dungeon objectives required for the dungeon to be considered completed | INTEGER | `1` | ✅ |
 | `difficulties` | Sets list of difficulties in the instanced dungeon| Special format, check below!| none | ✅ |
 
 **Note 1:** There are currently two dungeon objective types:
