@@ -1,0 +1,181 @@
+# What are dungeons?
+
+You can find info about dungeons, including info about premade dungeons [here](https://github.com/MagmaGuy/EliteMobs/wiki/Dungeons).
+
+***
+
+# Creating Dungeons / Dungeon packages
+
+Dungeons and arenas are created through the dungeon packager system described below.
+
+The Dungeon / Arena configuration file goes into the `dungeonpackages` folder of EliteMobs, but there are ways to import entire dungeons / arenas through the imports and installation system which you can find [here](#).
+
+<details>
+
+<summary>Why use dungeon packages?</summary>
+
+- ***Instanced dungeons!*** Instanced dungeons can only be created through the dungeon package system.
+- ***Safe backups of Minidungeons!*** If you make a Dungeon Package, you'll be able to deploy and redeploy it in any server you want at any time and for any reason.
+- ***Easy to turn off and on!*** You can always do `/em setup` and temporarily or permanently turn Dungeon Packages off and on.
+- ***Easy to share!*** If you wish to share your creations, Dungeon Packages can just be zipped up and sent to other people. There is a Discord room dedicated to community creations if you are interested!
+- ***Teleports!*** Dungeon packages automatically create teleport locations which can be accessed in the Teleports page of the `/em` menu, which might be very useful in a lot of setups.
+
+</details>
+
+## Required plugins
+
+In order to use the Dungeon Packager, you will need the following plugins:
+
+1) [WorldGuard](https://dev.bukkit.org/projects/worldguard) - protects the Minidungeon
+2) (For schematics) [WorldEdit](https://dev.bukkit.org/projects/worldedit) ***or*** FastAsyncWorldEdit (FAWE) - Copies the build from a schematic file
+
+## Creating a dungeon package, step-by-step
+
+There are two kinds of dungeon packages: world-based and schematic-based.
+
+World-based packages are for content that has its own world.
+
+The schematic-based packages is for content that is associated to a schematic build, which can be pasted anywhere.
+
+It is generally recommended to use world-based dungeons as they are easier to create and manage.
+
+***
+
+### Global values
+
+The following values apply to all dungeon packages
+
+
+| Key | Description | Values | Default | Mandatory |
+|-|:---:|:-:|:-:|:-:|
+| `isEnabled` | Sets if the dungeon package is enabled | `true` / `false` | `false` | ✅ |
+| `name` | Sets the name of the content | STRING | none | ✅ |
+| `dungeonLocationType` | Sets the type of location the dungeon uses | `WORLD` / `SCHEMATIC` / `INSTANCED` | none | ✅ |
+| `contentType` | Sets the type of dungeon | `OPEN_DUNGEON` / `INSTANCED_DUNGEON` / `HUB` / `SCHEMATIC_DUNGEON` | none | ✅ |
+| `customInfo` | Sets the additional info that will appear in the `/em setup` screen. Only for information purposes. | STRING | none | ✅ |
+| `downloadLink` | Sets the download link when the content is not downloaded. Only for information purposes.  | STRING | none | ❌ |
+| `dungeonSizeCategory` | Sets the size category of the dungeon package. Only for information purposes. | `LAIR` / `SANCTUM` / `MINIDUNGEON` / `DUNGEON` / `RAID` /  `ADVENTURE` / `ARENA` / `OTHER` | none | ✅ |
+| `protect` | Sets if the dungeon package should be protected by WorldGuard | `true` / `false` | `true `| ❌ |
+| `anchorPoint` | Sets the spawn location of the build | LOCATION | none | ✅ |
+| `dungeonVersion` | Sets the version of the dungeon package | INTEGER | none | ✅ |
+| `playerInfo` | Sets the info which appears in the teleport menu | STRING | none | ✅ |
+| `regionEnterMessage` | Sets the message that appears when a player enters the dungeon zone | STRING | none | ❌ |
+| `regionLeaveMessage` | Sets the message that appears when a player leaves the dungeon zone | STRING | none | ❌ |
+| `hasCustomModels` | Sets whether the dungeon package has custom models (for ModelEngine) | `true` / `false` | false | ❌ |
+| `teleportLocation` | Sets the teleport location of the dungeon package | STRING | none | ✅ |
+| `dungeonConfigFolderName` | Sets the name of the folders used for files associated to this dungeon | STRING | none | ❌ |
+
+***
+
+### World-based dungeon packages
+
+The following values only apply to world-based dungeon packages.
+
+| Key | Description | Values | Default | Mandatory |
+|-|:-:|:-:|:-:|:-:|
+| `worldName` | Sets the name of the world packaged | STRING | none | ✅ |
+| `womholeWorldName` | Sets the name of the wormhole world. This is used as a side world for the main world, for things such as teleport hubs or special boss rooms. | STRING | none | ❌ |
+| `environment` | Sets the world's environment | [ENVIRONMENT](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/World.Environment.html) | none | ✅ |
+
+
+#### Instanced dungeons
+
+The following values only apply to instanced dungeons.
+
+| Key | Description | Values | Default | Mandatory |
+|-|:-:|:-:|:-:|:-:|
+| `startLocation` | Sets the start location of the instanced dungeon | STRING | none | ✅ |
+| `permission` | Sets the permission required in order to enter the dungeon instance | STRING | none | ❌ |
+| `minPlayerCount` | Sets the minimum player count required to start a dungeon | INTEGER | `1` | ❌ |
+| `maxPlayerCount` | Sets the maximum player count required to start a dungeon | INTEGER | `5` | ❌ |
+| `dungeonObjectives` | Sets list of dungeon objectives required for the dungeon to be considered completed | INTEGER | `1` | ❌ |
+| `difficulties` | Sets list of difficulties in the instanced dungeon| STRING LIST | none | ✅ |
+
+**Note:** There are currently two dungeon objective types:
+
+* Kill target: `filename=boss.yml:amount=X` example `filename=myboss.yml:amount=1`
+* Kill percentage of dungeon: `clearpercentage=X.Y` example `clearpercentage=0.8` is 80%
+
+***
+
+### Schematic-based Minidungeons
+
+| Key | Description | Values | Default | Mandatory |
+|-|:-:|:-:|:-:|:-:|
+| `relativeBossLocations` | Sets the boss locations of the content relative to the anchor point | STRING LIST | none | ✅ |
+| `relativeTreasureChestLocations` | Sets the treasure chest locations of the content relative to the anchor point | STRING LIST | none | ❌ |
+| `schematicName` | Sets the name of the schematic file with the build | STRING LIST | none | ✅ |
+| `defaultSchematicRotation` | Sets the default rotation of the schematic. This should be the direction you face when looking towards the build from the anchor point. | `NORTH` / `SOUTH` / `EAST` / `WEST` | `SOUTH` | ✅ |
+| `calculatedRotation` | Sets the rotation of the dungeon as installed. **Do not set this manually!** This setting is generated by the plugin. | INTEGER | none | ❌ |
+| `corner1` | Sets one of the corners of the build, using relative locations from the anchor point | VECTOR | none | ✅ |
+| `corner1` | Sets the corner of the build diametrically opposd to the first corner, using relative locations from the anchor point | VECTOR | none | ✅ |
+| `teleportLocationOffset` | Sets an offset for the teleport location of the schematic to avoid issues with wormhole overlap. | VECTOR | none | ❌ |
+
+***
+
+### Distributing world-based dungeon packages
+
+Finally, you will probably want to package your dungeon either for storage or for distribution.
+
+EliteMobs has an import system which allows admins to quickly import, install and uninstall content.
+
+**It is possible to automatically package your content through the `/em package <dungeonName> <version>` command.**
+
+In order for this command to work, you will have to make sure that all the content you've made uses the same folder name, and that the folder name is the name of the dungeon. As an example,
+
+`/em package my_cool_dungeon 1` will package all the configuration files in folders called `my_cool_dungeon` in the custom bosses, custom items, custom events, arenas, npcs... folders into one zipped file in the `exports` folder called `my_cool_dungeon.zip`.
+
+Once you run the command, you only need to provide a valid dungeon packager configuration file to the plugin. The settings for this file type are listed above in the page.
+
+Once everything is packaged correctly in your zipped file, the format should look something like this example. For the puposes of this example, it is assumed that your dungeon is called "my_cool_dungeon".
+
+- my_cool_dungeon.zip
+  * dungeonpackages
+    * my_cool_dungeon.yml <- This is where your dungeon package configuration file goes
+  * worldcontainer
+    * [Your world folders go here]
+  * wormholes
+    * my_cool_dungeon
+	  * [Your wormholes go here]
+  * npcs
+    * my_cool_dungeon
+	  * [Your NPCs go here]
+  * customtreasurechests
+    * my_cool_dungeon
+      * [Your treasure chests go here]
+  * customquests
+    * my_cool_dungeon
+	  * [Your quests go here]
+  * customitems
+    * my_cool_dungeon
+	  * [Your custom items go here]
+  * custombosses
+    * my_cool_dungeon
+	  * [Your custom bosses go here]
+  * customarenas
+    * my_cool_dungeon
+	  * [Your custom arenas go here]
+  * powers
+    * my_cool_dungeon
+	  * [Your custom powers go here]
+  * world_blueprints
+    * my_cool_dungeon
+	  * [Your world folder goes here]
+  * customevents
+    * my_cool_dungeon
+	  * [Your custom events go here]
+  * customspawns
+    * my_cool_dungeon
+	  * [Your custom spawns go here]
+  * schematics
+    * [Your schematic goes here]
+  * ModelEngine
+    * [Your ModelEngine bbmodel format models go here, accepts folders]
+
+This allows most users to drag and drop files directly on to their server and have it working immediately, though some users may have to adjust the world folder location based on where they customized it to be on their server.
+
+***Important: when packaging for distribution, make sure you UNINSTALL THE MINIDUNGEON FIRST! You don't want to distribute installed minidungeons, you want admins to set them up on their servers!***
+
+# Sharing Dungeon Packages you've created with the community
+
+Discord contains a [#community_dungeons](https://discord.gg/7Pnd7EjdZq "#community_dungeons") section where people can share their Minidungeon creations. Feel free to contribute!
