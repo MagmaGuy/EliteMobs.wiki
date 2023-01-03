@@ -57,7 +57,7 @@ The following values apply to all dungeons
 | `downloadLink` | Sets the download link when the content is not downloaded. Only for information purposes.  | STRING | none | ❌ |
 | `dungeonSizeCategory` | Sets the size category of the dungeon package. Only for information purposes. | `LAIR` / `SANCTUM` / `MINIDUNGEON` / `DUNGEON` / `RAID` /  `ADVENTURE` / `ARENA` / `OTHER` | none | ✅ |
 | `protect` | Sets if the dungeon package should be protected by WorldGuard | `true` / `false` | `true `| ❌ |
-| `anchorPoint` | Sets the spawn location of the build | LOCATION | none | ✅ |
+| `anchorPoint` | Sets the spawn location of the build. **This is set when you install, do not set manually!** | LOCATION | none | ❌ |
 | `dungeonVersion` | Sets the version of the dungeon package | INTEGER | none | ✅ |
 | `playerInfo` | Sets the info which appears in the teleport menu | STRING | none | ✅ |
 | `regionEnterMessage` | Sets the message that appears when a player enters the dungeon zone | STRING | none | ❌ |
@@ -98,6 +98,8 @@ The following values only apply to instanced dungeons. Note that all instanced d
 * Kill percentage of dungeon: `clearpercentage=X.Y` example `clearpercentage=0.8` is 80%
 
 ***
+
+Setting instanced dungeon difficulties will automatically create different difficulty options when entering the dungeon, and the difficulty names set here will be the ones used in the custom bosses folder, where you are able to set which powers bosses have based on the difficulty.
 
 ### Schematic-based Minidungeons
 
