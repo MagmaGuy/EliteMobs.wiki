@@ -4,11 +4,9 @@ You can find info about dungeons, including info about premade dungeons [here](h
 
 ***
 
-# Creating Dungeons / Dungeon packages
+# What is the dungeon packager?
 
-Dungeons and arenas are created through the dungeon packager system described below.
-
-The Dungeon / Arena configuration file goes into the `dungeonpackages` folder of EliteMobs, but there are ways to import entire dungeons / arenas through the imports and installation system which you can find [here](#).
+The dungeon packager allows admins to not only create and package dungeons but also package any kind of EliteMobs content. This includes things such as event packs, model packs, arenas, npc packs, item packs and so on.
 
 <details>
 
@@ -22,6 +20,10 @@ The Dungeon / Arena configuration file goes into the `dungeonpackages` folder of
 
 </details>
 
+# Creating Dungeons
+
+The following settings are used to create a configuration file which should go into the `dungeonpackages` folder. These settings are used to create dungeons specifically, and are not required if you just want to use the dungeon packager to distribute non-dungeon content such as a pack of items or events.
+
 ## Required plugins
 
 In order to use the Dungeon Packager, you will need the following plugins:
@@ -29,13 +31,13 @@ In order to use the Dungeon Packager, you will need the following plugins:
 1) [WorldGuard](https://dev.bukkit.org/projects/worldguard) - protects the Minidungeon
 2) (For schematics) [WorldEdit](https://dev.bukkit.org/projects/worldedit) ***or*** FastAsyncWorldEdit (FAWE) - Copies the build from a schematic file
 
-## Creating a dungeon package, step-by-step
+## Creating a dungeon, step-by-step
 
-There are two kinds of dungeon packages: world-based and schematic-based.
+There are two major kinds of dungeons: world-based and schematic-based.
 
-World-based packages are for content that has its own world.
+World-based dungeons are for content that has its own world.
 
-The schematic-based packages is for content that is associated to a schematic build, which can be pasted anywhere.
+The schematic-based dungeons are for content that is associated to a schematic build, which can be pasted anywhere.
 
 It is generally recommended to use world-based dungeons as they are easier to create and manage.
 
@@ -43,8 +45,7 @@ It is generally recommended to use world-based dungeons as they are easier to cr
 
 ### Global values
 
-The following values apply to all dungeon packages
-
+The following values apply to all dungeons
 
 | Key | Description | Values | Default | Mandatory |
 |-|:---:|:-:|:-:|:-:|
@@ -69,7 +70,7 @@ The following values apply to all dungeon packages
 
 ### World-based dungeon packages
 
-The following values only apply to world-based dungeon packages.
+The following values only apply to world-based dungeons.
 
 | Key | Description | Values | Default | Mandatory |
 |-|:-:|:-:|:-:|:-:|
@@ -80,7 +81,7 @@ The following values only apply to world-based dungeon packages.
 
 #### Instanced dungeons
 
-The following values only apply to instanced dungeons.
+The following values only apply to instanced dungeons. Note that all instanced dungeons are world dungeons, so they also use the values from world dungeons.
 
 | Key | Description | Values | Default | Mandatory |
 |-|:-:|:-:|:-:|:-:|
@@ -100,6 +101,8 @@ The following values only apply to instanced dungeons.
 
 ### Schematic-based Minidungeons
 
+The following values only apply to schematic-based dungeons
+
 | Key | Description | Values | Default | Mandatory |
 |-|:-:|:-:|:-:|:-:|
 | `relativeBossLocations` | Sets the boss locations of the content relative to the anchor point | STRING LIST | none | ✅ |
@@ -113,13 +116,23 @@ The following values only apply to instanced dungeons.
 
 ***
 
-### Distributing world-based dungeon packages
+# Packaging EliteMobs content for distribution
 
 Finally, you will probably want to package your dungeon either for storage or for distribution.
 
-EliteMobs has an import system which allows admins to quickly import, install and uninstall content.
+EliteMobs has an import system which allows admins to quickly import, install and uninstall content. [You can see how it works here.](https://github.com/MagmaGuy/EliteMobs/wiki/%5BGuide%5D-Quick-Setup)
 
-**It is possible to automatically package your content through the `/em package <dungeonName> <version>` command.**
+## Running the package command
+
+EliteMobs has the **`/em package <dungeonName> <version>`** command. This command goes through all the configuration folders of EliteMobs and automatically packages all content in folders that match the `dungeonName` into a zipped file and a normal folder in the `exports` folder of EliteMobs.
+
+For this reason, it is highly recommended you keep the content you want to package in folders with the same name as the name of your package. Otherwise, you will have to manually gather and package the files into the file structure for distribution.
+
+## Adding the dungeon package file
+
+If you are create a dungeon, you will need to manually add the dungeon package file into the freshly generated folder in the exports folder. Your dungeon package configuration file should follow the format described above and be placed in a folder called `dungeonpackages`. [Check file structure for more on that.](#file-structure)
+
+## File structure
 
 In order for this command to work, you will have to make sure that all the content you've made uses the same folder name, and that the folder name is the name of the dungeon. As an example,
 
