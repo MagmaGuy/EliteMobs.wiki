@@ -24,15 +24,15 @@ isSurfaceSpawn: true
 | Key | Description | Values | Default |
 |-|:-:|:-:|-|
 | `isEnabled` | Sets if the event is enabled | `true` / `false` | `true` |
-| `lowestYLevel` | Sets the lowest y level (map height) used | INTEGER | none |
-| `highestYLevel` | Sets the highest y level (map height) used | INTEGER | none |
+| `lowestYLevel` | Sets the lowest y level (map height) used | INTEGER | `0` |
+| `highestYLevel` | Sets the highest y level (map height) used | INTEGER | `320` |
 | `validWorlds` | Sets the list of the worlds where the custom spawn can happen | STRING LIST | none |
 | `validWorldEnvironment` | Sets the list of valid world environments where the custom spawn can happen | [ENVIRONMENT](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/WorldType.html) LIST | none |
 | `validBiomes` | Sets the list of valid biomes where the custom spawn can happen | [BIOME](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/block/Biome.html) LIST | none |
-| `earliestTime` | Sets the earliest in-game time at which the custom spawn can happen | INTEGER | none |
-| `latestTime` | Sets teh latest in-game time at which the custom spawn can happen | INTEGER | none |
+| `earliestTime` | Sets the earliest in-game time at which the custom spawn can happen | INTEGER | `0`|
+| `latestTime` | Sets teh latest in-game time at which the custom spawn can happen | INTEGER | `24000` |
 | `moonPhase` | Sets the phase of the moon at which the custom spawn happens | `FULL_MOON` / `WANING_GIBBOUS` / `WANING_CRESCENT` / `NEW_MOON` / `WAXING_CRESCENT` / `FIRST_QUARTER` / `WAXING_GIBBOUS` | none |
 | `bypassWorldguard` | Sets if the custom spawn will bypass protection systems such as WorldGuard | `true` / `false` | false |
 | `canSpawnInLight` | Sets if the custom spawn can happen in lit blocks | `true` / `false` | `false` |
-| `isSurfaceSpawn` | Sets if the custom spawn can only happen at the surface of a world | `true` / `false` | none |
-| `isUndergroundSpawn` | Sets if the custom spawn can only happen underground | `true` / `false` | none |
+| `isSurfaceSpawn` | Sets if the custom spawn can only happen at the surface of a world | `true` / `false` | `false` |
+| `isUndergroundSpawn` | Sets if the custom spawn can only happen underground | `true` / `false` | `false` |
