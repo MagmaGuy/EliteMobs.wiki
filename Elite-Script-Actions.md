@@ -740,7 +740,7 @@ Sets the boss to not have awareness for 2 seconds.
 
 ### SET_ON_FIRE
 
-Sets a player on fire for the duration.
+Sets an entity on fire for the duration.
 
 | Values | Details | Mandatory |
 |-|:-:|:-:|
