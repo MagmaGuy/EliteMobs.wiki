@@ -130,17 +130,16 @@ For this reason, it is highly recommended you keep the content you want to packa
 
 ## Adding the dungeon package file
 
-If you are create a dungeon, you will need to manually add the dungeon package file into the freshly generated folder in the exports folder. Your dungeon package configuration file should follow the format described above and be placed in a folder called `dungeonpackages`. [Check file structure for more on that.](#file-structure)
+If you are create a dungeon, you will need to manually add the dungeon package file into the freshly generated folder in the exports folder. Your dungeon package configuration file should follow the format described above and be placed in a folder called `dungeonpackages`. [Check file structure for more on that.](#file-structure).
+
+**Make sure you zip your dungeon once done!**
 
 ## File structure
 
-In order for this command to work, you will have to make sure that all the content you've made uses the same folder name, and that the folder name is the name of the dungeon. As an example,
+If you did everything correctly, the file structure should be similar to this example, where we called the dungeon `my_cool_dungeon`:
 
-`/em package my_cool_dungeon 1` will package all the configuration files in folders called `my_cool_dungeon` in the custom bosses, custom items, custom events, arenas, npcs... folders into one zipped file in the `exports` folder called `my_cool_dungeon.zip`.
-
-Once you run the command, you only need to provide a valid dungeon packager configuration file to the plugin. The settings for this file type are listed above in the page.
-
-Once everything is packaged correctly in your zipped file, the format should look something like this example. For the puposes of this example, it is assumed that your dungeon is called "my_cool_dungeon".
+<details>
+<summary>my_cool_dungeon File Structure Example</summary>
 
 - my_cool_dungeon.zip
   * dungeonpackages
@@ -185,7 +184,9 @@ Once everything is packaged correctly in your zipped file, the format should loo
   * ModelEngine
     * [Your ModelEngine bbmodel format models go here, accepts folders]
 
-This allows most users to drag and drop files directly on to their server and have it working immediately, though some users may have to adjust the world folder location based on where they customized it to be on their server.
+</details>
+
+This allows most users to drag and drop files directly on to their server and have it working immediately.
 
 ***Important: when packaging for distribution, make sure you UNINSTALL THE MINIDUNGEON FIRST! You don't want to distribute installed minidungeons, you want admins to set them up on their servers!***
 
