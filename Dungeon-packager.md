@@ -154,7 +154,7 @@ EliteMobs has an import system which allows admins to quickly import, install an
 
 EliteMobs has the **`/em package <dungeonName> <version>`** command. This command goes through all the configuration folders of EliteMobs and automatically packages all content in folders that match the `dungeonName` into a zipped file and a normal folder in the `exports` folder of EliteMobs.
 
-For this reason, it is highly recommended you keep the content you want to package in folders with the same name as the name of your package. Otherwise, you will have to manually gather and package the files into the file structure for distribution.
+***For this reason, it is highly recommended you keep the content you want to package in folders with the same name as the name of your package.*** Otherwise, you will have to manually gather and package the files into the file structure for distribution.
 
 ## Adding the dungeon package file
 
