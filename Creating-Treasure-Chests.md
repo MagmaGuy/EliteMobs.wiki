@@ -1,5 +1,5 @@
 
-Treasure Chests are a feature allows admins to design chests that can either drop loot or spawn a mimic boss.
+Treasure Chests are a feature allows admins to design chests that can either drop loot or spawn a mimic (hostile) boss.
 
 | Key | Description |Values | Default |
 |-|:-:|:-:|:-:|
