@@ -19,7 +19,7 @@ Creation & Customization Guides:
 * [Creating custom spawns](https://github.com/MagmaGuy/EliteMobs/wiki/Creating-Custom-Spawns)
 * [Creating custom quests](https://github.com/MagmaGuy/EliteMobs/wiki/Custom-Quests)
 * [Creating custom NPCs](https://github.com/MagmaGuy/EliteMobs/wiki/Creating-Custom-NPCs)
-* [Creating Treasure Chests](https://github.com/MagmaGuy/EliteMobs/wiki/%5BGuide%5D-Creating-Treasure-Chests)
+* [Creating Treasure Chests](https://github.com/MagmaGuy/EliteMobs/wiki/Creating-Treasure-Chests)
 * [Creating Wormholes](https://github.com/MagmaGuy/EliteMobs/wiki/Creating-Wormholes)
 * [Creating Custom Powers / Elite Scripting](https://github.com/MagmaGuy/EliteMobs/wiki/Elite-Scripts)
 * [Dungeon Packager / Packaging EliteMobs content](https://github.com/MagmaGuy/EliteMobs/wiki/Dungeon-packager)
