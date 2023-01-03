@@ -32,7 +32,7 @@ isSurfaceSpawn: true
 | `earliestTime` | Sets the earliest in-game time at which the custom spawn can happen | [INTEGER](https://github.com/MagmaGuy/EliteMobs/wiki/%5BGuide%5D-Config-files#getting-started) | `0`|
 | `latestTime` | Sets teh latest in-game time at which the custom spawn can happen | [INTEGER](https://github.com/MagmaGuy/EliteMobs/wiki/%5BGuide%5D-Config-files#getting-started) | `24000` |
 | `moonPhase` | Sets the phase of the moon at which the custom spawn happens | `FULL_MOON` / `WANING_GIBBOUS` / `WANING_CRESCENT` / `NEW_MOON` / `WAXING_CRESCENT` / `FIRST_QUARTER` / `WAXING_GIBBOUS` | none |
-| `bypassWorldguard` | Sets if the custom spawn will bypass protection systems such as WorldGuard | `true` / `false` | false |
+| `bypassWorldGuard` | Sets if the custom spawn will bypass protection systems such as WorldGuard | `true` / `false` | false |
 | `canSpawnInLight` | Sets if the custom spawn can happen in lit blocks | `true` / `false` | `false` |
 | `isSurfaceSpawn` | Sets if the custom spawn can only happen at the surface of a world | `true` / `false` | `false` |
 | `isUndergroundSpawn` | Sets if the custom spawn can only happen underground | `true` / `false` | `false` |
