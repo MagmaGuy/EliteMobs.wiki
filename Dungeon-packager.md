@@ -90,16 +90,42 @@ The following values only apply to instanced dungeons. Note that all instanced d
 | `minPlayerCount` | Sets the minimum player count required to start a dungeon | INTEGER | `1` | ❌ |
 | `maxPlayerCount` | Sets the maximum player count required to start a dungeon | INTEGER | `5` | ❌ |
 | `dungeonObjectives` | Sets list of dungeon objectives required for the dungeon to be considered completed | INTEGER | `1` | ❌ |
-| `difficulties` | Sets list of difficulties in the instanced dungeon| STRING LIST | none | ✅ |
+| `difficulties` | Sets list of difficulties in the instanced dungeon| Special format, check below!| none | ✅ |
 
-**Note:** There are currently two dungeon objective types:
+**Note 1:** There are currently two dungeon objective types:
 
 * Kill target: `filename=boss.yml:amount=X` example `filename=myboss.yml:amount=1`
 * Kill percentage of dungeon: `clearpercentage=X.Y` example `clearpercentage=0.8` is 80%
 
-***
+**Note 2:** Setting instanced dungeon difficulties will automatically create different difficulty options when entering the dungeon, and the difficulty names set here will be the ones used in the custom bosses folder, where you are able to set which powers bosses have based on the difficulty.
 
-Setting instanced dungeon difficulties will automatically create different difficulty options when entering the dungeon, and the difficulty names set here will be the ones used in the custom bosses folder, where you are able to set which powers bosses have based on the difficulty.
+Difficulties are in a list format which have the following fields:
+
+| Key | Description | Values | Mandatory |
+|-|:-:|:-:|:-:|
+| `name` | Name of the difficulty for players | STRING | ✅ |
+| `id` | ID of the difficulty, used in custom bosses and custom items for the difficulty-based features | STRING | ✅ |
+| `levelSync` | Sets the level of the level sync, if any. Level sync makes all player gear max out at the set value, making it impossible for players to get overleveled for a dungeon and keeping it relevant for later runs. Based on the Final Fantasy 14 level sync system. | INTEGER | ❌ |
+
+<details>
+<summary>Example</summary>
+
+```yml
+difficulties:
+- name: normal
+  id: 0
+  levelSync: 60
+- name: hard
+  id: 1
+  levelSync: 50
+- name: mythic
+  id: 2
+  levelSync: 40
+```
+
+</details>
+
+***
 
 ### Schematic-based Minidungeons
 
