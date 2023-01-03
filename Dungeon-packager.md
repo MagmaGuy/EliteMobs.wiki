@@ -63,7 +63,7 @@ The following values apply to all dungeons
 | `regionEnterMessage` | Sets the message that appears when a player enters the dungeon zone | STRING | none | ❌ |
 | `regionLeaveMessage` | Sets the message that appears when a player leaves the dungeon zone | STRING | none | ❌ |
 | `hasCustomModels` | Sets whether the dungeon package has custom models (for ModelEngine) | `true` / `false` | false | ❌ |
-| `dungeonConfigFolderName` | Sets the name of the folders used for files associated to this dungeon | STRING | none | ❌ |
+| `dungeonConfigFolderName` | Sets the name of the folders used for files associated to this dungeon. Mandatory for instanced dungeons! | STRING | none | ❌ |
 
 ***
 
