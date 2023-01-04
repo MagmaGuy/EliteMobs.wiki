@@ -22,6 +22,7 @@ Creation & Customization Guides:
 * [Creating treasure chests](https://github.com/MagmaGuy/EliteMobs/wiki/Creating-Treasure-Chests)
 * [Creating Wormholes](https://github.com/MagmaGuy/EliteMobs/wiki/Creating-Wormholes)
 * [Creating Custom Powers / Elite Scripting](https://github.com/MagmaGuy/EliteMobs/wiki/Elite-Scripts)
+* [Creating Arenas](https://github.com/MagmaGuy/EliteMobs/wiki/Arenas)
 * [Dungeon Packager / Packaging EliteMobs content](https://github.com/MagmaGuy/EliteMobs/wiki/Dungeon-packager)
 * [Item Upgrade System](https://github.com/MagmaGuy/EliteMobs/wiki/%5BGuide%5D-Item-Upgrade-System)
 * [How damage works](https://github.com/MagmaGuy/EliteMobs/wiki/Damage-System)
