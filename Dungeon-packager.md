@@ -126,6 +126,8 @@ difficulties:
 
 ***
 
+**Note 3:** Instanced worlds create a new world for every time a group of players wants to complete a dungeon, and deletes it when it's done. For this to work correctly, you must put a folder following the `dungeonConfigFolderName` in the the `world_blueprints` configuration folder of EliteMobs. You then place the world you'll be using inside of the folder you created, making sure that the `session.lock` file of the world is deleted.
+
 ### Schematic-based Minidungeons
 
 The following values only apply to schematic-based dungeons
