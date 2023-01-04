@@ -17,6 +17,7 @@
 | `customModel` | Sets the ModelEngine custom model the NPC will use | STRING | none |
 | `arena` | Sets the filename of the arena the NPC will open a menu for (requires the `ARENA_MASTER` interaction) | STRING | none |
 | `command` | Sets the command the NPC will run (requires `COMMAND` interaction) | STRING | none |
+| `spawnLocation` | Sets the spawn locations of the NPCs. You should set this through the `/em spawnnpc <npcfilename.yml` command! | STRING LIST | none |
 
 [1] In case of the DIALOG interaction, this is the dialog.
 
