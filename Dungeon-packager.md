@@ -159,7 +159,7 @@ EliteMobs has the **`/em package <dungeonName> <version>`** command. This comman
 
 ## Adding the dungeon package file
 
-If you are create a dungeon, you will need to manually add the dungeon package file into the freshly generated folder in the exports folder. Your dungeon package configuration file should follow the format described above and be placed in a folder called `dungeonpackages`. [Check file structure for more on that.](#file-structure).
+If you are creating a dungeon, you will need to manually add the dungeon package file into the freshly generated folder in the exports folder. Your dungeon package configuration file should follow the format described above and be placed in a folder called `dungeonpackages`. [Check file structure for more on that.](#file-structure).
 
 **Make sure you zip your dungeon once done!**
 
