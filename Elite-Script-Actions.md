@@ -396,6 +396,8 @@ Plays an in-game sound.
 | `Target` | [More info here](https://github.com/MagmaGuy/EliteMobs/wiki/Elite-Script-Targets) | ✅ |
 | `sValue` | Sets the name of the sound to be played | ✅ |
 
+[Here's a handy list of all Minecraft sounds!](https://www.digminecraft.com/lists/sound_list_pc.php) Remember that this can also play custom sounds from resource packs.
+
 <details> 
 <summary><b>Example</b></summary>
 
