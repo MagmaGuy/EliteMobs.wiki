@@ -488,3 +488,54 @@ This means that the boss has a warning phase of 3 seconds, and then does a damag
 </details>
 
 </div>
+
+### Zone-specific target properties
+
+Zone have the following specific properties:
+
+<div align="center">
+
+#### coverage
+
+Sets the percentage of the zone that will actually be used for the action. Only works for location targets (won't work when targetting players or other entities).
+
+| Values | Details |  Default |
+|-|:-:|:-:|
+| `coverage` | Sets the percentage of the zone that will be covered. | `1.0` |
+
+<details> 
+  <summary><b>Example</b></summary>
+
+<div align="left">
+
+```yml
+eliteScript:
+  VisualCylinder:
+    Events:
+    - EliteMobDamagedEvent
+    Zone:
+      radius: 10.0
+      shape: CYLINDER
+      height: 1
+      filter: PLAYER
+      borderRadius: 5.0
+      Target:
+        targetType: SELF
+    Actions:
+    - action: SPAWN_PARTICLE
+      times: 12
+      repeatevery: 5
+      particles:
+      - particle: SMOKE_NORMAL
+      Target:
+        targetType: ZONE_FULL
+        track: false
+        coverage: 0.5
+```
+</div>
+
+In this case, only 50% of the zone will be covered in particles.
+
+</div>
+
+
