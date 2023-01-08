@@ -1,3 +1,5 @@
+[![](https://i.imgur.com/LPnSUkK.jpg)](https://magmaguy.com/webapp/webapp.html)
+
 # Example Quest
 
 EliteMobs comes prepackaged with a `test_quest.yml`, which will be analyzed here as a simple quest format to follow.
