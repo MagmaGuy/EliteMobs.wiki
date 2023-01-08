@@ -1,3 +1,4 @@
+[![](https://i.imgur.com/LPnSUkK.jpg)](https://magmaguy.com/webapp/webapp.html)
 
 Treasure Chests are a feature allows admins to design chests that can either drop loot or spawn a mimic (hostile) boss.
 
