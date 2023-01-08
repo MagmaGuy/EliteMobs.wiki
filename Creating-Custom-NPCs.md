@@ -1,3 +1,5 @@
+[![](https://i.imgur.com/LPnSUkK.jpg)](https://magmaguy.com/webapp/webapp.html)
+
 | Key | Description |Values | Default |
 |-|:-:|:-:|:-:|
 | `isEnabled` | Sets if an NPC is enabled | `true` / `false` | `true` |
