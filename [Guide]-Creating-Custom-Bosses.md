@@ -1,11 +1,7 @@
 
-
+[![](https://i.imgur.com/LPnSUkK.jpg)](https://magmaguy.com/webapp/webapp.html)
 
 # Creating custom bosses
-
-# Webapp
-
-[ You can quickly create custom bosses in this link!](https://magmaguy.com/webapp/webapp.html)
 
 # Before you begin
 
