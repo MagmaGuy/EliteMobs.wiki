@@ -210,6 +210,13 @@ Credits: Dalio - Map, Agnet75 - Music, MagmaGuy
 </details>
 
 <details>
+<summary>[Levels 50-100] [Arena] <a href="#">The Iron League Arena</a> / <a href="#">patreon.com/magmaguy</a></summary>
+<pre>
+
+</pre>
+</details>
+
+<details>
 <summary>[Level 55-60] [Free] [Minidungeon] <a href="https://magmaguy.itch.io/elitemobs-the-north-pole">The North Pole</a></summary>
 <pre>
 EliteMobs Info:
