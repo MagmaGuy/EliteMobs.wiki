@@ -1,9 +1,4 @@
-# What are these systems?
-
-Lairs, Minidungeons and Dungeons use a physical in-game location mixed with the [World Boss](https://github.com/MagmaGuy/EliteMobs/wiki/%5BGuide%5D-Creating-Custom-Bosses) system to create a fixed challenge for players. These have Regional Bosses and can have Custom Loot, Treasure Chests, Transitive Blocks, Custom Quests & more!
-
-## Current Adventure, Minidungeon, Lair and Dungeon directory:
-***Note: to view details on premium dungeons, click on the itch.io page, it shows pictures, a description and sometimes videos!***
+# Current EliteMobs premade content
 
 <details>
 <summary>[Levels 0-20] [Adventure] <a href="https://magmaguy.itch.io/primis">Primis Adventure</a> / <a href="https://www.patreon.com/posts/adventure-primis-71274573">patreon.com/magmaguy</a></summary>
@@ -23,6 +18,23 @@ Encounter Type: Adventure
 Compatibility: 
 Minecraft Version: 1.18.1+ 
 EliteMobs Version: 8.0.3+ Credits: 69OzCanOfBepis, MagmaGuy, Matevagyok, Dalio, FrostCone
+</pre>
+</details>
+
+<details>
+<summary>[Levels 0-50] [Free] [Arena] <a href="https://magmaguy.itch.io/em-free-content">Wood League Arena</a></summary>
+
+Note: The Wood League Arena is almost entirely in the default EliteMobs plugin, you just need to download the free Adventurer's Guild Hub from [magmaguy.itch.io](https://magmaguy.itch.io/em-free-content) to get the build!
+
+<pre>
+EliteMobs Info: 
+Recommended Level[s]: 0 - 50- Solo-able content 
+Bosses: 91 unique bosses
+Unique Items: 27
+Waves: 50
+Compatibility: 
+Minecraft Version: 1.18.1+ 
+EliteMobs Version: 8.0.3+ Credits: 69OzCanOfBepis, MagmaGuy, Realm of Lotheridon
 </pre>
 </details>
 
@@ -62,7 +74,7 @@ Credits: 69OzCanOfBepis, MagmaGuy
 </details>
 
 <details>
-<summary>[Level 20] [Free] [Lair] <a href="https://magmaguy.itch.io/elitemobs-fireworks">The Fireworks</a></summary>
+<summary>[Level 20] [Free] [Lair] <a href="https://magmaguy.itch.io/em-free-content">The Fireworks</a></summary>
 <pre>
 EliteMobs Info:
 Recommended Level[s]: 20 - Group content 
@@ -180,6 +192,24 @@ Credits: Realm of Lotheridon, 69OzCanOfBepis
 </details>
 
 <details>
+<summary>[Level 50] [Sanctum] <a href="https://magmaguy.itch.io/frost-palace-sanctum">The Frost Palace</a> / <a href="https://www.patreon.com/posts/72982655">patreon.com/magmaguy</a></summary>
+<pre>
+EliteMobs Info:
+Recommended Level[s]: 50
+Bosses: 1 Regional [11 Unique + Reinforcements + Phases]
+Unique Items: 36
+Unique powers: 6
+Custom Models: 5 (3 bosses, 2 items)
+Difficulty: Normal + Hard + Mythic
+Map Type: World
+Encounter Type: Sanctum
+Compatibility:  Minecraft Version: 1.18.2+
+EliteMobs Version: 8.3.1+
+Credits: Dalio - Map, Agnet75 - Music, MagmaGuy
+</pre>
+</details>
+
+<details>
 <summary>[Level 55-60] [Free] [Minidungeon] <a href="https://magmaguy.itch.io/elitemobs-the-north-pole">The North Pole</a></summary>
 <pre>
 EliteMobs Info:
@@ -209,6 +239,20 @@ Compatibility:
 Minecraft Version: 1.16.5+ 
 EliteMobs Version: 7.3.13+ 
 Credits: Maldini & MagmaGuy
+</pre>
+</details>
+
+<details>
+<summary>[Level 85] [Dungeon] <a href="#">The Bone Monastery</a></summary>
+<pre>
+
+</pre>
+</details>
+
+<details>
+<summary>[Level 95] [Lair] <a href="#">The Knight's Castle</a></summary>
+<pre>
+
 </pre>
 </details>
 
@@ -248,7 +292,7 @@ Credits: 69OzCanOfBepis, MagmaGuy
 </details>
 
 <details>
-<summary>[Levels 130] [Lair] <a href="https://magmaguy.itch.io/beasts-sanctuary">Beasts Sanctuary</a> / <a href="https://www.patreon.com/posts/lair-beasts-74854707">patreon.com/magmaguy</a></summary>
+<summary>[Level 130] [Lair] <a href="https://magmaguy.itch.io/beasts-sanctuary">Beasts Sanctuary</a> / <a href="https://www.patreon.com/posts/lair-beasts-74854707">patreon.com/magmaguy</a></summary>
 <pre>
 Recommended Level[s]: 130 - Group content   
 Bosses: 13 Regional [12 Unique + Reinforcements + Phases]   
@@ -259,6 +303,13 @@ Encounter Type: Lair
 Compatibility:  Minecraft Version: 1.18.1+   
 EliteMobs Version: 8.3.1+   
 Credits: Frostcone
+</pre>
+</details>
+
+<details>
+<summary>[Level 140] [Lair] <a href="#">The Steamworks</a></summary>
+<pre>
+
 </pre>
 </details>
 
@@ -310,37 +361,85 @@ Credits: 69OzCanOfBepis, MagmaGuy
 </pre>
 </details>
 
-## Free & Premium!
+# patreon.com/magmaguy vs magmaguy.itch.io
 
 [magmaguy.itch.io](https://magmaguy.itch.io/) has a page for everything I've made, both free and premium. Additionally, premium downloads are also available at [patreon.com/magmaguy](https://www.patreon.com/magmaguy).
 
-Premium purchases in [itch](https://magmaguy.itch.io/) are permanent; however, you have to purchase everything individually.
+Premium purchases on [magmaguy.itch.io](https://magmaguy.itch.io/) are permanent; however, you have to purchase everything individually.
 
-[Patreon](https://www.patreon.com/magmaguy) has purchases grouped up (check tier rewards), but you will only have access to the downloads for as long as you are a patron. Additionally, Patreon charges when you join and on the 1st of each month, no matter when in the previous month you joined, so be aware if you are considering joining towards the end of a month!
+[patreon.com/magmaguy](https://www.patreon.com/magmaguy) supporters get temporary access to my premium content (depending on tier, at $15 it includes everything I've ever made) for as long as they keep the subscription active. Once the subscription is cancelled, access to the download links, updates and future content posted on Patreon is stopped. Patrons can choose to reactivate their patronage at any time.
 
-## What's a Lair?
-- Structure size: Single-room boss room
-- Boss count: 1
-- Miniboss count: 0
-- Elite count: 0
-- Recommended party size: 5+
-- Time to clear: 15-25 minutes
-- Time to reset: 3-4 hours
+# Dungeon Types
 
-## What's a Minidungeon?
-- Structure size: Multi-room, multi-floor structure
-- Boss count: 1
-- Miniboss count: 4+
-- Elite count: 30+
-- Recommended party size: solo for elites, 3 for minibosses, 5 for the boss
-- Time to clear: 1-5  hours (full clear)
-- Time to reset: 3-4 hours (boss)
+***Note: the following describes the premade content of EliteMobs. What you do in your server can be customized, and the features described below are simply a convenient way of grouping different types of content up.*** The content you make for your server can follow entirely different formats and rules.
 
-## What's an Adventure?
-- Structure size: Small to medium-sized Minecraft world
-- Boss count: ?
-- Miniboss count: ?
-- Elite count: 1000+
-- Recommended party size: solo for elites, 3 for minibosses, 5 for the boss
-- Time to clear: ?  hours (full clear)
-- Time to reset: 3-4 hours (boss)
+## Open dungeons
+
+Open dungeons are always open to all players. This means that any amount of players can enter the dungeon at any time to fight the same bosses. This is great for casual grouping up and farming, but can be complicated due to respawn timers.
+
+For WoW / FF14 fans, this is the equivalent of open-world zones with world bosses.
+
+### What's a Lair?
+Lairs are a type of small dungeon which focuses on one big boss fight.
+
+The structure: Lairs are usually restricted to a build around a big combat arena, and are the smallest size category of EliteMobs.
+
+The fights: Players are expected to group up in groups of 5 to challenge the boss, as they are usually very challenging.
+
+For FF14 fans, this is the equivalent of world bosses.
+
+### What's a Minidungeon?
+Minidungeons are a type of medium sized dungeon which usually contains 3-15 minibosses and a big boss, as well as a lot of "trash" mobs which are meant to be "farmed" for coins and gear by players.
+
+The structure: The smallest minidungeons are the size of large ships, and the largest minidungeon can be quite expansive maps with hundreds of mobs roaming around for fights.
+
+The fights: Minidungeons can be solo'd by veteran players, but groups of 2-3 players are recommended.
+
+For WoW / FF14 fans, this is the equivalent of world bosses in zones that are challenging but rewarding to farm.
+
+### What's an Adventure?
+Adventures are full adventure maps. They include quests lines, npcs, large amounts of minibosses and bosses and can even contain their own arenas or dungeons inside of them.
+
+The structure: These are always very large maps with dozens of large builds split off into different zones. They can also include secondary and tertiary worlds for several reasons.
+
+The fights: Adventures can be solo'd by veteran players, but grouping up another player is recommended.
+
+For WoW / FF14 fans, this is essentially the whole base game of questing and finding dungeons and fighting bosses along a questline.
+
+## Instanced dungeons
+
+Instanced dungeons are dungeons that create worlds as needed, allowing server to run as many simultaneous fights for as many players as necessary. It is the best option to create hard but fair content, and is the least exploitable type of content.
+
+There are lot of features to Instanced Dungeons, which you can read about [here](https://github.com/MagmaGuy/EliteMobs/wiki/Instanced-Dungeon-Difficulty#how-it-works).
+
+For WoW and FF14 fans, this is the equivalent of dungeons / duties instancing.
+
+### Sanctums
+Sanctums are the equivalent of instanced Lairs. This means that they focus around one huge boss fight. This is the hardest type of EliteMobs content, especially for the harder difficulties.
+
+The structure: THese are usually small maps but can have very dynamic combat arenas. They are usually focused around a single large room.
+
+The fights: Supposed to be fought by 5 players. At the highest difficulties, this is the hardest EliteMobs content there is.
+
+For FF14 fans, this is the equivalent of Trials.
+
+### Dungeons
+Dungeons are the equivalent of instanced Minidungeons. This the the most traditional MMORPG type of dungeon, where players party up and go through a gauntlet of trash mobs and minibosses to fight a final boss.
+
+For WoW and FF14 fans, this is the equivalent of Dungeons.
+
+The structure: These are usually medium-sized maps, larger than minidungeons but much smaller than Adventures.
+
+The fights: Supposed to be fought by parties of 5, harder than open dungeons but easier than Sanctums.
+
+### Raids
+
+Coming soon!
+
+### Arenas
+
+Arenas are wave-based survival areas in which players get rewarded for defeating waves. The arenas usually have some lore around them.
+
+The structure: Arena-sized and arena-shaped.
+
+The fights: Can be solo'd, but can be challenged by up to 5 players.
