@@ -55,6 +55,8 @@ powers:
   - 2
 ```
 
+**Note: this is a part of the configuration file of the custom boss!**
+
 In this case, the boss will only have fire invulnerability for difficulties with the ID `1` and `2`.
 
 ## Loot based on difficulty
@@ -62,9 +64,13 @@ In this case, the boss will only have fire invulnerability for difficulties with
 It is possible to configure bosses to drop loot specific to an instanced dungeon difficulty. Let's look at an example:
 
 ```yml
+uniqueLootList:
 - filename: himiko_boss_drop_axe_tank_normal.yml
   chance: 0.05
   difficultyID: 0
 ```
+
+
+**Note: this is a part of the configuration file of the custom boss!**
 
 In this case, the boss will only drop the loot `himiko_boss_drop_axe_tank_normal.yml` for difficulty `0` and has 5% chance of doing so.
