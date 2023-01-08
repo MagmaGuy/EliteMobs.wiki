@@ -1,7 +1,5 @@
 Instanced dungeons have a special setting to easily define different difficulties for the dungeon.
 
-Please note that this is a work in progress. Loot and powers specific to difficulties are coming next.
-
 # How it works
 
 Difficulties are modeled in part after Final Fantasy 14's level sync system.
@@ -43,3 +41,30 @@ The name is the name of the difficulty, as will appear in the difficulty setting
 The level sync sets the item level cap for the instanced dungeon, as explained above in this page.
 
 You can have as many or as few difficulties defined as you want. Simply add or remove entries to the difficulties setting using the same format.
+
+
+## Powers based on difficulty
+
+It is possible to configure bosses to only have powers at specific difficulties.  Let's look at an example:
+
+```yml
+powers:
+- filename: invulnerability_fire.yml
+  difficultyID:
+  - 1
+  - 2
+```
+
+In this case, the boss will only have fire invulnerability for difficulties with the ID `1` and `2`.
+
+## Loot based on difficulty
+
+It is possible to configure bosses to drop loot specific to an instanced dungeon difficulty. Let's look at an example:
+
+```yml
+- filename: himiko_boss_drop_axe_tank_normal.yml
+  chance: 0.05
+  difficultyID: 0
+```
+
+In this case, the boss will only drop the loot `himiko_boss_drop_axe_tank_normal.yml` for difficulty `0` and has 5% chance of doing so.
