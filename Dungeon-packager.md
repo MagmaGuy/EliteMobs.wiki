@@ -1,3 +1,5 @@
+[![](https://i.imgur.com/LPnSUkK.jpg)](https://magmaguy.com/webapp/webapp.html)
+
 # What are dungeons?
 
 You can find info about dungeons, including info about premade dungeons [here](https://github.com/MagmaGuy/EliteMobs/wiki/Dungeons).
