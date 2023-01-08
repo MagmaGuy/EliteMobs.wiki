@@ -1,3 +1,5 @@
+[![](https://i.imgur.com/LPnSUkK.jpg)](https://magmaguy.com/webapp/webapp.html)
+
 # What are Wormholes?
 
 Wormholes are a kind of highly efficient portal-to-portal teleportation system. The portals are marked with visual effects.
