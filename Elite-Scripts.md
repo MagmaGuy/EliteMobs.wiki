@@ -1,3 +1,5 @@
+[![](https://i.imgur.com/LPnSUkK.jpg)](https://magmaguy.com/webapp/webapp.html)
+
 # EliteMobs Scripting system
 
 The following page covers how to Create Elite Scripts!
