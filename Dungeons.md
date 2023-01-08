@@ -108,7 +108,7 @@ Credits: 69OzCanOfBepis, MagmaGuy
 </details>
 
 <details>
-<summary>[Levels 20-35] [Free] [Minidungeon] <a href="https://magmaguy.itch.io/elitemobs-the-sewers">The Sewers</a></summary>
+<summary>[Levels 20-35] [Free] [Minidungeon] <a href="https://magmaguy.itch.io/em-free-content">The Sewers</a></summary>
 <pre>
 EliteMobs Info:
 Recommended Level[s]: 20 - 35 - Solo / duo content
@@ -126,7 +126,7 @@ Credits: 69OzCanOfBepis, MagmaGuy
 </details>
 
 <details>
-<summary>[Level 30] [Free] [Lair] <a href="https://magmaguy.itch.io/elitemobs-the-hallosseum">The Hallosseum</a></summary>
+<summary>[Level 30] [Free] [Lair] <a href="https://magmaguy.itch.io/em-free-content">The Hallosseum</a></summary>
 <pre>
 EliteMobs Info:
 Recommended Level[s]: 30 - Group content
@@ -159,7 +159,7 @@ Credits: 69OzCanOfBepis, MagmaGuy
 </details>
 
 <details>
-<summary>[Level 40] [Free] [Lair] <a href="https://magmaguy.itch.io/elitemobs-dark-cathedral">Dark Cathedral</a></summary>
+<summary>[Level 40] [Free] [Lair] <a href="https://magmaguy.itch.io/em-free-content">Dark Cathedral</a></summary>
 <pre>
 EliteMobs Info: 
 Recommended Level[s]: 40 - Group content 
@@ -210,14 +210,23 @@ Credits: Dalio - Map, Agnet75 - Music, MagmaGuy
 </details>
 
 <details>
-<summary>[Levels 50-100] [Arena] <a href="#">The Iron League Arena</a> / <a href="#">patreon.com/magmaguy</a></summary>
+<summary>[Levels 50-100] [Arena] <a href="https://magmaguy.itch.io/arena-iron-league-arena">The Iron League Arena</a> / <a href="https://www.patreon.com/posts/arena-iron-arena-76940965">patreon.com/magmaguy</a></summary>
 <pre>
-
+EliteMobs Info:
+Recommended Level[s]: 50 - 100- Group recommended
+Bosses: 91 Unique
+Unique Items: 27 
+Difficulty: Hard
+Map type: World
+Encounter Type: Arena
+Compatibility: Minecraft Version: 1.18.2+ 
+EliteMobs Version: 8.3.8+
+Credits: Frostcone, MagmaGuy, Delio
 </pre>
 </details>
 
 <details>
-<summary>[Level 55-60] [Free] [Minidungeon] <a href="https://magmaguy.itch.io/elitemobs-the-north-pole">The North Pole</a></summary>
+<summary>[Level 55-60] [Free] [Minidungeon] <a href="https://magmaguy.itch.io/em-free-content">The North Pole</a></summary>
 <pre>
 EliteMobs Info:
 Recommended Level[s]: 55 - 60 - Solo / duo content
@@ -250,16 +259,35 @@ Credits: Maldini & MagmaGuy
 </details>
 
 <details>
-<summary>[Level 85] [Dungeon] <a href="#">The Bone Monastery</a></summary>
+<summary>[Level 85] [Dungeon] <a href="https://magmaguy.itch.io/dungeon-bone-monastery">The Bone Monastery</a> / <a href="https://www.patreon.com/posts/dungeon-bone-76941562">patreon.com/magmaguy</a></summary>
 <pre>
-
+EliteMobs Info: 
+Recommended Level[s]: 85
+Bosses: 29 Unique
+Unique Items: 87 
+Difficulty: Hard 
+Map type: World
+Encounter Type: Dungeon 
+Compatibility: Minecraft Version: 1.18.2+ 
+EliteMobs Version: 8.3.8+ 
+Credits: Matevagyok, 69OzCanOfBepis, MagmaGuy
 </pre>
 </details>
 
 <details>
 <summary>[Level 95] [Lair] <a href="#">The Knight's Castle</a></summary>
 <pre>
-
+EliteMobs Info:
+Recommended Level[s]: 95
+Bosses: 15 Regional [12 Unique + Reinforcements + Phases]  
+Unique Items: 6 
+Difficulty: Hard  
+Map Type: World  
+Encounter Type: Lair  
+Compatibility:  
+Minecraft Version: 1.18.2+  
+EliteMobs Version: 8.3.8+  
+Credits: MagmaGuy, FrostCone, Matevagyok
 </pre>
 </details>
 
@@ -314,9 +342,19 @@ Credits: Frostcone
 </details>
 
 <details>
-<summary>[Level 140] [Lair] <a href="#">The Steamworks</a></summary>
+<summary>[Level 140] [Lair] <a href="https://magmaguy.itch.io/em-free-content">The Steamworks</a></summary>
 <pre>
-
+EliteMobs Info:
+Recommended Level[s]: 140  
+Bosses: 8 Regional [11 Unique + Reinforcements + Phases]  
+Unique Items: 7 
+Difficulty: Hard  
+Map Type: World  
+Encounter Type: Lair  
+Compatibility:  
+Minecraft Version: 1.18.2+  
+EliteMobs Version: 8.3.8+  
+Credits: MagmaGuy, FrostCone
 </pre>
 </details>
 
@@ -352,7 +390,7 @@ Credits: Frostcone
 </details>
 
 <details>
-<summary>[Level 200] [Free] [Lair] <a href="https://magmaguy.itch.io/elitemobs-binder-of-worlds">The Binder of Worlds</a></summary>
+<summary>[Level 200] [Free] [Lair] <a href="https://magmaguy.itch.io/em-free-content">The Binder of Worlds</a></summary>
 <pre>
 EliteMobs Info: 
 Recommended Level[s]: 200 
