@@ -1,3 +1,5 @@
+[![](https://i.imgur.com/LPnSUkK.jpg)](https://magmaguy.com/webapp/webapp.html)
+
 # What are Custom Spawns?
 
 Custom Spawns are used by Events and global reiforcements to set how, where and when an event should spawn the boss for that event.
