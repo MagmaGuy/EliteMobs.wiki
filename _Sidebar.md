@@ -27,6 +27,9 @@ Creation & Customization Guides:
 * [Item Upgrade System](https://github.com/MagmaGuy/EliteMobs/wiki/%5BGuide%5D-Item-Upgrade-System)
 * [How damage works](https://github.com/MagmaGuy/EliteMobs/wiki/Damage-System)
 
+Premade content:
+* [Primis Adventure Info](https://github.com/MagmaGuy/EliteMobs/wiki/Primis-Info)
+
 Mechanics:
 * [Guild tier loot limiter](https://github.com/MagmaGuy/EliteMobs/wiki/%5BMechanic%5D-Guild-tier-loot-limiter)
 * [Spawning, Tiers, Loot](https://github.com/MagmaGuy/EliteMobs/wiki/%5BMechanic%5D-Spawning,-Tiers,-Loot)
