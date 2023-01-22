@@ -46,6 +46,25 @@ Conditions use the [Targets](https://github.com/MagmaGuy/EliteMobs/wiki/Elite-Sc
 
 ***
 
+## Condition Type
+
+| Key | Details | Values |
+|-|:-:|:-:|
+| `conditionType` | Sets type of condition | `BLOCKING` / `FILTERING` |
+
+There are two types of condition: `BLOCKING` and `FILTERING`.
+`BLOCKING` conditions make scripts or actions stop running.
+`FILTERING` conditions make actions skip over targets that do not meet the condition.
+This means that if you want to only target block that are not air, you will want a `FILTERING`condition, but if you want to stop an action if a player is dead, you'll want a `BLOCKING` condition.
+
+**Conditions outside of actions are always `BLOCKING`**. Conditions inside of actions can be `BLOCKING` or `FILTERING`.
+
+***Note: if the target is `SELF` (the boss) and the condition check is `isAlive`, the check is always `BLOCKING`!*** This can be put inside of a `FILTERING` condition and will still make this specific part behave as `BLOCKING`.
+
+Conditions inside of actions are set to `FILTERING` by default.
+
+***
+
 ## Location-based conditions
 
 <div align="center">
