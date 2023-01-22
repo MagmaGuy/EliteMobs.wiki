@@ -874,6 +874,7 @@ Spawns fireworks.
 | `withTrail` | Sets if the firework rocket will leave a trail | ❌ |
 | `power` | Sets the power of the fireworks | ❌ |
 | `fireworkEffects` | Sets the effects of the fireworks, relating to how long it will take before exploding | ✅ |
+| `fireworkEffectType` | Sets the shape of the firework [from this list ](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/FireworkEffect.Type.html) | ❌ |
 
 <details> 
 <summary><b>Example</b></summary>
@@ -896,11 +897,12 @@ eliteScript:
       power: 1
       fireworkEffects:
       - [ORANGE, RED]
+      fireworkEffectType: CREEPER;
 ```
 
 </div>
 
-Spawns fireworks 3 blocks above the boss location with a speed of 0.1 vertically with flicker and trail, and an orange firework effect.
+Spawns fireworks 3 blocks above the boss location with a speed of 0.1 vertically with flicker and trail, and an orange firework effect in a creeper shape.
 </details>
 
 </div>
