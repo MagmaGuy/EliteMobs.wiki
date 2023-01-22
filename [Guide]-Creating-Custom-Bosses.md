@@ -319,7 +319,7 @@ Sets the armor of the boss. Not all minecraft models are able to show armor. Bos
 
 **Note:** This field also lets you set custom models for items. To set the custom model ID, add the ID after the material type following this format: `ITEM_MATERIAL:ID`. Example: `DIAMOND_SWORD:1` sets the boss to wear a diamond sword with the custom model #1 in your texture pack.
 
-**Note 2:** This field also lets you set custom leather colors with the format `ITEM_MATERIAL:CODE` where the code is the hexadecimal representation of the color. Example: `LEATHER_LEGGINGS:0x000000` would create black leggings. You can the hex codes with the format `0xCODE` [here](https://www.w3schools.com/colors/colors_hexadecimal.asp).
+**Note 2:** This field also lets you set custom leather colors with the format `ITEM_MATERIAL:CODE` where the code is the hexadecimal representation of the color. Example: `LEATHER_LEGGINGS:0x000000` would create black leggings. You can use hex codes with the format `0xCODE` [here](https://www.w3schools.com/colors/colors_hexadecimal.asp).
 
 <details> 
 
