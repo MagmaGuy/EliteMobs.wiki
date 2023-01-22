@@ -875,6 +875,9 @@ Spawns fireworks.
 | `power` | Sets the power of the fireworks | ❌ |
 | `fireworkEffects` | Sets the effects of the fireworks, relating to how long it will take before exploding | ✅ |
 | `fireworkEffectType` | Sets the shape of the firework [from this list ](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/FireworkEffect.Type.html) | ❌ |
+| `fireworkEffectTypes` | Sets the shapes of the firework [from this list ](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/FireworkEffect.Type.html). This is a list of shapes - if you want a list of shapes, don't use `fireworkEffectType`! [1] | ❌ |
+
+[1] When using multiple shapes for the fireworks, each shape will use the colors from the list of colors at the same position. Check example below.
 
 <details> 
 <summary><b>Example</b></summary>
@@ -883,26 +886,29 @@ Spawns fireworks.
 
 ```yml
 eliteScript:
-  Example:
+  fireworkShot1:
     Events:
-    - EliteMobEnterCombatEvent
+    - EliteMobDamagedEvent
     Actions:
     - action: SPAWN_FIREWORKS
       Target:
         targetType: SELF
-        offset: 0,3,0
-      vValue: 0,.1,0
-      flicker: true
-      withTrail: true
-      power: 1
+        offset: 1,1.5,0
+      vValue: .5,-.35,1
+      flicker: false
+      withTrail: false
+      power: 2
       fireworkEffects:
       - [ORANGE, RED]
-      fireworkEffectType: CREEPER
+      - [YELLOW, BLUE]
+      fireworkEffectTypes:
+      - BALL_LARGE
+      - STAR
 ```
 
 </div>
 
-Spawns fireworks 3 blocks above the boss location with a speed of 0.1 vertically with flicker and trail, and an orange firework effect in a creeper shape.
+Spawns fireworks at the boss location offset by x= 1, y= 1.5 and z = 0. Gives the fireworks a velocity of x=.5, y=-.35 and z=1. The fireworks won't flicker nor have trails; power is set to 2, so the fireworks explosion will be delayed by that amount. Finally, there are two lists of color lists: list 1 is orange & red and list 2 is yellow & blue. There are two shapes for the fireworks: BALL_LARGE and STAR. This means that BALL_LARGE (element 1) will use orange & red colors (list 1) and STAR (element 2) will use yellow & blue colors (list 2).
 </details>
 
 </div>
@@ -912,6 +918,7 @@ Spawns fireworks 3 blocks above the boss location with a speed of 0.1 vertically
 These are the effects the fireworks rocket will show. At least one effect is required. The following are valid effects:
 
 - WHITE, SILVER, GRAY, BLACK, RED, MAROON, YELLOW, OLIVE, LIME, GREEN, AQUA, TEAL, BLUE, NAVY, FUCHSIA, PURPLE, ORANGE
+
 
 ***
 
