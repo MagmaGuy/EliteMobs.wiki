@@ -22,6 +22,9 @@ Target types set what entities or locations get targeted by a script.
 | `ZONE_BORDER` | Targets border of zone | Requires [`Zone`](https://github.com/MagmaGuy/EliteMobs/wiki/Elite-Script-Zones) |
 | `ACTION_TARGET` | Inherits the targets from an action. | **Can only be used for action [conditions](https://github.com/MagmaGuy/EliteMobs/wiki/Elite-Script-Conditions)!** |
 | `LANDING_LOCATION` | Targets the location a block fell on. | **Can only be used for the [`SPAWN_FALLING_BLOCK` action](https://github.com/MagmaGuy/EliteMobs/wiki/Elite-Script-Actions#spawn_falling_block)!** |
+| `INHERIT_SCRIPT_TARGET` | Inherits the target from the script that runs this script | Can only run if the script was called by another script! |
+| `INHERIT_SCRIPT_ZONE_FULL` | Targets inside of zone inherited from the script that runs this script | Requires [`Zone`](https://github.com/MagmaGuy/EliteMobs/wiki/Elite-Script-Zones) **in the the script that calls this script!** |
+| `INHERIT_SCRIPT_ZONE_BORDER` | Targets border of zone inherited from the script that runs this script | Requires [`Zone`](https://github.com/MagmaGuy/EliteMobs/wiki/Elite-Script-Zones) **in the the script that calls this script!**  |
 
 
 
@@ -538,4 +541,51 @@ In this case, only 50% of the zone will be covered in particles.
 
 </div>
 
+### Inheriting targets
 
+When a script runs another script (or "calls" that script), it is possible to pass zone and target information from the first script to the second.
+
+<details> 
+  <summary><b>Example uses</b></summary>
+
+1) **Improved script runners**
+
+Script runners are scripts whose only function is to run a lot of other scripts. They are used to make managing scripts easier, especially when handling several scripts that require precise timing.
+
+With target inheritance, several scripts can use the same zone or target, cutting down potentially hundreds of lines of repetitive scripting.
+
+2) **Matryoshka target filtering / Russian nesting doll target filtering**
+
+Filtering conditions can be applied to targets in an action. By passing the targets to a different script with different filters, it becomes possible to layer the conditions and apply different effects to the same pool of targets based in increasingly specific criteria.
+
+As an example, it is possible to create a zone that looks for players and make an action that checks if all players in the zone have a specific tag. The valid targets can then be passed to another script where another action can then run a random check condition and apply an effect based on that chance. The targets can then be further passed along to another script where another condition can do a check to see if the targets are still alive and do some special behavior if they are dead.
+
+These are, of course, just examples. It is a highly flexible system.
+
+3) **Complex zones**
+
+Finally, it is possible to layer targets to create complex zones, optionally using conditions if required, and it is even possible to create semi-randomized zones using the script conditions and the ability to only run one of the listed scripts from the script actions.
+
+</details>
+
+**Note:** For this section, **"parent script"** refers to the script that runs the **"inheriting script"**, which is the script which will be using the inherited targets.
+
+When using target inheritance, it is important to take a careful look at the *parent script* to make sure the correct data is getting passed down.
+
+#### INHERIT_SCRIPT_TARGET
+
+When using `INHERIT_SCRIPT_TARGET`, the targets from the *parent script* will be passed down to the inheriting script. This has a couple of caveats:
+
+- When passing **entity targets**, it is possible to run actions that require locations (such as spawning particles) as the location of the entities will be used. It is, of course, also possible to use actions which require entities.
+
+- When passing **location targets**, is it only possible to use locations. **The only way to get an entity from a locations is by creating a zone at that location and looking for entities.** So, while it is not impossible to pass a location and then get entities, it will require a little bit of extra work.
+
+#### Inheriting zones
+
+When using `INHERIT_SCRIPT_ZONE_FULL` or `INHERIT_SCRIPT_ZONE_BORDER`, it is imperative that the *parent script* defines a zone, or else the *inheriting script* will not be able to run correctly.
+
+Additionally zones can optionally be [tracked](#Zone_track). This will also be passed along with the zone.
+
+- An **untracked** zone will always create a zone where defined by the *inheriting script*. This means that the zone settings will be used by the actions in the *inheriting scripts* to create brand new zones every time an action runs, and the location of those zones will be defined by the action.
+
+- A **tracked** zone can pass the same exact zone location to all *inheriting scripts* if the *parent script* is set to target `ZONE_FULL` or `ZONE_BORDER`. This means that every script will be acting on the same locations.
