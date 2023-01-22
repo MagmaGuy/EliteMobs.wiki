@@ -897,7 +897,7 @@ eliteScript:
       power: 1
       fireworkEffects:
       - [ORANGE, RED]
-      fireworkEffectType: CREEPER;
+      fireworkEffectType: CREEPER
 ```
 
 </div>
