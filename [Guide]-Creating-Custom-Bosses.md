@@ -387,7 +387,7 @@ A full list of powers can be found in the `~/plugins/EliteMobs/powers` folder. T
 | `attack_lightning.yml` | Strikes lightning at nearby players. |
 | `attack_poison.yml` | Applies poison on attacks. |
 | `attack_push.yml` | Increases knockback of attacks. |
-| `attack_vaccuum.yml` | Pulls players towards the boss on attack. |
+| `attack_vacuum.yml` | Pulls players towards the boss on attack. |
 | `attack_weakness.yml` | Applies the weakness potion effect on attack. |
 | `attack_web.yml` | Spawns a web at the player location on player damage. |
 | `attack_wither.yml` | Applies the wither potion effect on attack. |
