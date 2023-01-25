@@ -2,7 +2,7 @@ Note: This section talks about normal Elite Mob spawning, not Custom Bosses. It 
 
 # When does an Elite Mob spawn?
 
-When a normal mob spawns near a player wearing armor. Only armor of at least tier 1 will cause Elite Mobs to show up. Higher tier armors spawn higher level mobs.
+When a normal mob spawns near a player wearing armor. Only armor of at least level 1 will cause Elite Mobs to show up. Higher level armors spawn higher level mobs.
 They spawn based on a percentage chance, which is configurable in the MobCombatSettings.yml file.
 
 **If the player gear is not good enough, no Elite Mobs will spawn. If you are just roaming the wilds with no equipment on, you will not find any Elite Mobs.***
@@ -15,13 +15,13 @@ They spawn based on a percentage chance, which is configurable in the MobCombatS
 
 * Non-elite items have levels equal to the level of the material (listed below). Elite Items have levels that are *usually* based on the level of the elite killed.
 
-### Material tiers
-* Trident material: Tier 9
-* Netherite material: Tier 8
-* Diamond material: Tier 7
-* Iron material: Tier 6
-* Stone / Chain material: Tier 5
-* Gold / Wood / Leather material: Tier 3
+### Material levels
+* Trident material: Level 9
+* Netherite material: Level 8
+* Diamond material: Level 7
+* Iron material: Level 6
+* Stone / Chain material: Level 5
+* Gold / Wood / Leather material: Level 3
 
 ***
 
