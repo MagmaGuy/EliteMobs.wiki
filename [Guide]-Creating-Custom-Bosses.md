@@ -422,6 +422,7 @@ A full list of powers can be found in the `~/plugins/EliteMobs/powers` folder. T
 | `invulnerability_arrow.yml` | Makes the boss immune to projectiles. |
 | `invulnerability_fall_damage.yml` | Makes the boss immune to fall damage. |
 | `invulnerability_fire.yml` | Makes the boss immune to fire damage. |
+| `invulnerability_fireworks.yml` | Makes the boss immune to fireworks. |
 | `invulnerability_knockback.yml` | Makes the boss immune to damage knockback. |
 | `lightning_bolts.yml` | Spawns lightning bolts. |
 | `meteor_shower.yml` | Spawns several fireballs from the sky. |
