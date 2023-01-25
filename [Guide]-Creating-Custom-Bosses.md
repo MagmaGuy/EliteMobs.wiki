@@ -375,7 +375,7 @@ A full list of powers can be found in the `~/plugins/EliteMobs/powers` folder. T
 
 | Power filename | Description |
 |-|:-:|
-| `attack_fireworks.yml` | Boss shoots fireworks when hit. |
+| `arrow_fireworks.yml` | Boss shoots fireworks when hit. |
 | `arrow_rain.yml` | Makes arrows rain from the sky. |
 | `attack_arrow.yml` | Makes the boss shoot arrows. |
 | `attack_blinding.yml` | Gives the blindness potion effect on attack. |
