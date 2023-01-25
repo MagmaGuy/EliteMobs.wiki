@@ -9,13 +9,11 @@ They spawn based on a percentage chance, which is configurable in the MobCombatS
 
 ## What determines the level of the Elite Mob?
 
-* Item tier + Guild tier + Party hunting bonus (applied when a player is near other players) * 10.
+* The level of the mob is the same as the average level of the equipment the player is wearing.
 
-## What determines a player's item tier?
+## What determines the level of an item?
 
-* Material tier + main enchantment level + elite main enchantment level
-
-Keep in mind that the item tier for spawning is the average of the item tier for all armor items plus the best weapon in the hotbar. Additionally, secondary enchantments help in dealing more damage but will not increase the item tier.
+* Non-elite items have levels equal to the level of the material (listed below). Elite Items have levels that are *usually* based on the level of the elite killed.
 
 ### Material tiers
 * Trident material: Tier 9
@@ -24,16 +22,6 @@ Keep in mind that the item tier for spawning is the average of the item tier for
 * Iron material: Tier 6
 * Stone / Chain material: Tier 5
 * Gold / Wood / Leather material: Tier 3
-
-### Main enchantments:
-* Swords, axes, tridents, hoes (if enabled): Sharpness
-* Any armor: Protection
-* Bows: Power
-
-### Item example:
-
-Diamond sword with sharpness 5 and elite sharpness 2:
-* 10 (material tier) + 5 (main enchantment) + 2 (elite main enchantment) = tier 17 item
 
 ***
 
@@ -53,4 +41,4 @@ Unique items are special drops from Custom Bosses which are similar to custom it
 ***
 
 # How can I get better loot?
-The higher the level of Elite Mob killed, the better the item dropped. 
+The higher the level of Elite Mob killed, the better the item dropped!
