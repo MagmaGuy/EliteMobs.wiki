@@ -1,5 +1,11 @@
 Welcome to the EliteMobs wiki!
 
+# License
+
+The EliteMobs source code is covered under the [GPLV3](https://choosealicense.com/licenses/gpl-3.0/) license, and this wiki is provided with the [CC0 license](https://choosealicense.com/licenses/cc0-1.0/).
+
+Feel free to modify and redistribute the information in this wiki.
+
 # Mission statement
 
 This plugin aims to efficiently increase some variety and challenge to the end-game of Minecraft.
