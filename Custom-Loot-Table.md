@@ -25,7 +25,7 @@ Dropping elite coins:
 Dropping vanilla items:
 | Key | Details | Values | Default |
 |-|:-:|-|-|
-| `Material` | Sets the material of the item dropped. | Material | none |
+| `material` | Sets the material of the item dropped. | Material | none |
 
 Arenas:
 | Key | Details | Values | Default |
