@@ -1130,7 +1130,7 @@ Take a look at the example below to get a better understanding of how these work
 ```yml
 onDeathCommands:
 - "broadcast $players has killed $name! That was level $level!"
-- "$chance=0.5$ What a kill!"
+- "$chance=0.5$ broadcast What a kill!"
 ```
 
 </div>
