@@ -1152,7 +1152,7 @@ Additionally, there is a 50% chance that the following will also be output:
 <div align="left">
 
 ```
-What a kill!
+broadcast What a kill!
 ```
 
 </div>
