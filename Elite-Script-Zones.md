@@ -144,6 +144,7 @@ Certain zones can have borders. Borders mean that `ZONE_BORDER` can be used as t
 |  [`target2`](https://github.com/MagmaGuy/EliteMobs/wiki/Elite-Script-Targets) | Sets the location for the last point of the line | ✅ |
 | [`filter`](#filter) | Sets which types of entities get targeted | ❌ |
 | `ignoresSolidBlocks` | Sets if the ray will pass through solid blocks | ❌ |
+| `pointRadius` | Sets the thickness of the ray. Default is 0.5 blocks. | ❌ |
 
 </div>
 
@@ -165,6 +166,7 @@ Certain zones can have borders. Borders mean that `ZONE_BORDER` can be used as t
 | `pitchRotation` | Sets the pitch rotation for the animation | ❌ |
 | `yawRotation` | Sets the yaw rotation for the animation | ❌ |
 | `ignoresSolidBlocks` | Sets if the ray will pass through solid blocks | ❌ |
+| `pointRadius` | Sets the thickness of the ray. Default is 0.5 blocks. | ❌ |
 
 </div>
 
@@ -184,6 +186,7 @@ Certain zones can have borders. Borders mean that `ZONE_BORDER` can be used as t
 |  [`target2`](https://github.com/MagmaGuy/EliteMobs/wiki/Elite-Script-Targets) | Sets the location for the second point of the line | ✅ |
 |  [`finalTarget2`](https://github.com/MagmaGuy/EliteMobs/wiki/Elite-Script-Targets) | Sets the location of the destination for the second point of the line | ✅ |
 | `ignoresSolidBlocks` | Sets if the ray will pass through solid blocks | ❌ |
+| `pointRadius` | Sets the thickness of the ray. Default is 0.5 blocks. | ❌ |
 
 </div>
 
