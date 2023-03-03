@@ -1243,7 +1243,8 @@ Teleports the target(s) to the defined location.
 
 | Values | Details | Mandatory |
 |-|:-:|:-:|
-| `Target` | [More info here](https://github.com/MagmaGuy/EliteMobs/wiki/Elite-Script-Targets) | ✅ |
+| `Target` | Sets *who* will get teleported. [More info here](https://github.com/MagmaGuy/EliteMobs/wiki/Elite-Script-Targets) | ✅ |
+| `FinalTarget` | Sets *where* they will be teleported. [More info here on targets in genera.](https://github.com/MagmaGuy/EliteMobs/wiki/Elite-Script-Targets) | ✅ |
 | `location` | Teleport location | ✅ |
 
 <details> 
