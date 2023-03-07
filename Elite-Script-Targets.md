@@ -179,7 +179,7 @@ Sets the locations for the `LOCATIONS` target type.
 |-|:-:|:-:|
 | `locations` | Sets the list of world locations that will be targeted. | `none` |
 
-This uses the format `location: worldname,x,y,z,pitch,yaw` for the location.
+This uses the format `worldname,x,y,z,pitch,yaw` for the location.
 
 Note that `same_as_boss` is a valid placeholder for the world name, such as `same_as_boss,100,64,100,0,0` would be a valid location that would target the same world as where the boss is.
 
@@ -197,7 +197,7 @@ eliteScript:
     - action: STRIKE_LIGHTNING
       Target:
         targetType: LOCATIONS
-        location:
+        locations:
         - "myWorld,100,64,200,0,0"
         - "same_as_boss,-100,12,130,0,0"
 ```
