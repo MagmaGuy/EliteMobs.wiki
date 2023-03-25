@@ -55,7 +55,7 @@ eliteScript:
     - action: SUMMON_ENTITY
       sValue: ARROW
       Target: SELF
-      RelativeOffset:
+      RelativeVector:
         SourceTarget:
           targetType: SELF
         DestinationTarget:
@@ -64,6 +64,25 @@ eliteScript:
         multiplier: 2.0
 ```
 Shoots an arrow
+
+```yml
+eliteScript:
+  SpawnReinforcement:
+    Events:
+    - EliteMobDamagedByPlayerEvent
+    Actions:
+    - action: SUMMON_ENTITY
+      sValue: ZOMBIE
+      Target: SELF
+      RelativeOffset:
+        SourceTarget:
+          targetType: SELF
+        DestinationTarget:
+          targetType: DIRECT_TARGET
+        normalize: true
+        multiplier: 2.0
+```
+Spawns a zombie 2 blocks behind the player, relative to the boss.
 
 ### Order of operations
 
