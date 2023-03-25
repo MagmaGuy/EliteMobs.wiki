@@ -250,8 +250,8 @@ eliteScript:
     - action: MODIFY_DAMAGE
       multiplier: 2.0
       Conditions:
-        - hasTags:
-          - "CoolPlayer"
+        hasTags:
+        - "CoolPlayer"
         Target:
           targetType: DIRECT_TARGET
 ```
