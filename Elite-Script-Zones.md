@@ -224,12 +224,12 @@ eliteScript:
         targetType: ZONE_FULL
         track: false
       particles:
-        - particle: REDSTONE
-          amount: 0
-          x: 0
-          y: 0
-          z: 1
-          speed: 0.1
+      - particle: REDSTONE
+        amount: 0
+        x: 0
+        y: 0
+        z: 1
+        speed: 0.1
 ```
 </div>
 
