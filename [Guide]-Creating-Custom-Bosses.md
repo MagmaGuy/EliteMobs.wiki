@@ -663,7 +663,7 @@ Sets the amount of time, in minutes, before the Custom Boss despawns.
 
 | Key | Values | Default |
 |-|:-:|-|
-| `healthMultiplier` | [Multiplier](#multiplier) | `1.0` |
+| `timeout` | Time (in minutes) [Integer](#integer) | `0` |
 
 <details> 
 
@@ -674,6 +674,7 @@ Sets the amount of time, in minutes, before the Custom Boss despawns.
 ```yml
 timeout: 20
 ```
+Sets the boss to escape after 20 minutes.
 
 </div>
 
