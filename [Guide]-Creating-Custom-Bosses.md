@@ -1383,6 +1383,29 @@ frozen: true
 
 </details>
 
+***
+
+### movementSpeedAttribute
+
+Sets the movement speed of the boss
+
+| Key | Values | Default |
+|-|:-:|-|
+| `movementSpeedAttribute` | [Double](#double) | none |
+
+<details>
+
+<summary><b>Example</b></summary>
+
+<div align="left">
+
+```yml
+movementSpeedAttribute: 0.3
+```
+
+</div>
+
+</details>
 
 ## Boss phases
 
