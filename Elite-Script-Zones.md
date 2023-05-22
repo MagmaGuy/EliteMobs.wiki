@@ -247,8 +247,8 @@ The filter property can be used to only target specific entities inside of the z
 
 | Value | Details |
 |--------------|:-----------:|
-| `PLAYER` | Only targets players in the zone |
+| `PLAYER` | Only targets players in the zone (default) |
 | `ELITE` | Only targets elites in the zone |
-| `LIVING` | Targets all living entities in the zone (default) |
+| `LIVING` | Targets all living entities in the zone |
 
 </div>
