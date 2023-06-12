@@ -433,7 +433,7 @@ Applies a specific potion effect to the target(s).
 | Values | Details | Mandatory |
 |-|:-:|:-:|
 | `Target` | [More info here](https://github.com/MagmaGuy/EliteMobs/wiki/Elite-Script-Targets) | ✅ |
-| `potionEffectType` | Effect type, [valid list is here](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/potion/PotionType.html) | ✅ |
+| `potionEffectType` | Effect type, [valid list is here](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/potion/PotionEffectType.html) | ✅ |
 | `amplifier` | Potion effect level (starts at 0) | ✅ |
 | `duration` | Duration of the effect (ticks) | ✅ |
 
