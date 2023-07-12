@@ -1376,7 +1376,7 @@ Sets if the reinforcements of the boss will be removed when the boss dies.
 <div align="left">
 
 ```yml
-frozen: true
+cullReinforcements: true
 ```
 
 </div>
