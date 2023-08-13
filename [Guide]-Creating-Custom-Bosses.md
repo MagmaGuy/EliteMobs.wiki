@@ -1119,6 +1119,9 @@ The list supports the following placeholders:
 | `$locationX` | X coordinate of the boss at the time of death. |
 | `$locationY` | Y coordinate of the boss at the time of death. |
 | `$locationZ` | Z coordinate of the boss at the time of death. |
+| `$damager1name` | Username of the top damager |
+| `$damager2name` | Username of the second top damager |
+| `$damager3name` | Username of the third top damager |
 
 Take a look at the example below to get a better understanding of how these work.
 
