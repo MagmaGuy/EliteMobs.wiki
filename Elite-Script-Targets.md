@@ -20,7 +20,7 @@ Target types set what entities or locations get targeted by a script.
 | `LOCATIONS` | Several specific locations | Requires [`locations`](#locations) |
 | `ZONE_FULL` | Targets inside of zone | Requires [`Zone`](https://github.com/MagmaGuy/EliteMobs/wiki/Elite-Script-Zones) |
 | `ZONE_BORDER` | Targets border of zone | Requires [`Zone`](https://github.com/MagmaGuy/EliteMobs/wiki/Elite-Script-Zones) |
-| `ACTION_TARGET` | Inherits the targets from an action. | **Can only be used for action [conditions](https://github.com/MagmaGuy/EliteMobs/wiki/Elite-Script-Conditions)!** |
+| `ACTION_TARGET` | Inherits the targets from an action. | **Can only be used for action [conditions](https://github.com/MagmaGuy/EliteMobs/wiki/Elite-Script-Conditions) and [Relative Vectors](https://github.com/MagmaGuy/EliteMobs/wiki/Elite-Script-Relative-Vectors)!!** |
 | `LANDING_LOCATION` | Targets the location a block fell on. | **Can only be used for the [`SPAWN_FALLING_BLOCK` action](https://github.com/MagmaGuy/EliteMobs/wiki/Elite-Script-Actions#spawn_falling_block)!** |
 | `INHERIT_SCRIPT_TARGET` | Inherits the target from the script that runs this script | Can only run if the script was called by another script! |
 | `INHERIT_SCRIPT_ZONE_FULL` | Targets inside of zone inherited from the script that runs this script | Requires [`Zone`](https://github.com/MagmaGuy/EliteMobs/wiki/Elite-Script-Zones) **in the the script that calls this script!** |
